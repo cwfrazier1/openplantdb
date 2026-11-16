@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "ligularia-sagitta",
+    "common_name": "Arrowleaf Ligularia",
+    "scientific_name": "Ligularia sagitta",
+    "category": "flower",
+    "subcategory": "shade woodland perennial",
+    "days_to_germination": {"min": null, "max": null},
+    "germination_soil_temp_f": {"min": null, "max": null},
+    "days_to_maturity": {"min": 70, "max": 100},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Divide and plant in spring in moist, humus-rich soil in partial shade; this steppe-and-meadow native of northern China, Mongolia, and eastern Siberia tolerates more sun and drier soil than the big-leaved garden ligularias as long as roots stay cool."
+    },
+    "usda_zones": {"min": 4, "max": 8},
+    "spacing_in": {"min": 15, "max": 24},
+    "height_in": {"min": 20, "max": 40},
+    "spread_in": {"min": 15, "max": 24},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Grow in humus-rich, evenly moist soil in partial shade to light sun; unlike the rounded, kidney-shaped leaves of most border ligularias, Ligularia sagitta has distinctive arrowhead-shaped (sagittate) basal foliage with coarsely toothed margins, giving the species its name. In late summer it sends up branched, corymbose clusters of small yellow daisy flowers well above the foliage. It is more drought- and sun-tolerant than Ligularia dentata or stenocephala, reflecting its native habitat in open meadows and forest margins rather than streamside bog.",
+    "sources": ["Flora of China", "Missouri Botanical Garden Plant Finder"]
+  },
+  {
+    "slug": "ligularia-virgaurea",
+    "common_name": "Goldenrod Ligularia",
+    "scientific_name": "Ligularia virgaurea",
+    "category": "flower",
+    "subcategory": "alpine shade perennial",
+    "days_to_germination": {"min": null, "max": null},
+    "germination_soil_temp_f": {"min": null, "max": null},
+    "days_to_maturity": {"min": 80, "max": 110},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Plant divisions in spring in gritty, humus-rich, reliably moist soil in cool partial shade; this Himalayan and Tibetan alpine meadow species comes from high elevations and resents hot, humid summers, so it performs best in cool-summer or mountain gardens."
+    },
+    "usda_zones": {"min": 4, "max": 7},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 8, "max": 20},
+    "spread_in": {"min": 10, "max": 16},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Site in gritty but moisture-retentive soil in cool, partial shade, mimicking the high-elevation meadows of the Himalaya, Tibet, and Qinghai where this species grows at 3,000-5,000 meters. Its species name refers to its resemblance to European goldenrod (Solidago virgaurea): slender racemes of small, bright yellow daisy flowers rise above low clumps of ovate to elliptic basal leaves in summer. Considerably smaller and more compact than border ligularias like L. dentata, it suits rock gardens and alpine troughs rather than bog plantings, and it struggles in hot, humid lowland summers.",
+    "sources": ["Flora of China", "Alpine Garden Society"]
+  },
+  {
+    "slug": "ligularia-atroviolacea",
+    "common_name": "Dark Violet Ligularia",
+    "scientific_name": "Ligularia atroviolacea",
+    "category": "flower",
+    "subcategory": "shade woodland perennial",
+    "days_to_germination": {"min": null, "max": null},
+    "germination_soil_temp_f": {"min": null, "max": null},
+    "days_to_maturity": {"min": 80, "max": 110},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Plant divisions in spring in moist, humus-rich soil in partial to full shade; this Caucasus native prefers cool mountain-forest conditions and consistent moisture, similar to other woodland ligularias."
+    },
+    "usda_zones": {"min": 5, "max": 8},
+    "spacing_in": {"min": 18, "max": 24},
+    "height_in": {"min": 18, "max": 36},
+    "spread_in": {"min": 18, "max": 24},
+    "sun": "shade",
+    "water": "high",
+    "directions": "Grow in consistently moist, humus-rich soil in partial to full shade, as this western Caucasus woodland native is adapted to cool, damp mountain forests. It is a genuine oddity in the genus: where nearly every other Ligularia species carries yellow or orange daisy flowers, L. atroviolacea produces unusually dark, blackish-violet flower heads, a trait captured in its species name (\"dark violet\"). Collectors of unusual shade perennials grow it chiefly for this rare flower color rather than for exceptional foliage size.",
+    "sources": ["Flora of the Caucasus", "Royal Botanic Garden Edinburgh"]
+  }
+]
