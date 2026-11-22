@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "african-false-nutmeg",
+    "common_name": "African Nutmeg (False Nutmeg, Pycnanthus)",
+    "scientific_name": "Pycnanthus angolensis",
+    "category": "herb",
+    "subcategory": "tropical oil and timber tree",
+    "days_to_germination": {"min": 16, "max": 36},
+    "germination_soil_temp_f": {"min": 75, "max": 85},
+    "days_to_maturity": {"min": 2555, "max": 3650},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 8},
+      "note": "Plant seedling trees in spring in deep, fertile, well-drained tropical loam; this West and Central African rainforest species wants a sunny canopy position once established but benefits from light overhead shade and shelter while young, and it will not tolerate sandy or drought-prone ground."
+    },
+    "usda_zones": {"min": 11, "max": 12},
+    "spacing_in": {"min": 360, "max": 600},
+    "height_in": {"min": 720, "max": 1200},
+    "spread_in": {"min": 300, "max": 600},
+    "sun": "partial",
+    "water": "high",
+    "directions": "Known locally across its range from Senegal to Angola as African nutmeg or false nutmeg for its superficial resemblance to true nutmeg, this species is grown far more for its oily seed than for culinary spice. The kernels are pressed for a reddish fat sometimes called kombo butter, used traditionally in soap, candles, and skin preparations, while the pale, easily worked timber is peeled for veneer and plywood. Set out nursery seedlings into deep, fertile, moisture-retentive soil, giving young plants dappled overhead shade and reserving the sunniest canopy exposure for mature trees, which develop a tall, straight, largely unbranched trunk typical of its native Guineo-Congolian rainforest. Being dioecious, both male and female trees are needed if seed production is a goal, and plants need consistent warmth, high humidity, and steady moisture through the year to thrive.",
+    "sources": ["Useful Tropical Plants Database", "PROTA (Plant Resources of Tropical Africa)"]
+  },
+  {
+    "slug": "white-ucuuba",
+    "common_name": "Ucuuba (White Ucuba, Baboonwood)",
+    "scientific_name": "Virola surinamensis",
+    "category": "herb",
+    "subcategory": "tropical oil and timber tree",
+    "days_to_germination": {"min": 30, "max": 60},
+    "germination_soil_temp_f": {"min": 75, "max": 85},
+    "days_to_maturity": {"min": 2555, "max": 4380},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 8},
+      "note": "Plant fresh seedlings in spring into deep, constantly moist, fertile soil in full sun to light shade; ucuuba is a buttressed Amazonian floodplain tree that tolerates periodic inundation and needs steady warmth and humidity rather than careful drainage."
+    },
+    "usda_zones": {"min": 11, "max": 12},
+    "spacing_in": {"min": 360, "max": 600},
+    "height_in": {"min": 720, "max": 1080},
+    "spread_in": {"min": 300, "max": 480},
+    "sun": "full",
+    "water": "high",
+    "directions": "Also traded as baboonwood, this species develops a tall, buttressed, unbranched trunk and is grown chiefly for its fat-rich seed, which yields a solid wax-like oil used in candles, soap, and traditional skin remedies, while the workable timber is cut for plywood, veneer, and cabinet lining. It is native to the flooded riverbanks and tidal swamp forests of the Amazon and Guianas, siting naturally in full sun to light overhead shade. Seed loses viability fast and should be sown as soon as it is collected, since germination is slow and erratic even under good conditions, and young seedlings need many months of steady care before they are robust enough to plant out. Because the species is dioecious and its wild populations are now considered threatened by overharvest of oil-bearing trees, cultivated specimens of both sexes add real conservation value alongside their practical uses.",
+    "sources": ["Useful Tropical Plants Database", "World Agroforestry Centre (ICRAF)"]
+  },
+  {
+    "slug": "red-ucuuba",
+    "common_name": "Red Ucuba (Virola)",
+    "scientific_name": "Virola sebifera",
+    "category": "herb",
+    "subcategory": "tropical oil and timber tree",
+    "days_to_germination": {"min": 30, "max": 50},
+    "germination_soil_temp_f": {"min": 75, "max": 85},
+    "days_to_maturity": {"min": 2555, "max": 4380},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 8},
+      "note": "Plant fresh seedlings in spring into deep, fertile, well-drained tropical soil in full sun; this widespread Central and South American rainforest tree grows slowly at first and is usually raised as a nursery seedling for several years before planting into its permanent site."
+    },
+    "usda_zones": {"min": 11, "max": 12},
+    "spacing_in": {"min": 360, "max": 600},
+    "height_in": {"min": 720, "max": 1200},
+    "spread_in": {"min": 300, "max": 540},
+    "sun": "full",
+    "water": "high",
+    "directions": "Known as red ucuba for the distinctive blood-red latex that oozes from any cut or wound, this semideciduous tree grows naturally in the lowland and premontane rainforests of Central and South America with a broad, pyramidal crown and often-buttressed trunk. It is harvested regionally for construction and interior-finish timber as well as for an oily seed pressed for candle wax, soap, and traditional medicine, and bark preparations are used locally for a range of folk remedies. Young trees are notably slow to establish, often adding only a couple of feet of growth in their second year, so patience and consistent warmth and humidity matter more than active feeding in the early years. As a dioecious species, both male and female trees need to be grown together for any seed to set.",
+    "sources": ["Useful Tropical Plants Database", "World Agroforestry Centre (ICRAF)"]
+  }
+]

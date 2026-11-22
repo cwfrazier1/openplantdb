@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "white-barbel-palm",
+    "common_name": "White Barbel Palm",
+    "scientific_name": "Acanthophoenix crinita",
+    "category": "flower",
+    "subcategory": "Mascarene spiny understory palm",
+    "days_to_germination": {"min": 90, "max": 180},
+    "germination_soil_temp_f": {"min": 75, "max": 85},
+    "days_to_maturity": {"min": 2190, "max": 3650},
+    "maturity_from": "seed",
+    "sow_method": "indoor-start",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Sow fresh seed in warm, shaded, continuously humid media and do not expose trays to direct sun, since seedlings mimic a Reunion cloud-forest understory origin and resent drying out."
+    },
+    "usda_zones": {"min": 10, "max": 11},
+    "spacing_in": {"min": 144, "max": 216},
+    "height_in": {"min": 180, "max": 300},
+    "spread_in": {"min": 96, "max": 144},
+    "sun": "partial",
+    "water": "high",
+    "directions": "This solitary feather palm is endemic to Reunion and closely resembles its better-known relative Acanthophoenix rubra, but is distinguished by paler, whitish bristle-like spines on the leaf sheaths and crownshaft rather than reddish ones. Juveniles are densely armed with these bristles as a defense that largely disappears once the trunk matures and the crownshaft smooths out. Keep plants in high humidity, dappled shade, and evenly moist, humus-rich soil, since this understory species has little drought tolerance compared with coastal Mascarene palms. Gradually increase light exposure as the trunk develops height.",
+    "sources": ["Palmpedia", "PACSOA Palm Database"]
+  },
+  {
+    "slug": "aloe-purpurea-mauritius-aloe",
+    "common_name": "Mauritius Aloe (Purple Lomatophyllum)",
+    "scientific_name": "Aloe purpurea",
+    "category": "flower",
+    "subcategory": "Mascarene rosette succulent",
+    "days_to_germination": {"min": 21, "max": 45},
+    "germination_soil_temp_f": {"min": 70, "max": 80},
+    "days_to_maturity": {"min": 1095, "max": 2555},
+    "maturity_from": "seed",
+    "sow_method": "indoor-start",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 8},
+      "note": "Start seed or set out offsets only once nights stay reliably above 55 degrees F, in a shallow, mineral-heavy, fast-draining mix; this CITES Appendix II species has no frost tolerance and resents winter wet."
+    },
+    "usda_zones": {"min": 10, "max": 11},
+    "spacing_in": {"min": 24, "max": 48},
+    "height_in": {"min": 36, "max": 120},
+    "spread_in": {"min": 24, "max": 36},
+    "sun": "full",
+    "water": "low",
+    "directions": "One of only two aloes native to Mauritius, this species was long classified in the separate genus Lomatophyllum because, unlike true Aloe species, it bears fleshy, berry-like fruit rather than dry seed capsules. It forms a dense rosette of roughly twenty narrow, recurved, dark green to reddish leaves edged in red, carried atop an erect stem that lengthens with age. Tall flowering racemes open from yellow-green buds into orange-to-pink blooms, typically in late winter to spring. Grow in full sun with sharply drained, gritty soil and minimal water, treating it like a choice collector's aloe rather than a landscape plant, since wild populations are now restricted to a handful of rocky Mauritian sites.",
+    "sources": ["Royal Botanic Gardens, Kew - Plants of the World Online", "LLIFLE Encyclopedia of Living Forms"]
+  },
+  {
+    "slug": "beclardia-macrostachya",
+    "common_name": "Mascarene Beclardia Orchid",
+    "scientific_name": "Beclardia macrostachya",
+    "category": "flower",
+    "subcategory": "Mascarene epiphytic angraecoid orchid",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {"min": 1095, "max": 1825},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Mount divisions on bark or coarse-fir basket media in spring as new growth begins; this epiphyte needs constant air movement and dislikes being kept soggy at the roots."
+    },
+    "usda_zones": {"min": 10, "max": 11},
+    "spacing_in": {"min": 8, "max": 14},
+    "height_in": {"min": 6, "max": 14},
+    "spread_in": {"min": 8, "max": 14},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Native to Madagascar and the Mascarene Islands from sea level up to about 2,000 meters, this compact epiphytic orchid has a short, narrow stem bearing linear leaves and produces long, many-flowered racemes of small, pale, fragrant blooms typical of angraecoid Vandeae relatives like Angraecum and Jumellea already grown by specialist collectors. Mount it on a slab or basket of coarse bark to replicate its tree-dwelling habit, provide bright but filtered light, and keep humidity high while allowing the roots to dry briefly between waterings. It tolerates a wide temperature range from warm lowland conditions to cooler montane nights, making it more forgiving than many of its Indian Ocean relatives. Flowering runs from late spring through fall.",
+    "sources": ["Internet Orchid Species Photo Encyclopedia", "American Orchid Society"]
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "genlisea-filiformis",
+    "common_name": "Threadleaf Corkscrew Plant",
+    "scientific_name": "Genlisea filiformis",
+    "category": "flower",
+    "subcategory": "carnivorous bog plant",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {"min": 180, "max": 365},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 8},
+      "note": "Start from offshoots or rosette divisions pressed into a constantly saturated 1:1 sand-peat mix; this tropical species has no dormancy requirement and is usually grown year-round in a warm, humid terrarium or bog tray rather than planted out, even on the Gulf Coast."
+    },
+    "usda_zones": {"min": 10, "max": 11},
+    "spacing_in": {"min": 3, "max": 5},
+    "height_in": {"min": 1, "max": 3},
+    "spread_in": {"min": 2, "max": 4},
+    "sun": "full",
+    "water": "high",
+    "directions": "Keep the sandy peat mix saturated at all times and let the pot sit in a shallow tray of distilled or rainwater, since this species traps soil nematodes and tiny organisms with underground corkscrew-shaped leaf traps rather than catching insects above ground. Give bright light, warmth, and high humidity year-round, since native populations from Mexico and the Caribbean through Brazil never experience a cold dormant season. Small yellow snapdragon-like flowers appear on thin upright stalks above the inconspicuous rosette of spoon-shaped surface leaves. Because it cannot tolerate freezing or drying out, treat it as a terrarium or greenhouse subject in Gulf Coast gardens rather than an outdoor bog planting.",
+    "sources": ["International Carnivorous Plant Society", "California Carnivores"]
+  },
+  {
+    "slug": "genlisea-repens",
+    "common_name": "Creeping Corkscrew Plant",
+    "scientific_name": "Genlisea repens",
+    "category": "flower",
+    "subcategory": "carnivorous bog plant",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {"min": 180, "max": 365},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 8},
+      "note": "Divide rosette offshoots into constantly wet sandy peat or live sphagnum; this miniature Brazilian highland species tolerates occasional flooding and is grown as a terrarium or greenhouse bog plant rather than planted directly into a Gulf Coast outdoor bog bed."
+    },
+    "usda_zones": {"min": 10, "max": 11},
+    "spacing_in": {"min": 2, "max": 3},
+    "height_in": {"min": 1, "max": 2},
+    "spread_in": {"min": 2, "max": 3},
+    "sun": "full",
+    "water": "high",
+    "directions": "Pot this tiny rosette-forming species in a constantly saturated sand-peat mix and allow brief flooding, mimicking the nutrient-poor seeps and peaty wetlands of the Brazilian highlands it comes from. Underground corkscrew leaves spiral downward and lure in soil protozoa and nematodes through one-way hairs, supplementing the plant where sunlight and humidity are otherwise plentiful but soil nutrients are scarce. Slender flower stalks rise above the half-inch rosettes bearing a succession of small yellow, two-lipped flowers through the growing season. It needs no winter dormancy, so keep it warm and humid year-round in a terrarium, greenhouse, or windowsill tray rather than outdoors.",
+    "sources": ["International Carnivorous Plant Society", "Carnivorous Plant Nursery"]
+  }
+]

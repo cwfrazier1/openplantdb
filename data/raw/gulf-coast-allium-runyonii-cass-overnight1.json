@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "allium-runyonii",
+    "common_name": "Runyon's Wild Onion (South Texas Onion)",
+    "scientific_name": "Allium runyonii",
+    "category": "flower",
+    "subcategory": "native spring bulb",
+    "days_to_germination": {"min": 14, "max": 30},
+    "germination_soil_temp_f": {"min": 55, "max": 70},
+    "days_to_maturity": {"min": 365, "max": 730},
+    "maturity_from": "transplant",
+    "sow_method": "bulb",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": -8, "max": -4},
+      "note": "Plant small bulbs 2-3 inches deep in lean, fast-draining sandy soil in full sun; this South Texas native grows naturally in sandy plains and river terraces of the Rio Grande Valley, where mild, moist winters trigger late-winter to early-spring growth and flowering before the bulbs go dormant through the hot, dry summer."
+    },
+    "usda_zones": {"min": 9, "max": 11},
+    "spacing_in": {"min": 3, "max": 5},
+    "height_in": {"min": 6, "max": 20},
+    "spread_in": {"min": 3, "max": 5},
+    "sun": "full",
+    "water": "low",
+    "directions": "This diminutive wild onion is native to the sandy plains and river flats of the Lower Rio Grande Valley in deep South Texas, ranging north to about Corpus Christi and south into the adjoining Mexican states of Tamaulipas and Nuevo Leon. From a small egg-shaped bulb it sends up a slender, leafless scape to roughly a foot and a half tall, topped by a compact, urn-shaped cluster of small white flowers whose tepals carry a soft pink midrib and bright yellow anthers at the center. Like other South Texas geophytes, it greens up and blooms during the cooler, more reliably moist months of late winter into early spring, then retreats underground to ride out the region's long, hot, dry summer as a dormant bulb. In cultivation it wants the same lean, quick-draining sandy soil it grows in along the river terraces, full sun, and little to no supplemental irrigation once established.",
+    "sources": ["Lady Bird Johnson Wildflower Center", "USDA PLANTS Database"]
+  }
+]
