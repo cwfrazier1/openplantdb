@@ -1,0 +1,64 @@
+[
+  {
+    "slug": "kyzyl-kurganskaya-quince",
+    "common_name": "Kyzyl Kurganskaya Quince (Vavilov Institute Sweet Non-Astringent Quince)",
+    "scientific_name": "Cydonia oblonga 'Kyzyl Kurganskaya'",
+    "category": "fruit",
+    "subcategory": "quince",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {"min": 1095, "max": 1460},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Plant a bare-root or container tree in early spring into deep, well-drained soil in full sun; site away from late frost pockets since quince blooms relatively early."
+    },
+    "usda_zones": {"min": 5, "max": 9},
+    "spacing_in": {"min": 144, "max": 216},
+    "height_in": {"min": 120, "max": 180},
+    "spread_in": {"min": 120, "max": 180},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Kyzyl Kurganskaya is a self-fertile quince accession collected through the Vavilov Institute's Central Asian fruit germplasm program, with its exact point of origin disputed between Uzbekistan and Russia's Kurgan region in surviving collection records. It stands out among quince cultivars for flesh that is genuinely sweet and non-astringent, allowing it to be eaten fresh off the tree rather than requiring the long cooking most quince demand before they become palatable. It forms a small, open-branched tree typical of the species, ripening in early fall and commonly grafted onto BA29C quince rootstock in commercial nursery production. Grow in full sun on well-drained soil with moderate, even irrigation through fruit set and sizing, and avoid waterlogged sites, which predispose quince to root and collar disease.",
+    "sources": [
+      "Raintree Nursery cultivar listing (Vavilov Institute collection accession)",
+      "N.I. Vavilov All-Russian Institute of Plant Genetic Resources (VIR) quince germplasm catalog",
+      "J. Postman, USDA ARS National Clonal Germplasm Repository — Cydonia oblonga diversity studies"
+    ]
+  },
+  {
+    "slug": "kazakhstanskaya-25-wheat",
+    "common_name": "Kazakhstanskaya 25 Spring Wheat (Barayev Institute Steppe Bread Wheat)",
+    "scientific_name": "Triticum aestivum 'Kazakhstanskaya 25'",
+    "category": "vegetable",
+    "subcategory": "heritage grain",
+    "days_to_germination": {"min": 5, "max": 10},
+    "germination_soil_temp_f": {"min": 40, "max": 70},
+    "days_to_maturity": {"min": 90, "max": 110},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "soil_workable",
+      "weeks_from_anchor": {"min": 0, "max": 2},
+      "note": "Drill or broadcast into a firm seedbed as soon as the ground can be worked in early spring, exploiting the short frost-free window typical of the Kazakh steppe before summer drought sets in."
+    },
+    "usda_zones": {"min": 3, "max": 8},
+    "spacing_in": {"min": 1, "max": 3},
+    "height_in": {"min": 28, "max": 38},
+    "spread_in": {"min": 3, "max": 6},
+    "sun": "full",
+    "water": "low",
+    "directions": "Kazakhstanskaya 25 is a spring bread wheat released in 1997 from a Rossiyanka by Nabat cross at the A.I. Barayev Research and Production Centre for Grain Farming at Shortandy in Northern Kazakhstan, developed for the region's short, hot, drought-prone growing season on chernozem steppe soils. It tillers moderately and fills grain quickly once established, a trait selected to outrun the early-summer moisture deficit common to continental steppe climates. Direct-sow thinly into a firm, moisture-conserving seedbed as early as the ground allows, since late sowing sharply reduces yield under the region's compressed frost-free period, and avoid excess nitrogen that can increase lodging risk in a wet year. Harvest when kernels are fully hard and dry for milling-quality bread wheat; like other steppe-adapted lines from this program it performs best under minimal-tillage, stubble-mulch dryland management rather than irrigation.",
+    "sources": [
+      "A.I. Barayev Research and Production Centre for Grain Farming (Shortandy, Kazakhstan)",
+      "WheatAtlas (CIMMYT/ICARDA) variety records",
+      "Journal of Plant Registrations — Kazakhstan spring wheat pedigree documentation"
+    ]
+  }
+]

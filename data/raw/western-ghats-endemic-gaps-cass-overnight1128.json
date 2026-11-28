@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "ceropegia-candelabrum",
+    "common_name": "Candelabra Ceropegia",
+    "scientific_name": "Ceropegia candelabrum",
+    "category": "flower",
+    "subcategory": "Western Ghats succulent twining vine",
+    "days_to_germination": {"min": 14, "max": 30},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 300, "max": 600},
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Root short stem cuttings in gritty succulent mix once night temperatures stay reliably above 60F, and pot on established plants after frost danger has fully passed."
+    },
+    "usda_zones": {"min": 10, "max": 11},
+    "spacing_in": {"min": 10, "max": 16},
+    "height_in": {"min": 12, "max": 36},
+    "spread_in": {"min": 24, "max": 60},
+    "sun": "partial",
+    "water": "low",
+    "directions": "Found scrambling over rocky scrub and thorn forest across the Western Ghats, this fleshy-stemmed climber produces branched, candelabra-like clusters of greenish-purple lantern flowers whose fused lobes form the classic Ceropegia pollinator trap. Give it a free-draining, mineral-heavy mix, a short trellis or twiggy support, and bright light with some midday shade in hot climates. Let the substrate dry out between waterings and cut back watering further if the vine sheds leaves during a dry rest period. Propagate from firm stem cuttings, which root readily, since seed is harder to source outside specialist succulent and asclepiad seed exchanges.",
+    "sources": ["Flowers of India plant database", "Kew Plants of the World Online", "International Asclepiad Society (Asklepios journal)"]
+  },
+  {
+    "slug": "ceropegia-attenuata",
+    "common_name": "Narrow-Leaved Ceropegia",
+    "scientific_name": "Ceropegia attenuata",
+    "category": "flower",
+    "subcategory": "Peninsular India dry-rocky succulent vine",
+    "days_to_germination": {"min": 14, "max": 28},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 240, "max": 480},
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Start rooted cuttings or small container plants in spring once temperatures are consistently warm; this species resents cold, wet soil far more than drought."
+    },
+    "usda_zones": {"min": 10, "max": 11},
+    "spacing_in": {"min": 6, "max": 10},
+    "height_in": {"min": 4, "max": 8},
+    "spread_in": {"min": 12, "max": 36},
+    "sun": "partial",
+    "water": "low",
+    "directions": "A slender, wiry twiner from dry rocky slopes of the Western Ghats and Deccan, named for its long, tapering (attenuate) leaf tips, with small cream-to-greenish flowers drawn out into narrow, thread-like corolla lobes typical of the genus's trap-pollination flowers. Grow it in a shallow pan of very sharply draining, gritty compost with a small twig or wire support for the thin stems, and keep it on the dry side year-round, watering only when the mix is fully dry. It is best treated as a warm greenhouse or windowsill curiosity outside frost-free climates, and divides or strikes easily from stem sections with a node. Collector and asclepiad-specialist nurseries are the most reliable source of live plants or cuttings.",
+    "sources": ["Flowers of India plant database", "Kew Plants of the World Online", "International Asclepiad Society (Asklepios journal)"]
+  },
+  {
+    "slug": "white-dammar-tree",
+    "common_name": "White Dammar (Indian Copal Tree)",
+    "scientific_name": "Vateria indica",
+    "category": "flower",
+    "subcategory": "Western Ghats lowland rainforest resin tree",
+    "days_to_germination": {"min": 14, "max": 35},
+    "germination_soil_temp_f": {"min": 75, "max": 85},
+    "days_to_maturity": {"min": 2555, "max": 4380},
+    "maturity_from": "seed",
+    "sow_method": "indoor-start",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Sow fresh seed quickly after collection, since dipterocarp seed loses viability within days to a few weeks and does not store well."
+    },
+    "usda_zones": {"min": 10, "max": 12},
+    "spacing_in": {"min": 240, "max": 480},
+    "height_in": {"min": 300, "max": 720},
+    "spread_in": {"min": 180, "max": 360},
+    "sun": "partial",
+    "water": "high",
+    "directions": "This tall, straight-trunked evergreen is endemic to the lowland and mid-elevation wet forests of the Western Ghats and is widely planted as a shade and avenue tree in Kerala and Karnataka for its glossy foliage and fragrant white flower panicles. The trunk and fruit yield white dammar resin (a traditional copal substitute used in varnish and incense), and the seed kernels press into a solid fat historically used for candles and soap, so specialty tropical-tree and agroforestry nurseries occasionally offer seedlings alongside other Western Ghats timber and resin species. It needs constantly humid, evenly moist, well-drained soil and is intolerant of any frost or prolonged drought, growing fastest in part shade while young and tolerating fuller sun once established. Expect slow early growth typical of dipterocarps, with the tree taking many years to reach flowering size even under good conditions.",
+    "sources": ["India Biodiversity Portal", "Kerala Forest Research Institute", "Useful Tropical Plants Database"]
+  }
+]

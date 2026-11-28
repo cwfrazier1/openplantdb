@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "pigeon-pea-asha-icpl-87119",
+    "common_name": "Asha Pigeon Pea (ICPL 87119)",
+    "scientific_name": "Cajanus cajan 'Asha' (ICPL 87119)",
+    "category": "cover-crop",
+    "subcategory": "warm-season annual forage/cover legume",
+    "days_to_germination": {"min": 5, "max": 12},
+    "germination_soil_temp_f": {"min": 65, "max": 85},
+    "days_to_maturity": {"min": 135, "max": 140},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Direct sow after soil has warmed and frost danger has passed; Asha is a short-duration dual-purpose pigeon pea bred by ICRISAT for grain and forage with resistance to fusarium wilt and sterility mosaic disease."
+    },
+    "usda_zones": {"min": 8, "max": 11},
+    "spacing_in": {"min": 8, "max": 18},
+    "height_in": {"min": 48, "max": 84},
+    "spread_in": {"min": 24, "max": 36},
+    "sun": "full",
+    "water": "low",
+    "directions": "Asha, released by ICRISAT under the designation ICPL 87119, is a short-duration pigeon pea bred for dual grain and forage use, reaching maturity in roughly 135 to 140 days versus 180 or more for traditional landraces. Its early maturity and strong resistance to fusarium wilt and sterility mosaic disease make it a reliable warm-season legume for improving soil nitrogen and producing cut forage or livestock browse in semi-arid and tropical cropping systems. Direct-sow after soil has warmed, since pigeon pea is frost-tender and performs best as a tall, deep-rooted summer legume that also suppresses weeds through its dense canopy. Where grown as a cover crop, it is typically mowed or grazed before pod set to maximize biomass and nitrogen return to the following crop.",
+    "sources": ["ICRISAT pigeonpea variety releases", "SARE Managing Cover Crops Profitably", "CLSU International Journal of Science and Technology forage pigeon pea trial"]
+  },
+  {
+    "slug": "guar-monument",
+    "common_name": "Monument Guar",
+    "scientific_name": "Cyamopsis tetragonoloba 'Monument'",
+    "category": "cover-crop",
+    "subcategory": "warm-season annual cover/green-manure legume",
+    "days_to_germination": {"min": 5, "max": 10},
+    "germination_soil_temp_f": {"min": 70, "max": 95},
+    "days_to_maturity": {"min": 85, "max": 100},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 1, "max": 6},
+      "note": "Direct sow into warm soil well after the last frost; Monument is a short-cycle, roughly 90-day Texas A&M guar variety with a single main stalk and lateral branching."
+    },
+    "usda_zones": {"min": 7, "max": 11},
+    "spacing_in": {"min": 4, "max": 8},
+    "height_in": {"min": 24, "max": 48},
+    "spread_in": {"min": 12, "max": 24},
+    "sun": "full",
+    "water": "low",
+    "directions": "Monument is a guar variety supplied through Texas A&M AgriLife Extension and grown across the arid Southwest both for its gum-producing seed and as a drought-tolerant summer green manure. Its single, upright main stalk with modest lateral branching and roughly 90-day cycle let it fit into tight rotation windows between spring and fall cash crops. As a cover crop, guar's deep taproot and nitrogen-fixing nodules help break up compacted soil and build fertility in low-rainfall fields where many other legumes struggle. Mow or incorporate before pods mature if the goal is soil improvement rather than seed harvest.",
+    "sources": ["Texas A&M AgriLife Research guar breeding program", "SARE 'Use of Guar for Cover Crop Rotation and Green Manuring' (OS06-031)", "USDA guar germplasm evaluation studies"]
+  },
+  {
+    "slug": "black-oat-pratex",
+    "common_name": "Pratex Black Oat",
+    "scientific_name": "Avena strigosa 'Pratex'",
+    "category": "cover-crop",
+    "subcategory": "cool-season annual cover/forage cereal",
+    "days_to_germination": {"min": 5, "max": 12},
+    "germination_soil_temp_f": {"min": 45, "max": 75},
+    "days_to_maturity": {"min": 100, "max": 140},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": -6, "max": -2},
+      "note": "Drill or broadcast in fall where winters are mild, or in early spring farther north; Pratex is a black oat cultivar bred in Germany and widely tested as a cover crop in Brazilian conservation-tillage systems."
+    },
+    "usda_zones": {"min": 7, "max": 10},
+    "spacing_in": {"min": 2, "max": 4},
+    "height_in": {"min": 24, "max": 40},
+    "spread_in": {"min": 6, "max": 10},
+    "sun": "full",
+    "water": "low",
+    "directions": "Pratex is a black oat (Avena strigosa) cultivar originally bred in Germany that has become widely used as a research and farm-scale cover crop in the conservation-tillage soybean systems of southern Brazil, where black oat is the dominant winter cover species. Compared with common cereal rye, black oat produces comparably large amounts of biomass but with a narrower carbon-to-nitrogen ratio, so its residue breaks down and releases nitrogen to the following crop faster. Drilled at a high seeding rate, Pratex forms a dense, weed-suppressing stand that also scavenges residual soil nitrogen efficiently over winter. It is being evaluated for broader use in the warmer parts of the southern United States as an alternative or companion to rye and common oat.",
+    "sources": ["Feedipedia - Black oat (Avena strigosa)", "SARE Managing Cover Crops Profitably, Appendix B - Up and Coming Cover Crops", "USDA NRCS Plant Guide: Black Oat (Avena strigosa), Plant Symbol AVST2"]
+  }
+]

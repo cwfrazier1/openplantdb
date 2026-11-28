@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "pentaclethra-macrophylla",
+    "common_name": "African Oil Bean Tree (Ugba)",
+    "scientific_name": "Pentaclethra macrophylla",
+    "category": "vegetable",
+    "subcategory": "West African legume tree (fermented seed condiment)",
+    "days_to_germination": {"min": 14, "max": 35},
+    "germination_soil_temp_f": {"min": 72, "max": 85},
+    "days_to_maturity": {"min": 1825, "max": 2555},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Set container-grown seedlings out in spring once soil is reliably warm; this massive forest tree needs decades of growing room and a long tropical season to reach seed-bearing maturity."
+    },
+    "usda_zones": {"min": 10, "max": 12},
+    "spacing_in": {"min": 300, "max": 600},
+    "height_in": {"min": 360, "max": 1200},
+    "spread_in": {"min": 240, "max": 600},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Grow from fresh seed or nursery stock in deep, fertile, well-drained humid-forest soil, siting the tree where its eventual huge buttressed canopy and long woody seed pods will not threaten structures. The raw seeds contain toxic compounds and must never be eaten unprocessed; traditional preparation involves boiling for many hours, slicing, and fermenting the cotyledons for two to four days to produce ugba, a pungent, slightly bitter condiment central to Igbo cuisine. Because flowering and pod set take years, treat this as a long-term agroforestry planting rather than a garden annual, and expect the curved seed pods to split explosively when ripe, scattering seed some distance from the parent tree.",
+    "sources": ["PROTA (Plant Resources of Tropical Africa) - Pentaclethra macrophylla", "Purdue University Center for New Crops & Plant Products - African Oil Bean", "World Agroforestry Centre (ICRAF) Agroforestree Database - Pentaclethra macrophylla"]
+  },
+  {
+    "slug": "dennettia-tripetala",
+    "common_name": "Pepper Fruit (Mmimi)",
+    "scientific_name": "Dennettia tripetala",
+    "category": "fruit",
+    "subcategory": "West African aromatic understory shrub (edible spice fruit)",
+    "days_to_germination": {"min": 21, "max": 60},
+    "germination_soil_temp_f": {"min": 75, "max": 86},
+    "days_to_maturity": {"min": 1095, "max": 1825},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 8},
+      "note": "Transplant seedlings during the warm, humid season into dappled shade, mimicking the lowland rainforest understory this species evolved in."
+    },
+    "usda_zones": {"min": 10, "max": 12},
+    "spacing_in": {"min": 120, "max": 240},
+    "height_in": {"min": 120, "max": 240},
+    "spread_in": {"min": 96, "max": 180},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Plant this small understory tree in humus-rich, consistently moist, well-drained soil under the broken shade of taller canopy, as it struggles in open full sun or dry spells. Clusters of small white flowers give way to pea-sized orange to red berries with a sharp, peppery, aromatic flesh that is traditionally chewed fresh as a snack and breath freshener across southern Nigeria, and also dried or added whole to soups and stews as a spice. Expect several years of establishment before the shrub flowers and fruits reliably, and harvest berries by hand as they color up, since they are eaten fresh rather than stored.",
+    "sources": ["PROTA (Plant Resources of Tropical Africa) - Dennettia tripetala", "Useful Tropical Plants Database (Ken Fern) - Dennettia tripetala", "Journal of Medicinal Plants Research - phytochemistry and uses of Dennettia tripetala fruit"]
+  },
+  {
+    "slug": "myrianthus-arboreus",
+    "common_name": "Giant Yellow Mulberry (African Walnut)",
+    "scientific_name": "Myrianthus arboreus",
+    "category": "fruit",
+    "subcategory": "West/Central African multi-use forest-edge tree",
+    "days_to_germination": {"min": 21, "max": 45},
+    "germination_soil_temp_f": {"min": 72, "max": 85},
+    "days_to_maturity": {"min": 1460, "max": 2190},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Set out seedlings at the start of the rainy/warm season into forest-edge conditions with filtered light and reliable moisture."
+    },
+    "usda_zones": {"min": 10, "max": 12},
+    "spacing_in": {"min": 180, "max": 360},
+    "height_in": {"min": 180, "max": 900},
+    "spread_in": {"min": 120, "max": 300},
+    "sun": "partial",
+    "water": "high",
+    "directions": "Site this fast-growing forest-gap tree in rich, consistently moist soil with partial shade to full sun, as it naturally colonizes clearings and riverbanks across West and Central Africa. The large, deeply lobed leaves are harvested young and cooked as a mucilaginous potherb, while the compound, rounded, yellow-orange fruit clusters ripen into a sweet-tart pulp eaten fresh by both people and wildlife. Because the tree suckers and self-seeds readily in favorable conditions, give it room to spread and prune back the sprawling branches periodically to keep leaf and fruit harvest within reach.",
+    "sources": ["PROTA (Plant Resources of Tropical Africa) - Myrianthus arboreus", "World Agroforestry Centre (ICRAF) Agroforestree Database - Myrianthus arboreus", "Useful Tropical Plants Database (Ken Fern) - Myrianthus arboreus"]
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "slug": "bima-brebes-shallot",
+    "common_name": "Bima Brebes Shallot (Indonesian Lowland Tropical Shallot)",
+    "scientific_name": "Allium cepa var. aggregatum 'Bima Brebes'",
+    "category": "vegetable",
+    "subcategory": "allium",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {"min": 55, "max": 70},
+    "maturity_from": "transplant",
+    "sow_method": "bulb",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "In its native tropical lowlands this shallot is planted from small bulb sets year-round, timed to the start of the dry season for easier curing; outside the tropics, plant sets as soon as soil is workable and daytime temperatures stay reliably warm."
+    },
+    "usda_zones": {"min": 9, "max": 11},
+    "spacing_in": {"min": 6, "max": 7},
+    "height_in": {"min": 10, "max": 17},
+    "spread_in": {"min": 6, "max": 10},
+    "sun": "full",
+    "water": "high",
+    "directions": "Bima Brebes is the dominant commercial shallot landrace of Brebes Regency in Central Java, prized for its dark reddish-pink, elongated bulbs and strong pungency used throughout Indonesian cooking. Plant small cured bulb sets into raised, well-drained beds with consistent irrigation, since the plant's hollow cylindrical leaves and shallow root system are sensitive to both waterlogging and drought stress. It shows good field resistance to bulb rot (Botrytis allii) but can be vulnerable to Phytophthora leaf blight in prolonged wet weather, so avoid overhead watering late in the cycle. Each clump multiplies into 7-12 bulbs within roughly two months, after which plants should be lifted as foliage yellows and cured in a warm, airy, shaded spot before storage.",
+    "sources": [
+      "Balai Penelitian Tanaman Sayuran (BALITSA/IVEGRI) shallot variety release documentation",
+      "Studi Adopsi Varietas Bawang Merah Bima Brebes dari Balitsa di Kabupaten Brebes (ResearchGate)",
+      "Indonesian Ministry of Agriculture shallot variety directory"
+    ]
+  },
+  {
+    "slug": "rice-mentik-wangi",
+    "common_name": "Mentik Wangi Rice (Yogyakarta Fragrant Rice)",
+    "scientific_name": "Oryza sativa 'Mentik Wangi'",
+    "category": "vegetable",
+    "subcategory": "heritage grain",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 65, "max": 85},
+    "days_to_maturity": {"min": 115, "max": 130},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 2, "max": 6},
+      "note": "Transplant seedlings into warm, flooded paddy beds once temperatures stay reliably above 65F; Mentik Wangi is a shorter-statured aromatic lowland rice traditionally grown around Yogyakarta and Central Java."
+    },
+    "usda_zones": {"min": 9, "max": 11},
+    "spacing_in": {"min": 6, "max": 8},
+    "height_in": {"min": 35, "max": 45},
+    "spread_in": {"min": 6, "max": 10},
+    "sun": "full",
+    "water": "high",
+    "directions": "Mentik Wangi is a shorter, sturdier aromatic rice landrace from the Yogyakarta and Central Java region, grown for a naturally pandan-like fragrance driven by high levels of the aroma compound 2-acetyl-1-pyrroline, and for its soft, slightly sticky cooked texture. It tolerates flooded paddy culture well and lodges less than tall traditional aromatics such as Rojolele, making it somewhat easier to manage in wind-exposed fields. Keep paddies consistently flooded through tillering and heading, then draw down water as grain fills and the panicles begin to droop and dry. Many Indonesian growers cultivate it organically for the premium specialty-rice market, so maintaining steady fertility through compost or manure rather than heavy synthetic nitrogen helps preserve its signature aroma.",
+    "sources": [
+      "IOP Conference Series: Earth and Environmental Science, volatile compound studies of Indonesian aromatic rice varieties",
+      "Indonesian Agency for Agricultural Research and Development (Balitbangtan) rice variety records",
+      "Kompas.id, 'Melestarikan Indonesia Heritage Rice'"
+    ]
+  },
+  {
+    "slug": "rice-inpari-sidenuk",
+    "common_name": "Inpari Sidenuk Rice (Nuclear-Mutation-Bred High-Yield Variety)",
+    "scientific_name": "Oryza sativa 'Inpari Sidenuk'",
+    "category": "vegetable",
+    "subcategory": "high-yield grain",
+    "days_to_germination": {"min": 5, "max": 10},
+    "germination_soil_temp_f": {"min": 70, "max": 90},
+    "days_to_maturity": {"min": 100, "max": 110},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 1, "max": 4},
+      "note": "Direct-seed or transplant seedlings into flooded paddy fields once warm-season temperatures are established; its short, sturdy stature allows denser stands than taller traditional varieties."
+    },
+    "usda_zones": {"min": 9, "max": 11},
+    "spacing_in": {"min": 6, "max": 8},
+    "height_in": {"min": 30, "max": 40},
+    "spread_in": {"min": 6, "max": 10},
+    "sun": "full",
+    "water": "high",
+    "directions": "Inpari Sidenuk was developed by Indonesia's National Nuclear Energy Agency (BATAN) through gamma-ray mutation breeding of a local parent line and officially released in 2011, making it one of Indonesia's best-known irradiation-bred field crops. Its short, stiff stems resist lodging far better than tall local landraces, letting it stand up to wind and heavy rain while carrying a dense, early-maturing grain head. Grow it in well-fertilized, consistently flooded paddy soil with full sun, maintaining steady water through tillering and heading before draining the field as grain ripens. Because of its shorter cycle and documented yields reaching roughly 9 tons per hectare, it has been widely adopted by Indonesian smallholder farmers seeking higher, more reliable output than older varieties.",
+    "sources": [
+      "International Atomic Energy Agency (IAEA), reports on nuclear techniques in Indonesian agriculture",
+      "Badan Tenaga Nuklir Nasional (BATAN) mutation breeding program records",
+      "Indonesian Ministry of Agriculture Inpari rice variety release list"
+    ]
+  }
+]

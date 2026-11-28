@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "nothofagus-cunninghamii",
+    "common_name": "Myrtle Beech",
+    "scientific_name": "Nothofagus cunninghamii",
+    "category": "flower",
+    "subcategory": "tasmanian rainforest tree",
+    "days_to_germination": {"min": 14, "max": 45},
+    "germination_soil_temp_f": {"min": 45, "max": 60},
+    "days_to_maturity": {"min": 1825, "max": 3650},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Set out container-grown saplings in spring into cool, moist, humus-rich soil with part shade while young; this dominant Tasmanian and Victorian cool-temperate rainforest tree resists hot, dry exposure."
+    },
+    "usda_zones": {"min": 8, "max": 9},
+    "spacing_in": {"min": 180, "max": 360},
+    "height_in": {"min": 300, "max": 1200},
+    "spread_in": {"min": 180, "max": 480},
+    "sun": "partial",
+    "water": "high",
+    "directions": "This evergreen southern beech forms the dominant canopy of Tasmania's cool temperate rainforests, its tiny glossy toothed leaves flushing bright coppery red in spring before settling to deep green. It needs consistently moist, acidic, well-drained soil and shelter from hot sun and drying wind, especially while young, since it comes from a climate of reliable rainfall and mild temperatures year round. Seed germinates reasonably well when sown fresh and kept cool and damp, though nursery stock is more commonly grown on from seedlings raised under shade cloth. Given a sheltered, humid site it slowly becomes a handsome, long-lived specimen or windbreak tree, valued in collections for its fine texture and striking spring color.",
+    "sources": ["Royal Tasmanian Botanical Gardens", "Royal Botanic Gardens Victoria", "Australian Plants Society"]
+  },
+  {
+    "slug": "leptecophylla-juniperina",
+    "common_name": "Pink Mountain Berry",
+    "scientific_name": "Leptecophylla juniperina",
+    "category": "berry",
+    "subcategory": "tasmanian alpine heath shrub",
+    "days_to_germination": {"min": 30, "max": 120},
+    "germination_soil_temp_f": {"min": 45, "max": 60},
+    "days_to_maturity": {"min": 365, "max": 730},
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Set out small pot-grown plants in spring into gritty, acidic, moisture-retentive soil in sun or light shade; this wiry Tasmanian heath shrub resents waterlogging but also dislikes drying out completely."
+    },
+    "usda_zones": {"min": 7, "max": 9},
+    "spacing_in": {"min": 18, "max": 36},
+    "height_in": {"min": 12, "max": 48},
+    "spread_in": {"min": 18, "max": 36},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Also sold under its older name Cyathodes juniperina, this wiry, needle-leaved heath shrub carries small white bell flowers in spring followed by showy pink to red translucent berries that persist for weeks. It is native to alpine moorland, button grass plains and open forest across Tasmania, so it wants cool roots, sharp drainage and acidic, sandy to peaty soil rather than rich garden loam. Propagation is usually by cuttings taken from firm new growth, since named forms and the showiest-berried individuals do not come reliably true from seed. It suits a rock garden, native heathland planting, or container among other cushion alpines where its berries can be appreciated at close range.",
+    "sources": ["Australian Native Plants Society", "Plants of Tasmania Nursery", "Royal Tasmanian Botanical Gardens"]
+  },
+  {
+    "slug": "athrotaxis-laxifolia",
+    "common_name": "Summit Cedar",
+    "scientific_name": "Athrotaxis laxifolia",
+    "category": "flower",
+    "subcategory": "tasmanian alpine conifer",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {"min": 1825, "max": 5475},
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Plant grafted or cutting-grown specimens in spring into acidic, moisture-retentive but free-draining soil; like its parent species this is an extremely slow grower best sited where it will not need moving."
+    },
+    "usda_zones": {"min": 7, "max": 9},
+    "spacing_in": {"min": 60, "max": 120},
+    "height_in": {"min": 60, "max": 300},
+    "spread_in": {"min": 36, "max": 120},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Found naturally where the ranges of its two parent species overlap in Tasmania's western highlands, this conifer combines features of both Athrotaxis cupressoides and Athrotaxis selaginoides, with foliage intermediate between the tight scale-leaves of one and the looser, more needle-like growth of the other. It is propagated almost entirely from cuttings in cultivation, since it arises as a natural hybrid and does not breed true from seed. Give it cool summers, reliable moisture and acidic, humus-rich soil, and expect a densely branched, very slow-growing small tree or large shrub over many decades. It is grown almost exclusively by conifer collectors and botanical gardens as a curiosity alongside its parent species.",
+    "sources": ["American Conifer Society", "Royal Tasmanian Botanical Gardens", "Conifers Garden"]
+  }
+]
