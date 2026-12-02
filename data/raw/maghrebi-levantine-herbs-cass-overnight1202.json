@@ -1,0 +1,213 @@
+[
+  {
+    "slug": "thymus-algeriensis",
+    "common_name": "Algerian Thyme (North African Wild Thyme)",
+    "scientific_name": "Thymus algeriensis",
+    "category": "herb",
+    "subcategory": "Maghrebi aromatic culinary/medicinal subshrub",
+    "days_to_germination": {"min": 14, "max": 21},
+    "germination_soil_temp_f": {"min": 65, "max": 75},
+    "days_to_maturity": {"min": 90, "max": 180},
+    "maturity_from": "transplant",
+    "sow_method": "indoor-start",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -6, "max": -4},
+      "note": "Start indoors 4-6 weeks before last frost or set out nursery divisions in spring into lean, sharply drained, rocky or sandy, slightly alkaline soil; this mat-forming thyme of the Algerian and Tunisian garrigue resents heavy or wet ground."
+    },
+    "usda_zones": {"min": 7, "max": 10},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 4, "max": 10},
+    "spread_in": {"min": 12, "max": 20},
+    "sun": "full",
+    "water": "low",
+    "directions": "Plant in full sun in lean, fast-draining, rocky or sandy soil; Thymus algeriensis is a low, cushion-forming woody subshrub native to the stony garrigue and steppe of Algeria, Tunisia, and Morocco, with small grayish-green leaves and pink to lilac summer flowers much visited by bees. Across the Maghreb its aromatic, carvacrol-rich leaves are gathered for herbal tea and used as a thyme-flavored seasoning for meats and stews, and its essential oil has been studied for antimicrobial activity in North African phytochemical research. Water sparingly once established and avoid rich or regularly irrigated beds, which encourage rot and weaken the plant's natural drought tolerance; shear lightly after flowering to maintain a tight, mat-like habit.",
+    "sources": [
+      "Royal Botanic Gardens, Kew — Plants of the World Online: Thymus algeriensis",
+      "Journal of Ethnopharmacology — ethnobotanical surveys of Algerian and Tunisian medicinal flora",
+      "North African essential oil and phytochemistry research literature"
+    ]
+  },
+  {
+    "slug": "thymus-satureioides",
+    "common_name": "Moroccan Thyme (Ass-tir, Red-Stemmed Atlas Thyme)",
+    "scientific_name": "Thymus satureioides",
+    "category": "herb",
+    "subcategory": "Moroccan Atlas Mountains medicinal/culinary subshrub",
+    "days_to_germination": {"min": 14, "max": 21},
+    "germination_soil_temp_f": {"min": 65, "max": 75},
+    "days_to_maturity": {"min": 120, "max": 180},
+    "maturity_from": "seed",
+    "sow_method": "indoor-start",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -8, "max": -6},
+      "note": "Start seed indoors in a warm, sharply drained mix, since seedlings establish slowly; transplant outdoors only after frost danger has passed into lean, rocky, alkaline soil in full sun."
+    },
+    "usda_zones": {"min": 8, "max": 10},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 8, "max": 16},
+    "spread_in": {"min": 12, "max": 24},
+    "sun": "full",
+    "water": "low",
+    "directions": "Thymus satureioides, known locally as ass-tir or azoukni, is a woody thyme endemic to the rocky, calcareous slopes of Morocco's Atlas and Rif mountains, distinguished from common thyme by its often reddish-brown stems and robust, borneol-rich aroma. It is one of the most highly regarded plants in Moroccan traditional medicine, used as a digestive and respiratory tonic and brewed as a strong herbal tea, and its essential oil has been extensively documented in Moroccan phytochemical studies. Grow in full sun in the sharpest possible drainage, since this mountain species is adapted to thin, mineral soils and will decline or rot in rich, wet, or heavy ground; water only during establishment and then sparingly, and shear lightly after bloom to keep the woody framework compact.",
+    "sources": [
+      "Royal Botanic Gardens, Kew — Plants of the World Online: Thymus satureioides",
+      "Moroccan ethnobotanical and essential oil research literature on Atlas Mountain thyme species"
+    ]
+  },
+  {
+    "slug": "artemisia-judaica",
+    "common_name": "Judean Wormwood (Shih, Bedouin Desert Wormwood)",
+    "scientific_name": "Artemisia judaica",
+    "category": "herb",
+    "subcategory": "Levantine and Arabian desert medicinal herb",
+    "days_to_germination": {"min": 14, "max": 28},
+    "germination_soil_temp_f": {"min": 65, "max": 80},
+    "days_to_maturity": {"min": 150, "max": 300},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Direct sow or plant divisions in spring into lean, sharply drained soil in full sun; this true desert subshrub is adapted to arid stony wadis and hillsides and resents rich, moist, or heavy ground."
+    },
+    "usda_zones": {"min": 8, "max": 10},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 12, "max": 24},
+    "spread_in": {"min": 12, "max": 24},
+    "sun": "full",
+    "water": "low",
+    "directions": "Artemisia judaica, called shih by Bedouin herders, is a finely cut, silvery-green aromatic subshrub of the rocky deserts of the Sinai, Negev, Jordan, and Arabian Peninsula. It is a staple of Bedouin herbal tea, traditionally brewed alone or blended with other desert herbs for digestive complaints, colds, and as a folk remedy for blood sugar control, and its monoterpene-rich essential oil and coumarin chemistry have been documented in Middle Eastern ethnobotanical and phytochemical literature. Plant in full sun in lean, mineral, extremely well-drained soil and water only sparingly once established, since this desert native is intolerant of humidity and wet feet; cut back hard in early spring to encourage fresh silvery new growth for harvest.",
+    "sources": [
+      "Royal Botanic Gardens, Kew — Plants of the World Online: Artemisia judaica",
+      "Ethnobotanical literature on Bedouin and Sinai/Negev desert medicinal plants"
+    ]
+  },
+  {
+    "slug": "origanum-glandulosum",
+    "common_name": "Algerian Oregano (Maghrebi Za'atar Oregano)",
+    "scientific_name": "Origanum glandulosum",
+    "category": "herb",
+    "subcategory": "Maghrebi za'atar culinary herb",
+    "days_to_germination": {"min": 10, "max": 21},
+    "germination_soil_temp_f": {"min": 65, "max": 75},
+    "days_to_maturity": {"min": 90, "max": 120},
+    "maturity_from": "transplant",
+    "sow_method": "indoor-start",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -6, "max": -4},
+      "note": "Start indoors 4-6 weeks before last frost and transplant out into well-drained soil in full sun after frost danger has passed, as is standard for oregano species."
+    },
+    "usda_zones": {"min": 7, "max": 9},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 12, "max": 24},
+    "spread_in": {"min": 12, "max": 18},
+    "sun": "full",
+    "water": "low",
+    "directions": "Origanum glandulosum is a near-endemic oregano of the Tell Atlas and mountain regions of Algeria, Tunisia, and Morocco, used across the Maghreb as a pungent, carvacrol-rich seasoning similar to Mediterranean oregano and as an ingredient in regional herb blends. It is also a long-used folk remedy for coughs, colds, and digestive upset, and its essential oil has been the subject of a substantial body of North African antimicrobial and antioxidant research. Grow it exactly as other culinary oreganos: full sun, moderate to lean fertility, and excellent drainage, cutting plants back hard after flowering to encourage fresh, tender growth for the kitchen and to keep the woody-based perennial from becoming sparse and leggy.",
+    "sources": [
+      "Royal Botanic Gardens, Kew — Plants of the World Online: Origanum glandulosum",
+      "Algerian and Tunisian essential oil and phytochemistry research literature"
+    ]
+  },
+  {
+    "slug": "cymbopogon-schoenanthus",
+    "common_name": "Camel Grass (Geranium Grass, Halfa Barr)",
+    "scientific_name": "Cymbopogon schoenanthus",
+    "category": "herb",
+    "subcategory": "North African and Arabian desert tea grass",
+    "days_to_germination": {"min": 14, "max": 21},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 90, "max": 120},
+    "maturity_from": "transplant",
+    "sow_method": "indoor-start",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 2},
+      "note": "Start seed indoors in warmth or plant divisions after the last frost once soil has warmed; camel grass is a true desert grass and is damaged by cold, wet conditions."
+    },
+    "usda_zones": {"min": 9, "max": 11},
+    "spacing_in": {"min": 18, "max": 24},
+    "height_in": {"min": 24, "max": 48},
+    "spread_in": {"min": 18, "max": 36},
+    "sun": "full",
+    "water": "low",
+    "directions": "Camel grass is a clump-forming aromatic grass of the Sahara, Arabian Peninsula, and desert regions extending to Iran and Pakistan, long gathered by desert pastoralists under names such as halfa barr or nafea for herbal tea and folk remedies for digestive complaints. Its geraniol-rich essential oil was historically distilled as a cheaper substitute for true geranium oil in the perfume trade before cultivated Pelargonium largely replaced it, and the species remains well documented in surveys of Arabian and Saharan desert flora. Grow in full sun in lean, fast-draining sandy soil and water sparingly, since this grass is adapted to extreme heat and drought; where winters bring hard frost, grow it in a container and overwinter indoors, since it is tender and will not survive sustained freezing.",
+    "sources": [
+      "Royal Botanic Gardens, Kew — Plants of the World Online: Cymbopogon schoenanthus",
+      "Ethnobotanical literature on Arabian Peninsula and Saharan desert flora"
+    ]
+  },
+  {
+    "slug": "salvia-aegyptiaca",
+    "common_name": "Egyptian Sage (Arabian Desert Sage)",
+    "scientific_name": "Salvia aegyptiaca",
+    "category": "herb",
+    "subcategory": "Egyptian and Arabian desert medicinal herb",
+    "days_to_germination": {"min": 14, "max": 28},
+    "germination_soil_temp_f": {"min": 65, "max": 80},
+    "days_to_maturity": {"min": 150, "max": 300},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Direct sow or plant divisions in spring into lean, sharply drained, sandy or rocky soil in full sun; this desert sage declines quickly in rich, moist, or heavy ground."
+    },
+    "usda_zones": {"min": 8, "max": 10},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 8, "max": 16},
+    "spread_in": {"min": 12, "max": 20},
+    "sun": "full",
+    "water": "low",
+    "directions": "Salvia aegyptiaca is a low, woolly-silver desert subshrub found across the sandy and rocky deserts of Egypt, the Sinai, and the wider Arabian Peninsula into Iran and Pakistan, where it is a long-used element of local folk medicine, infused for digestive and respiratory complaints and sometimes burned or brewed as a tea substitute. Its dense covering of white hairs over small gray-green leaves is a classic desert adaptation that also makes it a striking silver accent in a dry garden. Grow in full sun in the leanest, best-drained soil available and water only during establishment, then sparingly, since the plant is extremely drought-tolerant and intolerant of humidity, heavy soil, or overwatering; trim lightly after flowering to maintain a tidy mound.",
+    "sources": [
+      "Royal Botanic Gardens, Kew — Plants of the World Online: Salvia aegyptiaca",
+      "Ethnobotanical literature on Egyptian and Arabian Peninsula desert flora"
+    ]
+  },
+  {
+    "slug": "satureja-khuzistanica",
+    "common_name": "Persian Savory (Marzeh, Khuzestan Savory)",
+    "scientific_name": "Satureja khuzistanica",
+    "category": "herb",
+    "subcategory": "Persian culinary herb",
+    "days_to_germination": {"min": 10, "max": 21},
+    "germination_soil_temp_f": {"min": 65, "max": 75},
+    "days_to_maturity": {"min": 90, "max": 120},
+    "maturity_from": "transplant",
+    "sow_method": "indoor-start",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -6, "max": -4},
+      "note": "Start indoors 4-6 weeks before last frost and transplant out after frost danger passes into lean, well-drained soil in full sun, following standard practice for Satureja species."
+    },
+    "usda_zones": {"min": 7, "max": 9},
+    "spacing_in": {"min": 10, "max": 14},
+    "height_in": {"min": 12, "max": 20},
+    "spread_in": {"min": 12, "max": 18},
+    "sun": "full",
+    "water": "low",
+    "directions": "Satureja khuzistanica, called marzeh in Persian, is a woody-based aromatic subshrub native to the Zagros Mountains of Khuzestan province in southwestern Iran, where it is gathered both as a kitchen herb, used much like oregano or thyme to season stews, grilled meats, and cheese, and for its essential oil, which has drawn considerable attention in Iranian research for its unusually high carvacrol content and strong antimicrobial activity. Grow it as a classic Mediterranean-type culinary herb: full sun, lean to moderately fertile soil with excellent drainage, and restrained watering once established, since wet, heavy soil is far more likely to kill the plant than cold or drought. Harvest sprigs regularly through the growing season and shear plants back after flowering to keep growth dense and productive.",
+    "sources": [
+      "Royal Botanic Gardens, Kew — Plants of the World Online: Satureja khuzistanica",
+      "Iranian essential oil and antimicrobial phytochemistry research literature"
+    ]
+  }
+]

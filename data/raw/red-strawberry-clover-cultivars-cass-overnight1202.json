@@ -1,0 +1,157 @@
+[
+  {
+    "slug": "altaswede-red-clover",
+    "common_name": "Altaswede Red Clover (Extreme Winter-Hardy Prairie Red Clover)",
+    "scientific_name": "Trifolium pratense 'Altaswede'",
+    "category": "cover-crop",
+    "subcategory": "legume",
+    "days_to_germination": {"min": 5, "max": 10},
+    "germination_soil_temp_f": {"min": 40, "max": 75},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "first_frost",
+      "weeks_from_anchor": {"min": -8, "max": -4},
+      "note": "Sow 4-8 weeks before first fall frost on a firm seedbed, or frost-seed into standing winter grain in late winter; Altaswede was selected in Alberta for the exceptional winter survival that lets it overwinter reliably on the northern Canadian Prairies and Northern Plains where ordinary red clover cultivars winterkill."
+    },
+    "usda_zones": {"min": 2, "max": 7},
+    "spacing_in": {"min": 1, "max": 2},
+    "height_in": {"min": 12, "max": 22},
+    "spread_in": {"min": 6, "max": 12},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Altaswede is a single-cut, medium red clover developed and increased in Alberta, where it became the standard red clover for short-season, cold-winter growing regions across the Canadian Prairies and the northern U.S. Great Plains. Broadcast or drill inoculated seed onto a firm, weed-free seedbed in late summer or very early fall so plants establish a crown before freeze-up, or frost-seed onto a thin stand of winter wheat or rye in late winter so freeze-thaw cycles work the seed into the soil surface. Its outstanding winter hardiness lets stands survive prairie winters with minimal snow cover that would kill southern-bred red clover types, after which it puts on strong spring regrowth and fixes substantial nitrogen for a following small-grain or row crop. Terminate at early bloom by mowing or incorporation for maximum nitrogen release, or leave for a single hay or green-manure cutting before plow-down.",
+    "sources": [
+      "Alberta Agriculture and Forestry — Forage Crop Production Guide",
+      "Saskatchewan Forage Council — Forage Variety Information",
+      "University of Minnesota Extension — Red Clover Production"
+    ]
+  },
+  {
+    "slug": "kenstar-red-clover",
+    "common_name": "Kenstar Red Clover (Improved Disease-Resistant Double-Cut Red Clover)",
+    "scientific_name": "Trifolium pratense 'Kenstar'",
+    "category": "cover-crop",
+    "subcategory": "legume",
+    "days_to_germination": {"min": 5, "max": 10},
+    "germination_soil_temp_f": {"min": 40, "max": 75},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "first_frost",
+      "weeks_from_anchor": {"min": -8, "max": -4},
+      "note": "Sow 4-8 weeks before first fall frost, or frost-seed in late winter into thin winter grain; Kenstar was released by the Kentucky Agricultural Experiment Station as an improved, higher-yielding companion to the older Kenland cultivar, with stronger resistance to northern anthracnose and powdery mildew."
+    },
+    "usda_zones": {"min": 3, "max": 8},
+    "spacing_in": {"min": 1, "max": 2},
+    "height_in": {"min": 14, "max": 26},
+    "spread_in": {"min": 6, "max": 12},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Kenstar is a double-cut red clover released by the Kentucky Agricultural Experiment Station as a yield and disease-resistance improvement over the long-standard Kenland cultivar, with better tolerance of northern anthracnose and powdery mildew that let it persist and regrow more vigorously after cutting or grazing across the Midwest and Upper South. Broadcast or drill inoculated seed at a standard red clover rate onto a prepared bed in late summer or early fall, or frost-seed into thinning winter grain or an older pasture sod in late winter so freeze-thaw action pulls seed into the soil. It establishes quickly, overwinters reliably, and produces a strong first-cut hay or grazing flush in late spring followed by solid regrowth for a second cutting, fixing substantial nitrogen that benefits a following corn or small-grain crop. Terminate or take a final cutting at early bloom for maximum biomass and nitrogen contribution before incorporation.",
+    "sources": [
+      "University of Kentucky Cooperative Extension — Forage Variety Trials",
+      "USDA Natural Resources Conservation Service — Cover Crop Species Guides",
+      "SARE (Sustainable Agriculture Research and Education) — Cover Crop Chart"
+    ]
+  },
+  {
+    "slug": "arlington-red-clover",
+    "common_name": "Arlington Red Clover (USDA-ARS High-Persistence Dairy Forage Clover)",
+    "scientific_name": "Trifolium pratense 'Arlington'",
+    "category": "cover-crop",
+    "subcategory": "legume",
+    "days_to_germination": {"min": 5, "max": 10},
+    "germination_soil_temp_f": {"min": 40, "max": 75},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "first_frost",
+      "weeks_from_anchor": {"min": -8, "max": -4},
+      "note": "Sow 4-8 weeks before first fall frost, or frost-seed in late winter; Arlington was released by the USDA-ARS US Dairy Forage Research Center in Wisconsin, bred for the extended multi-year stand persistence that Upper Midwest dairy and cash-grain rotations need from a double-cut red clover."
+    },
+    "usda_zones": {"min": 3, "max": 8},
+    "spacing_in": {"min": 1, "max": 2},
+    "height_in": {"min": 14, "max": 26},
+    "spread_in": {"min": 6, "max": 12},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Arlington is a double-cut red clover developed by the USDA-ARS US Dairy Forage Research Center in Wisconsin specifically for the stand persistence that Upper Midwest dairy and cash-grain growers need to get a full second or even third productive year out of a red clover seeding, rather than the single strong year typical of older cultivars. Broadcast or drill inoculated seed onto a firm seedbed in late summer, or frost-seed into a thinning winter grain stand in late winter, and expect reliable establishment followed by vigorous regrowth after each hay or grazing cut through at least two growing seasons. Its persistence makes it well suited to rotations where red clover doubles as both a forage crop and a nitrogen-building cover crop ahead of corn, since a second or third year of stand means more total nitrogen fixed per seeding. Take a final cutting or terminate at early bloom to capture maximum nitrogen before incorporation.",
+    "sources": [
+      "USDA Agricultural Research Service — US Dairy Forage Research Center",
+      "University of Wisconsin Team Forage — Red Clover Variety Information",
+      "SARE (Sustainable Agriculture Research and Education) — Cover Crop Chart"
+    ]
+  },
+  {
+    "slug": "haifa-strawberry-clover",
+    "common_name": "Haifa Strawberry Clover (Standard Saline- and Wet-Soil-Tolerant Pasture Clover)",
+    "scientific_name": "Trifolium fragiferum 'Haifa'",
+    "category": "cover-crop",
+    "subcategory": "perennial legume",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 50, "max": 65},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Direct sow inoculated seed into moist, heavy, or saline-affected soil in spring; Haifa, a selection originating near Haifa, Israel, became the most widely planted strawberry clover cultivar in California and Australian irrigated pasture systems."
+    },
+    "usda_zones": {"min": 6, "max": 10},
+    "spacing_in": {"min": 6, "max": 12},
+    "height_in": {"min": 4, "max": 8},
+    "spread_in": {"min": 12, "max": 24},
+    "sun": "full",
+    "water": "high",
+    "directions": "Haifa is a low-growing, stoloniferous strawberry clover selection originating from material collected near Haifa, Israel, and it became the standard commercial strawberry clover cultivar in California irrigated pastures and Australian saline-pasture systems because of its reliable establishment on wet, saline, and alkaline soils that limit white and red clover. Direct sow inoculated seed into a firm, moist seedbed in spring and expect a creeping mat that spreads by surface stolons rather than an upright stand, rooting at the nodes to form a dense, flood- and salt-tolerant ground cover. Once established it persists for years under heavy grazing or mowing, fixes nitrogen even in marginal saline seep areas, and produces the species' characteristic inflated, strawberry-like seed heads. It performs best in permanent plantings such as irrigated pasture, orchard or vineyard floor cover, and reclaimed saline or waterlogged ground rather than annual rotation beds.",
+    "sources": [
+      "USDA Natural Resources Conservation Service Plant Materials Program",
+      "University of California Cooperative Extension — Irrigated Pasture Guidelines",
+      "New South Wales Department of Primary Industries — Pasture Variety Guide"
+    ]
+  },
+  {
+    "slug": "oconnors-strawberry-clover",
+    "common_name": "O'Connor's Strawberry Clover (Western Australian Saline-Pasture Clover)",
+    "scientific_name": "Trifolium fragiferum \"O'Connor's\"",
+    "category": "cover-crop",
+    "subcategory": "perennial legume",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 50, "max": 65},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Direct sow inoculated seed with the autumn break in Mediterranean-climate pasture regions, or in spring in frost-free irrigated country; O'Connor's was selected in Western Australia for persistence on saline and seasonally waterlogged pasture land."
+    },
+    "usda_zones": {"min": 6, "max": 10},
+    "spacing_in": {"min": 6, "max": 12},
+    "height_in": {"min": 4, "max": 8},
+    "spread_in": {"min": 12, "max": 24},
+    "sun": "full",
+    "water": "high",
+    "directions": "O'Connor's is a strawberry clover cultivar selected in Western Australia for dryland-salinity-affected and seasonally waterlogged pasture country, where it has long been sown alongside other strawberry clover types to hold productive ground cover on land too salt- or water-affected for subterranean clover or ryegrass. Direct sow inoculated seed onto a firm seedbed with the autumn break in Mediterranean-climate pasture regions, or in spring where soils stay moist through irrigation, and expect a low, stoloniferous mat that roots at the nodes and spreads outward from the original sowing. Once established it tolerates both salt-affected soil and periods of standing water far better than white clover, persisting under grazing for many years while contributing nitrogen to the surrounding pasture sward. It is best used in permanent saline-pasture rehabilitation, waterway buffers, and irrigated pasture mixes rather than short-term annual rotations.",
+    "sources": [
+      "Department of Primary Industries and Regional Development, Western Australia — Pasture Variety Notes",
+      "CSIRO — Pasture Legumes for Salt- and Waterlogging-Affected Land",
+      "Australian Seed Federation — Pasture Cultivar Register"
+    ]
+  }
+]

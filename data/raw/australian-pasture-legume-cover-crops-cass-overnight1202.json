@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "rivendel-white-clover",
+    "common_name": "Rivendel White Clover (Small-Leaved Persistent Grazing & Cover Crop Clover)",
+    "scientific_name": "Trifolium repens 'Rivendel'",
+    "category": "cover-crop",
+    "subcategory": "legume",
+    "days_to_germination": {"min": 5, "max": 10},
+    "germination_soil_temp_f": {"min": 50, "max": 70},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "first_frost",
+      "weeks_from_anchor": {"min": -8, "max": 0},
+      "note": "Sow in late summer to fall, or early spring once soil is workable; Rivendel was bred by DLF in Denmark for short rhizomes and small leaves that tolerate close, continuous grazing while holding its ground against grasses."
+    },
+    "usda_zones": {"min": 3, "max": 9},
+    "spacing_in": {"min": 2, "max": 4},
+    "height_in": {"min": 4, "max": 8},
+    "spread_in": {"min": 10, "max": 20},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Broadcast inoculated seed onto a firm, weed-free seedbed at a shallow depth, since this small-leaved clover establishes best with good seed-to-soil contact rather than deep burial. Rivendel was selected in Denmark for exceptional winter survival and resistance to clover rot and nematodes, qualities that let it persist for years under repeated mowing or grazing where larger-leaved white clovers thin out. Its short rhizome growth habit keeps it low and dense, so it works well as a nitrogen-fixing living mulch between orchard or vineyard rows as well as in long-term pasture mixes. Mow periodically to limit shading from taller companion species and keep the stand thick.",
+    "sources": [
+      "DLF Seeds A/S — Rivendel White Clover Variety Profile",
+      "King's AgriSeeds — Rivendel White Clover",
+      "Oregon State University Forage Information System"
+    ]
+  },
+  {
+    "slug": "aberace-micro-clover",
+    "common_name": "Aberace Micro Clover (Dwarf Grazing-Tolerant White Clover Ground Cover)",
+    "scientific_name": "Trifolium repens 'Aberace'",
+    "category": "cover-crop",
+    "subcategory": "legume",
+    "days_to_germination": {"min": 5, "max": 10},
+    "germination_soil_temp_f": {"min": 50, "max": 70},
+    "days_to_maturity": {"min": 50, "max": 80},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 8},
+      "note": "Sow in spring or late summer onto a fine, firm seedbed; Aberace carries the smallest leaf of the commercially available white clovers, letting it hug the soil surface under vine rows, orchard alleys, or mixed lawns without competing tall growth."
+    },
+    "usda_zones": {"min": 4, "max": 9},
+    "spacing_in": {"min": 1, "max": 3},
+    "height_in": {"min": 2, "max": 5},
+    "spread_in": {"min": 8, "max": 16},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Rake or drill a very light rate of inoculated seed into a firm, fine-textured seedbed, since Aberace's tiny seed needs shallow, uniform coverage rather than deep planting. Its dwarf habit and unusually small leaf size let it form a dense living carpet that withstands foot traffic, mowing, and continuous grazing better than standard white clover types, making it a favorite for covering the soil between vine or tree rows. Because it stays so low, it rarely needs mowing to keep it from shading neighboring plants, though it benefits from a soil pH near neutral for best nodulation and nitrogen fixation. Expect it to spread slowly by stolons and thicken into a weed-suppressing mat over one to two seasons.",
+    "sources": [
+      "Cerience — Aberace White Clover Technical Sheet",
+      "Great Basin Seeds — Aberace Micro Clover",
+      "University of Florida IFAS Extension — Cool-Season Forage Variety Recommendations (SS-AGR-84/AA266)"
+    ]
+  },
+  {
+    "slug": "bartolo-bladder-clover",
+    "common_name": "Bartolo Bladder Clover (Hard-Seeded Self-Regenerating Cover Legume)",
+    "scientific_name": "Trifolium spumosum 'Bartolo'",
+    "category": "cover-crop",
+    "subcategory": "legume",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 55, "max": 70},
+    "days_to_maturity": {"min": 95, "max": 115},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Sow with the opening autumn rains onto a mildly acid to alkaline sandy loam or loam; Bartolo was the first bladder clover cultivar released commercially and flowers roughly fifteen weeks after emergence."
+    },
+    "usda_zones": {"min": 8, "max": 10},
+    "spacing_in": {"min": 2, "max": 4},
+    "height_in": {"min": 8, "max": 16},
+    "spread_in": {"min": 6, "max": 12},
+    "sun": "full",
+    "water": "low",
+    "directions": "Broadcast or drill inoculated seed shallowly right after the first substantial autumn rain breaks the dry season, since this annual legume needs moisture to germinate and will not reliably establish on stored soil moisture alone. Bartolo grows as a semi-erect, branching annual that fixes nitrogen through winter and spring, then sets its distinctive inflated seed pods, which let it shed and bury seed even on hard-setting ground where subterranean clover often fails to regenerate. It tolerates moderate feeding by blue-green aphid and lucerne flea with little loss of stand and shows little sensitivity to clover scorch, making it a reliable self-reseeding option for a dryland rotation. Terminate by grazing, mowing, or herbicide once seed set is complete to let the stand carry over into the following autumn.",
+    "sources": [
+      "NSW Department of Primary Industries — Primefact 962: Bladder Clover",
+      "Pasture Genetics — AGWEST Bartolo Bladder Clover",
+      "Meat & Livestock Australia — Using Bladder Clover to Increase Crop and Livestock Production"
+    ]
+  },
+  {
+    "slug": "casbah-biserrula",
+    "common_name": "Casbah Biserrula (Early-Maturing Hard-Seeded Pasture Legume Cover Crop)",
+    "scientific_name": "Biserrula pelecinus 'Casbah'",
+    "category": "cover-crop",
+    "subcategory": "legume",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 55, "max": 70},
+    "days_to_maturity": {"min": 90, "max": 110},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Sow in autumn with the break of season onto well-drained sandy loam to clay loam; Casbah was the original registered biserrula cultivar and flowers roughly fourteen to fifteen weeks after a mid-autumn sowing."
+    },
+    "usda_zones": {"min": 8, "max": 10},
+    "spacing_in": {"min": 2, "max": 4},
+    "height_in": {"min": 8, "max": 20},
+    "spread_in": {"min": 6, "max": 12},
+    "sun": "full",
+    "water": "low",
+    "directions": "Drill or broadcast seed treated with the specific biserrula-group inoculant soon after opening autumn rains, since this slender, upright annual legume depends on that dedicated rhizobium strain for effective nodulation and nitrogen fixation. Casbah matures earlier than later-maturing biserrula cultivars and carries a very high proportion of hard seed through its first winter, giving it strong protection against false breaks and reliable self-regeneration in following years. It does not handle waterlogging or prolonged inundation, so it performs best on free-draining ground rather than low-lying or poorly drained paddocks. Because biserrula poses little bloat risk to grazing livestock, Casbah doubles as both a soil-building green manure and a safe forage legume ahead of a following grain or vegetable crop.",
+    "sources": [
+      "NSW Department of Primary Industries — Primefact 632: Biserrula",
+      "Register of Australian Herbage Plant Cultivars — Biserrula pelecinus cv. Casbah",
+      "Department of Primary Industries and Regional Development, Western Australia — Bulletin 4805: Growing Biserrula"
+    ]
+  },
+  {
+    "slug": "mauro-biserrula",
+    "common_name": "Mauro Biserrula (Mid-to-Late-Maturing Pasture Legume Cover Crop)",
+    "scientific_name": "Biserrula pelecinus 'Mauro'",
+    "category": "cover-crop",
+    "subcategory": "legume",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 55, "max": 70},
+    "days_to_maturity": {"min": 105, "max": 125},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Sow in autumn onto acidic to alkaline sandy loam or clay loam in higher-rainfall districts; Mauro flowers about two weeks later than Casbah biserrula and is suited to longer growing seasons."
+    },
+    "usda_zones": {"min": 8, "max": 10},
+    "spacing_in": {"min": 2, "max": 4},
+    "height_in": {"min": 8, "max": 20},
+    "spread_in": {"min": 6, "max": 12},
+    "sun": "full",
+    "water": "low",
+    "directions": "Drill or broadcast seed inoculated with the dedicated biserrula rhizobium strain after the autumn break, aiming for a slightly later sowing window than you would use for earlier-maturing biserrula types. Mauro's lower hard-seed carryover compared with Casbah means a larger share of its seed is ready to germinate the following autumn, which translates into stronger second-year regeneration in pastures that are cropped only occasionally. Its later flowering date extends the period over which it fixes nitrogen and produces grazeable biomass, making it a good fit for medium-to-higher rainfall country rather than short, dry growing seasons. As with other biserrula types, bloat risk to livestock is low, so a stand can be grazed as well as terminated and incorporated as a green manure.",
+    "sources": [
+      "Register of Australian Herbage Plant Cultivars — Mauro: A Mid to Late Maturing Cultivar of Biserrula",
+      "Department of Primary Industries and Regional Development, Western Australia — Bulletin 4805: Growing Biserrula",
+      "NSW Department of Primary Industries — Primefact 632: Biserrula"
+    ]
+  },
+  {
+    "slug": "prima-gland-clover",
+    "common_name": "Prima Gland Clover (Early-Maturing Self-Regenerating Cover Legume)",
+    "scientific_name": "Trifolium glanduliferum 'Prima'",
+    "category": "cover-crop",
+    "subcategory": "legume",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 55, "max": 70},
+    "days_to_maturity": {"min": 80, "max": 100},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Sow in autumn onto well-drained to mildly waterlogged ground; Prima is the main commercial gland clover cultivar and matures about as early as Dalkeith subterranean clover."
+    },
+    "usda_zones": {"min": 8, "max": 10},
+    "spacing_in": {"min": 2, "max": 4},
+    "height_in": {"min": 12, "max": 20},
+    "spread_in": {"min": 6, "max": 12},
+    "sun": "full",
+    "water": "low",
+    "directions": "Broadcast or drill the very small, yellow seed shallowly after the autumn break of season, since Prima establishes an erect to semi-erect, freely branching stand that can reach knee height by spring. Its many-flowered, globular heads open pale pink-white and deepen to a mauve-pink as they mature, a useful visual cue for timing grazing removal or termination before the hard-seeded pods drop. Prima shows good natural resistance to red-legged earth mite, blue-green aphid, and cowpea aphid, reducing the need for early-season insect control compared with many other annual pasture legumes. Because it is aerial-seeding and self-regenerating, allowing at least part of a stand to complete its cycle each year builds a seed bank that can re-establish the cover crop from volunteer seed in subsequent seasons.",
+    "sources": [
+      "Department of Primary Industries and Regional Development, Western Australia — Prima Gland Clover",
+      "Pastures Australia — Factsheet: Gland Clover",
+      "CSIRO / Register of Australian Herbage Plant Cultivars"
+    ]
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "slug": "broadleaf-dock",
+    "common_name": "Broadleaf Dock (Bitter Dock)",
+    "scientific_name": "Rumex obtusifolius",
+    "category": "vegetable",
+    "subcategory": "wild edible green",
+    "days_to_germination": {"min": 10, "max": 21},
+    "germination_soil_temp_f": {"min": 50, "max": 70},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -4, "max": 2},
+      "note": "Direct sow or transplant divisions into moist, fertile, slightly acidic soil in partial shade to full sun along disturbed ground, pasture edges, or ditch banks; broadleaf dock is a vigorous perennial that naturalizes readily from a deep, hard-to-remove taproot, so site it in a contained bed."
+    },
+    "usda_zones": {"min": 4, "max": 9},
+    "spacing_in": {"min": 14, "max": 20},
+    "height_in": {"min": 20, "max": 48},
+    "spread_in": {"min": 14, "max": 24},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Direct sow or transplant divisions into moist, fertile, slightly acidic soil in partial shade to full sun along disturbed ground, pasture edges, or ditch banks, where this vigorous perennial dock naturalizes readily from a deep, hard-to-remove taproot. Harvest the youngest spring leaves before flower stalks rise; they carry a sharp, mineral bitterness that mellows with a change of boiling water and makes a traditional potherb across much of its native Eurasian range. The broad, wavy-margined leaves have long been used to soothe stinging-nettle rashes in the field, and the astringent root has a history of use as a digestive bitter in folk herbalism. Site it in a contained bed, since broadleaf dock self-sows freely and persists for years once its taproot is established.",
+    "sources": [
+      "Plants for a Future (pfaf.org)",
+      "Richard Mabey: Food for Free",
+      "USDA PLANTS Database",
+      "University of Wisconsin Extension — Weed Science"
+    ]
+  },
+  {
+    "slug": "fiddle-dock",
+    "common_name": "Fiddle Dock",
+    "scientific_name": "Rumex pulcher",
+    "category": "vegetable",
+    "subcategory": "wild edible green",
+    "days_to_germination": {"min": 10, "max": 20},
+    "germination_soil_temp_f": {"min": 55, "max": 75},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": -6, "max": -2},
+      "note": "Direct sow in average, well-drained soil in partial shade to full sun along grassy banks or waste ground in late summer to fall; fiddle dock is a Mediterranean perennial named for the violin-shaped lower leaves of its basal rosette."
+    },
+    "usda_zones": {"min": 6, "max": 10},
+    "spacing_in": {"min": 10, "max": 14},
+    "height_in": {"min": 8, "max": 24},
+    "spread_in": {"min": 10, "max": 20},
+    "sun": "partial",
+    "water": "low",
+    "directions": "Direct sow in average, well-drained soil in partial shade to full sun along grassy banks, olive groves, or waste ground; fiddle dock is a Mediterranean perennial named for the violin-shaped lower leaves of its basal rosette. Gather young, pre-flowering leaves in late winter and early spring, when they are picked as part of the mixed wild 'horta' greens of Greek and Cypriot kitchens, usually boiled briefly to tame their tartness before dressing with olive oil and lemon. It tolerates poor, dry, rocky soil and part-day shade better than most docks, making it a useful self-sowing perennial green for a warm-climate foraging bed. Remove flowering stalks before seed set to limit its spread, since it naturalizes freely from seed.",
+    "sources": [
+      "Plants for a Future (pfaf.org)",
+      "Royal Horticultural Society — Plant Selector",
+      "USDA PLANTS Database"
+    ]
+  },
+  {
+    "slug": "water-dock",
+    "common_name": "Water Dock",
+    "scientific_name": "Rumex hydrolapathum",
+    "category": "vegetable",
+    "subcategory": "wild edible green",
+    "days_to_germination": {"min": 14, "max": 28},
+    "germination_soil_temp_f": {"min": 50, "max": 68},
+    "days_to_maturity": {"min": 70, "max": 100},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Direct sow onto consistently wet mud or saturated soil at a pond margin, ditch, or stream edge in partial shade; water dock is the largest native European dock and needs permanently moist to wet ground."
+    },
+    "usda_zones": {"min": 4, "max": 8},
+    "spacing_in": {"min": 24, "max": 36},
+    "height_in": {"min": 36, "max": 72},
+    "spread_in": {"min": 24, "max": 36},
+    "sun": "partial",
+    "water": "high",
+    "directions": "Direct sow onto consistently wet mud or saturated soil at a pond margin, ditch, or stream edge in partial shade; water dock is the largest native European dock, forming an imposing clump of long, lance-shaped leaves above the waterline. Young unfurling shoots in early spring have traditionally been peeled and cooked much like rhubarb to cut their bitterness, though the plant is more often grown for its thick, tannin-rich roots, long used in folk medicine as an astringent for skin complaints and historically as a source of yellow-brown dye. It needs permanently moist to wet ground and will not thrive in an ordinary dry border. Give it plenty of room at the water's edge, since mature plants can tower well over head height in bloom.",
+    "sources": [
+      "Plants for a Future (pfaf.org)",
+      "Richard Mabey: Food for Free",
+      "Royal Horticultural Society — Plant Selector"
+    ]
+  },
+  {
+    "slug": "large-bittercress",
+    "common_name": "Large Bittercress",
+    "scientific_name": "Cardamine amara",
+    "category": "vegetable",
+    "subcategory": "wild edible spring green",
+    "days_to_germination": {"min": 10, "max": 21},
+    "germination_soil_temp_f": {"min": 45, "max": 60},
+    "days_to_maturity": {"min": 30, "max": 50},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": -8, "max": -4},
+      "note": "Direct sow in consistently wet, humus-rich soil in partial to full shade at a woodland spring, seep, or shaded streamside; large bittercress needs cold, moving or seeping water and will not persist in dry shade."
+    },
+    "usda_zones": {"min": 4, "max": 8},
+    "spacing_in": {"min": 6, "max": 10},
+    "height_in": {"min": 4, "max": 16},
+    "spread_in": {"min": 6, "max": 12},
+    "sun": "shade",
+    "water": "high",
+    "directions": "Direct sow in consistently wet to saturated, humus-rich soil in partial to full shade at a woodland spring, seep, or shaded streamside; large bittercress is a low rosette-forming European perennial of cool, flowing water margins. The glossy, pinnately divided leaves carry a sharp, peppery bite much like true watercress and are gathered fresh through late winter and early spring for salads or as a potherb, before clusters of small white, purple-anthered flowers appear. It requires cold, moving or seeping water and will not persist in standing heat or dry shade. Site it beside a spring-fed rill or rain garden edge where the soil never dries out.",
+    "sources": [
+      "Plants for a Future (pfaf.org)",
+      "Royal Horticultural Society — Plant Selector",
+      "Richard Mabey: Food for Free"
+    ]
+  },
+  {
+    "slug": "wavy-bittercress",
+    "common_name": "Wavy Bittercress (Woodland Bittercress)",
+    "scientific_name": "Cardamine flexuosa",
+    "category": "vegetable",
+    "subcategory": "cool-season wild salad green",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 45, "max": 65},
+    "days_to_maturity": {"min": 30, "max": 45},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "soil_workable",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Direct sow in moist, humus-rich garden soil in partial shade beneath trees, shrub borders, or shaded raised beds as soon as soil can be worked; wavy bittercress self-sows readily in cool, damp conditions."
+    },
+    "usda_zones": {"min": 4, "max": 9},
+    "spacing_in": {"min": 4, "max": 6},
+    "height_in": {"min": 4, "max": 12},
+    "spread_in": {"min": 4, "max": 10},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Direct sow in moist, humus-rich garden soil in partial shade beneath trees, shrub borders, or shaded raised beds; wavy bittercress is a low, fast-cycling European mustard-family green that self-sows readily in cool, damp woodland conditions and has naturalized widely as a shade-tolerant garden weed. The small pinnate leaves carry a clean, peppery, cress-like bite and are picked young for salads and garnishes, much like its cousin hairy bittercress. Plants form flat rosettes and bolt quickly to seed in warm weather, so harvest continuously through the cool season rather than waiting for full-size growth. It thrives in the same damp, shaded bed conditions where it is usually pulled as a weed, making it an easy, no-fuss shade green once intentionally sown.",
+    "sources": [
+      "Plants for a Future (pfaf.org)",
+      "Royal Horticultural Society — Plant Selector",
+      "USDA PLANTS Database"
+    ]
+  },
+  {
+    "slug": "creeping-yellowcress",
+    "common_name": "Creeping Yellowcress",
+    "scientific_name": "Rorippa sylvestris",
+    "category": "vegetable",
+    "subcategory": "wild edible green",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 50, "max": 70},
+    "days_to_maturity": {"min": 35, "max": 55},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -2, "max": 4},
+      "note": "Direct sow onto consistently moist, fertile soil in partial shade along ditch banks, damp lawn edges, or streamside beds; creeping yellowcress spreads by both seed and running roots in wet, disturbed ground."
+    },
+    "usda_zones": {"min": 4, "max": 9},
+    "spacing_in": {"min": 8, "max": 12},
+    "height_in": {"min": 4, "max": 16},
+    "spread_in": {"min": 12, "max": 24},
+    "sun": "partial",
+    "water": "high",
+    "directions": "Direct sow onto consistently moist, fertile soil in partial shade along ditch banks, damp lawn edges, or streamside beds; creeping yellowcress is a low, stoloniferous European relative of watercress that spreads by both seed and running roots in wet, disturbed ground. The deeply pinnate leaves carry a mild, peppery bite similar to garden cress and are harvested young, before the small four-petaled yellow flowers open on branching stems. It tolerates shade and periodic flooding far better than most salad greens, making it useful for damp, part-shaded spots where little else thrives as an edible. Contain plantings at the edge of a bed, since its creeping roots spread beyond where they are sown.",
+    "sources": [
+      "Plants for a Future (pfaf.org)",
+      "USDA PLANTS Database",
+      "Illinois Wildflowers"
+    ]
+  },
+  {
+    "slug": "great-yellowcress",
+    "common_name": "Great Yellowcress (Wild Watercress)",
+    "scientific_name": "Rorippa amphibia",
+    "category": "vegetable",
+    "subcategory": "wild edible green",
+    "days_to_germination": {"min": 10, "max": 18},
+    "germination_soil_temp_f": {"min": 50, "max": 70},
+    "days_to_maturity": {"min": 40, "max": 60},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Direct sow or transplant divisions into consistently wet, fertile soil in partial shade at a pond margin, ditch, or slow stream edge; great yellowcress roots readily from both seed and creeping stems in shallow water and wet mud."
+    },
+    "usda_zones": {"min": 4, "max": 8},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 12, "max": 40},
+    "spread_in": {"min": 12, "max": 24},
+    "sun": "partial",
+    "water": "high",
+    "directions": "Direct sow or transplant divisions into consistently wet, fertile soil in partial shade at a pond margin, ditch, or slow stream edge; great yellowcress is a tall, spreading European perennial of the mustard family that roots readily from both seed and creeping stems in shallow water and wet mud. Young leaves have a mild, peppery, watercress-like flavor and have long been gathered as a wild potherb in damp meadows and waterways, though they are milder and less commonly eaten than true watercress. Clusters of small yellow flowers rise above the water on branching stems through summer, followed by narrow seed pods. It needs permanently saturated to shallowly flooded ground and spreads readily once established at a pond or bog garden edge.",
+    "sources": [
+      "Plants for a Future (pfaf.org)",
+      "USDA PLANTS Database",
+      "Illinois Wildflowers"
+    ]
+  }
+]

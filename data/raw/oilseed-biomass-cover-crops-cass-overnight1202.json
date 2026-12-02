@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "cheyenne-camelina",
+    "common_name": "Cheyenne Camelina (First US-Bred Spring Oilseed Cover Crop)",
+    "scientific_name": "Camelina sativa 'Cheyenne'",
+    "category": "cover-crop",
+    "subcategory": "cool-season oilseed cover crop",
+    "days_to_germination": {"min": 5, "max": 10},
+    "germination_soil_temp_f": {"min": 35, "max": 55},
+    "days_to_maturity": {"min": 85, "max": 100},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -4, "max": -1},
+      "note": "Drill shallow into a firm, cool seedbed as early in spring as the ground can be worked; Cheyenne was the first spring camelina variety bred in the United States, introduced by Blue Sun in 2007, and is a medium-to-late-maturity type with roughly 32% seed oil."
+    },
+    "usda_zones": {"min": 3, "max": 7},
+    "spacing_in": {"min": 3, "max": 6},
+    "height_in": {"min": 24, "max": 39},
+    "spread_in": {"min": 6, "max": 10},
+    "sun": "full",
+    "water": "low",
+    "directions": "Broadcast or drill seed about a quarter-inch deep into a firm, cool, well-drained seedbed as soon as the ground is workable in early spring; camelina germinates at near-freezing soil temperatures and tolerates light frost as a seedling. Cheyenne, released by Blue Sun Biodiesel in 2007, was the first spring-type camelina cultivar developed specifically for US production, selected for stable yield and about 32% seed oil content. It forms a fast-closing rosette and bolts to a slender, branching plant roughly 2-3 feet tall topped with small pale-yellow flowers, maturing a seed crop in roughly 85-100 days on low rainfall and minimal fertility inputs. As a cover crop or short-cycle cash crop it suppresses early-spring weeds, holds light Plains soils against wind erosion, and can be terminated at flowering as a green manure or carried to seed harvest for biodiesel, jet-fuel, or omega-3 culinary oil feedstock. It was succeeded by the dryland-stability-focused Platte release in 2009 but remains documented as the pioneering US spring camelina cultivar.",
+    "sources": [
+      "Colorado State University Extension — Spring Camelina Production Guide",
+      "Montana State University Extension — Statewide Camelina Variety Evaluation",
+      "USDA Agricultural Research Service — Camelina Breeding Program"
+    ]
+  },
+  {
+    "slug": "platte-camelina",
+    "common_name": "Platte Camelina (Dryland-Stability Spring Oilseed Cover Crop)",
+    "scientific_name": "Camelina sativa 'Platte'",
+    "category": "cover-crop",
+    "subcategory": "cool-season oilseed cover crop",
+    "days_to_germination": {"min": 5, "max": 10},
+    "germination_soil_temp_f": {"min": 35, "max": 55},
+    "days_to_maturity": {"min": 80, "max": 95},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -4, "max": -1},
+      "note": "Drill shallow very early in spring into a firm, cool seedbed; Platte was released by Blue Sun in 2009 to replace Cheyenne, selected specifically for improved yield stability under dryland Great Plains conditions."
+    },
+    "usda_zones": {"min": 3, "max": 7},
+    "spacing_in": {"min": 3, "max": 6},
+    "height_in": {"min": 18, "max": 36},
+    "spread_in": {"min": 6, "max": 10},
+    "sun": "full",
+    "water": "low",
+    "directions": "Drill or broadcast seed shallow into a firm, cool, well-drained seedbed at the earliest workable spring date; like other spring camelina types Platte germinates at near-freezing soil temperatures and tolerates light frost. Platte superseded Blue Sun's original Cheyenne release in 2009 and was bred specifically for greater yield stability across variable, low-rainfall Great Plains growing conditions rather than for a single trait like oil content. It establishes a fast, weed-suppressive rosette on minimal fertility and moisture, then bolts to a slender branching plant that matures a seed crop in roughly 80-95 days. Grown as a short-cycle oilseed cash crop or terminated cover between wheat rotations, it offers growers in dry regions a low-input alternative that fits a short fallow window and tolerates poor, lean soils where most other oilseed covers struggle.",
+    "sources": [
+      "Colorado State University Extension — Spring Camelina Production Guide",
+      "South Dakota State University Extension — Camelina Production",
+      "Montana State University Extension — Camelina (Camelina sativa) Plant Guide"
+    ]
+  },
+  {
+    "slug": "prophet-crambe",
+    "common_name": "Prophet Crambe (Mass-Selected Large-Seeded Industrial Oilseed Cultivar)",
+    "scientific_name": "Crambe abyssinica 'Prophet'",
+    "category": "cover-crop",
+    "subcategory": "brassica oilseed",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 45, "max": 65},
+    "days_to_maturity": {"min": 83, "max": 106},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": -2, "max": 2},
+      "note": "Direct sow before mid-May in a firm, well-drained seedbed; Prophet is a registered oilseed crambe cultivar mass-selected from accession PI 247310 for large seed size, one of the foundation cultivars behind North Dakota's crambe-oil industry alongside Meyer."
+    },
+    "usda_zones": {"min": 3, "max": 8},
+    "spacing_in": {"min": 6, "max": 6},
+    "height_in": {"min": 24, "max": 40},
+    "spread_in": {"min": 8, "max": 14},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Drill seed about a half-inch deep at 15-20 lb/acre into a firm, well-drained seedbed, sowing before mid-May since later planting reduces seed yield and oil content. Prophet was developed through mass selection from Crambe abyssinica accession PI 247310 for large seed size and was registered as a named cultivar alongside Meyer during the push to establish crambe as a North Dakota industrial oilseed crop in the 1990s. It grows as an erect, branching annual reaching 2-3.5 feet, bearing small white flowers before setting the round, hard-shelled seeds that are unusually rich in erucic acid, used for industrial lubricants, nylon-11 precursors, and biodiesel rather than food. The crop matures in about 83-106 days, making it a fast rotational oilseed between other plantings; mow and incorporate the brassica-family residue after harvest, or terminate at flowering as a glucosinolate-rich green manure with some biofumigant soil benefit.",
+    "sources": [
+      "Agronomy (MDPI) — Crambe (Crambe abyssinica Hochst): A Non-Food Oilseed Crop with Great Potential: A Review",
+      "Knights, S. — Crambe: A North Dakotan Case Study, Agronomy Australia Proceedings",
+      "Purdue University New Crop Resources — Crambe"
+    ]
+  },
+  {
+    "slug": "nujet-350-carinata",
+    "common_name": "NuJet 350 Carinata (Hybrid Winter Oilseed Biofuel Cover Crop)",
+    "scientific_name": "Brassica carinata 'NuJet 350'",
+    "category": "cover-crop",
+    "subcategory": "winter oilseed biofuel cover crop",
+    "days_to_germination": {"min": 7, "max": 20},
+    "germination_soil_temp_f": {"min": 55, "max": 75},
+    "days_to_maturity": {"min": 180, "max": 200},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": 0, "max": 3},
+      "note": "Drill in early-to-mid November in the Florida Panhandle, south Alabama, and south Georgia; NuJet 350 is Nuseed's hybrid carinata cultivar grown as a winter cover between summer row crops and harvested for low-carbon aviation biofuel feedstock."
+    },
+    "usda_zones": {"min": 8, "max": 10},
+    "spacing_in": {"min": 4, "max": 8},
+    "height_in": {"min": 48, "max": 60},
+    "spread_in": {"min": 12, "max": 24},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Drill seed shallow at 3-5 lb/acre in early-to-mid November into a firm, well-drained seedbed across the Southeast US; planting outside this window raises the risk of freeze damage (too early) or heat stress during flowering (too late). NuJet 350 is a hybrid cultivar of Brassica carinata (Ethiopian/Abyssinian mustard) developed by Nuseed after it acquired Agrisoma's carinata breeding assets, bred for the SPARC (Southeast Partnership for Advanced Renewables and Carbon) winter cover crop and sustainable aviation fuel program. It grows as a highly branched winter annual reaching 4-5 feet, with seedling emergence 7-20 days after planting and 50% flowering around 110-125 days after planting, maturing a seed crop in roughly 180-200 days when harvested by early May. Grown in rotation with peanut, cotton, or soybean as a non-food winter cash cover, it protects soil over winter while its oilseed is crushed into a certified low-carbon-intensity feedstock for renewable diesel and jet fuel.",
+    "sources": [
+      "University of Florida IFAS EDIS SS-AGR-384/AG389 — Carinata, the Sustainable Crop for a Bio-based Economy",
+      "Nuseed — Carinata Grower Manual",
+      "SPARC (Southeast Partnership for Advanced Renewables and Carbon) — Carinata Production Manual"
+    ]
+  },
+  {
+    "slug": "psr23-cuphea",
+    "common_name": "PSR23 Cuphea (USDA Hybrid Temperate Oilseed Rotation Crop)",
+    "scientific_name": "Cuphea viscosissima x C. lanceolata 'PSR23'",
+    "category": "cover-crop",
+    "subcategory": "warm-season oilseed rotation crop",
+    "days_to_germination": {"min": 14, "max": 28},
+    "germination_soil_temp_f": {"min": 60, "max": 75},
+    "days_to_maturity": {"min": 139, "max": 147},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 3},
+      "note": "Direct sow early-to-mid May in the Upper Midwest once soil has warmed; PSR23 is a USDA-ARS/University of Minnesota-developed hybrid of Cuphea viscosissima and C. lanceolata bred as a new temperate-adapted industrial oilseed row crop."
+    },
+    "usda_zones": {"min": 3, "max": 7},
+    "spacing_in": {"min": 18, "max": 30},
+    "height_in": {"min": 8, "max": 18},
+    "spread_in": {"min": 6, "max": 12},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Direct sow early-to-mid May into warm soil at about 9 kg/ha seeding rate in rows roughly 22 inches apart; PSR23 seed has a hard, mucilaginous coat that germinates slowly and unevenly, so keep the slow-establishing seedlings weed-free during their vulnerable early period. PSR23 ('partial seed retention' line 23) is a hybrid of two wild Cuphea species, C. viscosissima and C. lanceolata, developed by USDA Agricultural Research Service and University of Minnesota researchers as a new oilseed crop for the Corn Belt; its small annual plants carry glandular, sticky foliage and bear seeds rich in medium-chain triglycerides, particularly capric and caprylic fatty acids, valued as a temperate-grown substitute for imported coconut and palm kernel oils in detergents, lubricants, and cosmetics. Harvest occurs in late September to early October, roughly 139-147 days after planting, once pods are shatter-tolerant enough for combine threshing. As a novel rotation crop it is grown mainly in research and pilot production in the Upper Midwest rather than at wide commercial scale.",
+    "sources": [
+      "USDA Agricultural Research Service — Development of Cuphea as a Unique Oilseed Crop for the U.S.",
+      "ScienceDirect — Influence of Seeding Rate and Row Spacing on Cuphea Seed Yield in the Northern Corn Belt",
+      "ScienceDirect — Cuphea Growth, Yield, and Oil Characteristics as Influenced by Climate and Soil Environments Across the Upper Midwest USA"
+    ]
+  },
+  {
+    "slug": "fogera-niger-seed",
+    "common_name": "Fogera Niger Seed (Early Ethiopian Released Oilseed Variety)",
+    "scientific_name": "Guizotia abyssinica 'Fogera'",
+    "category": "cover-crop",
+    "subcategory": "warm-season oilseed rotation crop",
+    "days_to_germination": {"min": 3, "max": 7},
+    "germination_soil_temp_f": {"min": 65, "max": 85},
+    "days_to_maturity": {"min": 120, "max": 150},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Broadcast or drill shallow in warm soil after frost danger passes; Fogera was released in 1988 as one of Ethiopia's earliest officially registered niger seed varieties, selected from highland landraces of the Fogera plain."
+    },
+    "usda_zones": {"min": 4, "max": 10},
+    "spacing_in": {"min": 12, "max": 20},
+    "height_in": {"min": 40, "max": 78},
+    "spread_in": {"min": 12, "max": 24},
+    "sun": "full",
+    "water": "low",
+    "directions": "Broadcast seed and cover just 1-3 cm deep, or drill in rows 14-20 inches apart, into warm soil after frost danger passes; niger germinates within 3-4 days in warm weather but seedlings establish slowly, so keep the bed weed-free early on. Fogera, released in Ethiopia in 1988 alongside Esete-1, was among the first officially registered varieties of niger seed (Guizotia abyssinica, also called ramtil or noog), an Asteraceae oilseed selected from local landraces of the Fogera plain in the Amhara highlands. The plant is a branching, daisy-flowered annual averaging about 4-5 feet tall, drought-tolerant and productive on poor, marginal soils where few other oilseed crops perform, maturing a seed crop in roughly 120-150 days depending on sowing date and day length. Its small black seeds yield 35-40% oil historically pressed for cooking oil, soap, and paint/varnish use, with the meal fed to livestock and whole seed sold as birdseed; grown as a low-input rotation or cover crop, it is typically harvested by hand-cutting the shattering seed heads just before full seed drop.",
+    "sources": [
+      "PROTA/PlantUse — Guizotia abyssinica (PROTA) monograph",
+      "Plants For A Future (PFAF) Database — Guizotia abyssinica",
+      "CGIAR/CGSpace — Niger, Guizotia abyssinica (L.f.) Cass. crop reference"
+    ]
+  }
+]

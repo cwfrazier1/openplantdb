@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "coltsfoot",
+    "common_name": "Coltsfoot",
+    "scientific_name": "Tussilago farfara",
+    "category": "herb",
+    "subcategory": "medicinal perennial",
+    "days_to_germination": {"min": 14, "max": 21},
+    "germination_soil_temp_f": {"min": 50, "max": 65},
+    "days_to_maturity": {"min": 180, "max": 365},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": -2, "max": 2},
+      "note": "Plant rhizome divisions in early spring or fall into moist, disturbed ground; coltsfoot also self-sows readily from wind-blown, dandelion-like seed heads, but division gives faster, more predictable establishment and is the usual way it is propagated in cultivation."
+    },
+    "usda_zones": {"min": 3, "max": 7},
+    "spacing_in": {"min": 12, "max": 24},
+    "height_in": {"min": 4, "max": 8},
+    "spread_in": {"min": 24, "max": 48},
+    "sun": "full",
+    "water": "high",
+    "directions": "Plant rhizome divisions in consistently moist, disturbed soil in full sun to light shade; coltsfoot is famous for blooming before it leafs out, sending up bright yellow, dandelion-like flowers on scaly, leafless stalks in very early spring, with the broad, hoof-shaped leaves (the source of both the common name and the genus name, from the Latin tussis, 'cough') only appearing afterward and persisting through summer. It spreads aggressively by rhizome in favorable, moist sites such as ditches, stream banks, and waste ground, and is considered invasive in parts of North America, so it is best confined to a bottomless pot sunk in the ground or a contained bed. Coltsfoot has one of the longest histories of any cough remedy in Western herbalism, traditionally dried and smoked or brewed as a tea for coughs and bronchial complaints, but the leaves and flowers contain hepatotoxic pyrrolizidine alkaloids; most modern herbal authorities advise against internal use, or limit it to short courses of PA-free preparations, and recommend avoiding it entirely during pregnancy, breastfeeding, and in children.",
+    "sources": [
+      "Missouri Botanical Garden Plant Finder",
+      "USDA PLANTS Database",
+      "University of Michigan Ethnobotany Database"
+    ]
+  },
+  {
+    "slug": "fumitory",
+    "common_name": "Fumitory (Common Fumitory, Earth Smoke)",
+    "scientific_name": "Fumaria officinalis",
+    "category": "herb",
+    "subcategory": "medicinal annual",
+    "days_to_germination": {"min": 14, "max": 28},
+    "germination_soil_temp_f": {"min": 50, "max": 65},
+    "days_to_maturity": {"min": 70, "max": 100},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -4, "max": 0},
+      "note": "Direct sow in early spring as soon as soil can be worked, or in early autumn in mild climates for a hardy, overwintering crop; fumitory germinates irregularly and often self-sows freely once established."
+    },
+    "usda_zones": {"min": 4, "max": 9},
+    "spacing_in": {"min": 6, "max": 12},
+    "height_in": {"min": 8, "max": 16},
+    "spread_in": {"min": 12, "max": 24},
+    "sun": "full",
+    "water": "low",
+    "directions": "Direct sow into ordinary, well-drained garden or waste ground in full sun; fumitory is a sprawling, scrambling annual with finely divided, blue-green ferny foliage and small pink-purple, dark-tipped tubular flowers carried in loose spikes from late spring through summer. The common name and genus come from the Latin fumus terrae, 'smoke of the earth,' describing the grey-green haze the foliage casts over fields where it grows thickly as an old cultivated-land weed across Europe. It has a long history in European folk medicine as a bitter spring tonic and traditional remedy for skin complaints such as eczema and for sluggish liver and gallbladder function, usually taken as a short course of tea or tincture; the plant contains isoquinoline alkaloids and is mildly toxic in quantity, so it should only be used internally in small, traditional doses and avoided during pregnancy. It self-seeds readily and suits a naturalistic or wildlife bed rather than a tidy border.",
+    "sources": [
+      "Missouri Botanical Garden Plant Finder",
+      "USDA PLANTS Database",
+      "University of Michigan Ethnobotany Database"
+    ]
+  },
+  {
+    "slug": "pellitory-of-the-wall",
+    "common_name": "Pellitory-of-the-Wall",
+    "scientific_name": "Parietaria officinalis",
+    "category": "herb",
+    "subcategory": "medicinal perennial",
+    "days_to_germination": {"min": 14, "max": 21},
+    "germination_soil_temp_f": {"min": 55, "max": 70},
+    "days_to_maturity": {"min": 90, "max": 120},
+    "maturity_from": "transplant",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": -2, "max": 2},
+      "note": "Direct sow or plant divisions in spring into the crevices of old walls, rubble, or rocky, well-drained soil; established plants self-seed readily into nearby masonry and gravel."
+    },
+    "usda_zones": {"min": 5, "max": 9},
+    "spacing_in": {"min": 9, "max": 12},
+    "height_in": {"min": 12, "max": 24},
+    "spread_in": {"min": 12, "max": 24},
+    "sun": "partial",
+    "water": "low",
+    "directions": "Tuck plants or seed into mortar crevices of old walls and rubble, or grow in dry, rocky, well-drained soil in partial sun to light shade; pellitory-of-the-wall is a bushy, nettle-family perennial without stinging hairs, with soft, hairy, lance-shaped leaves and tiny greenish flower clusters held close to the stem from summer into fall. It has been used since classical antiquity (recorded by Dioscorides and Pliny) as a diuretic herb for urinary and kidney complaints, and the young leaves were historically eaten as a mild, mucilaginous spring potherb. Because it is wind-pollinated and produces pollen over an unusually long season, pellitory is one of the more significant causes of hay fever in regions where it grows abundantly on old walls, especially around the Mediterranean, so allergy-prone gardeners should site it well away from windows, doors, and outdoor seating. It is an attractive, low-maintenance choice for softening dry-stone walls, rockeries, and rubble banks where little else will establish.",
+    "sources": [
+      "Missouri Botanical Garden Plant Finder",
+      "USDA PLANTS Database",
+      "University of Michigan Ethnobotany Database"
+    ]
+  },
+  {
+    "slug": "hedge-mustard",
+    "common_name": "Hedge Mustard (Singer's Plant)",
+    "scientific_name": "Sisymbrium officinale",
+    "category": "herb",
+    "subcategory": "medicinal annual",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 55, "max": 70},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -4, "max": 0},
+      "note": "Direct sow in early spring or late summer into ordinary garden soil; hedge mustard germinates quickly and self-sows freely once established, behaving as a hardy annual or short-lived biennial."
+    },
+    "usda_zones": {"min": 3, "max": 9},
+    "spacing_in": {"min": 6, "max": 12},
+    "height_in": {"min": 18, "max": 36},
+    "spread_in": {"min": 8, "max": 14},
+    "sun": "full",
+    "water": "low",
+    "directions": "Direct sow into ordinary, well-drained soil in full sun; hedge mustard forms a rosette of deeply lobed, bristly lower leaves followed by wiry, branching flower stalks topped with small, pale-yellow, four-petaled flowers and narrow seed pods held tight against the stem, blooming from late spring through summer. A common roadside and waste-ground weed of the mustard family across Europe and naturalized in North America, it earned the French name herbe aux chanteurs ('singer's plant') from its long traditional use as a soothing syrup and gargle for hoarseness, laryngitis, and loss of voice, and it has also been used as a mild expectorant for coughs. The young leaves and flower buds are edible and peppery, usable like other mustard greens in small amounts. It is easy to grow but seeds prolifically, so deadhead or pull spent plants before pods shatter if self-sowing is not wanted.",
+    "sources": [
+      "Missouri Botanical Garden Plant Finder",
+      "USDA PLANTS Database",
+      "University of Michigan Ethnobotany Database"
+    ]
+  }
+]

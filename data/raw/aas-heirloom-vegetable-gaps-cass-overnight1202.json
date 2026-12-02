@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "tigers-eye-bean",
+    "common_name": "Tiger's Eye Bean (Golden-Brown Swirled Heirloom Dry Bean)",
+    "scientific_name": "Phaseolus vulgaris 'Tiger's Eye'",
+    "category": "vegetable",
+    "subcategory": "dry bean",
+    "days_to_germination": {"min": 6, "max": 14},
+    "germination_soil_temp_f": {"min": 65, "max": 85},
+    "days_to_maturity": {"min": 85, "max": 100},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Direct sow after frost danger has passed; Tiger's Eye is a compact bush dry bean popularized through the heirloom seed trade for its swirled golden-and-maroon seed coat."
+    },
+    "usda_zones": {"min": 3, "max": 10},
+    "spacing_in": {"min": 4, "max": 6},
+    "height_in": {"min": 16, "max": 20},
+    "spread_in": {"min": 12, "max": 18},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Direct sow seed an inch deep in warm soil after all frost danger has passed, since this compact bush bean needs no staking or trellising. Tiger's Eye is a dry shell bean producing small, round, golden-tan beans swirled with maroon-brown markings that resemble the banding of a tiger's-eye gemstone. Let pods dry fully on the plant before shelling, or pull entire plants to finish drying under cover if rain threatens the harvest. The dried beans cook up quickly to a smooth, creamy texture with a mild, earthy flavor well suited to soups and stews.",
+    "sources": [
+      "Rancho Gordo bean variety catalog",
+      "Seed Savers Exchange",
+      "Cornell University Vegetable Growing Guide"
+    ]
+  },
+  {
+    "slug": "holy-mole-pepper",
+    "common_name": "Holy Mole Pepper (AAS-Winning Poblano-Type Mole Pepper)",
+    "scientific_name": "Capsicum annuum 'Holy Mole'",
+    "category": "vegetable",
+    "subcategory": "poblano / mole pepper",
+    "days_to_germination": {"min": 10, "max": 21},
+    "germination_soil_temp_f": {"min": 75, "max": 85},
+    "days_to_maturity": {"min": 65, "max": 85},
+    "maturity_from": "transplant",
+    "sow_method": "indoor-start",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -10, "max": -8},
+      "note": "Start indoors 8-10 weeks before last frost; Holy Mole is an All-America Selections winning poblano-type pepper bred for heavy yields of thick-walled fruit for mole and rellenos."
+    },
+    "usda_zones": {"min": 4, "max": 11},
+    "spacing_in": {"min": 18, "max": 24},
+    "height_in": {"min": 24, "max": 30},
+    "spread_in": {"min": 18, "max": 24},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Start seed indoors 8-10 weeks before the last frost, since peppers need a long warm season to mature a heavy crop, and transplant out once nights stay reliably above 55 degrees F. Holy Mole, an All-America Selections winning poblano-type pepper, was bred specifically for mole poblano and chile relleno cooking, producing an unusually heavy crop of broad, heart-shaped, thick-walled fruit on a compact, well-branched plant. Pods mature from glossy dark green to a deep red-brown and carry the classic mild, earthy heat of a poblano rather than sharp cayenne-style heat. Harvest green for rellenos or let fruit ripen fully for the richer flavor traditionally dried and ground for mole sauce.",
+    "sources": [
+      "All-America Selections — Holy Mole Pepper Award Notes",
+      "Johnny's Selected Seeds — Holy Mole Pepper variety notes",
+      "Cornell University Vegetable Growing Guide"
+    ]
+  },
+  {
+    "slug": "velour-bean",
+    "common_name": "Velour Bean (AAS-Winning Purple Filet Bush Bean)",
+    "scientific_name": "Phaseolus vulgaris 'Velour'",
+    "category": "vegetable",
+    "subcategory": "filet bean",
+    "days_to_germination": {"min": 6, "max": 14},
+    "germination_soil_temp_f": {"min": 65, "max": 85},
+    "days_to_maturity": {"min": 50, "max": 60},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Direct sow after frost danger has passed; Velour is an All-America Selections winning filet bean with slender purple pods held above the foliage for easy picking."
+    },
+    "usda_zones": {"min": 3, "max": 10},
+    "spacing_in": {"min": 4, "max": 6},
+    "height_in": {"min": 14, "max": 18},
+    "spread_in": {"min": 12, "max": 16},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Direct sow seed an inch deep in warm soil in full sun after frost danger has passed, spacing plants closely since the compact bush habit needs no support. Velour, an All-America Selections winning filet-type bean, bears slender, straight, deep violet-purple pods held well above the foliage, making the crop easy to spot and pick cleanly. The striking purple color is strictly cosmetic in the raw pod and fades to ordinary green once the beans hit the cooking pot. Pick young and often while pods are still slim and tender for the classic haricot vert texture and flavor.",
+    "sources": [
+      "All-America Selections — Velour Bean Award Notes",
+      "Bejo Seeds variety notes",
+      "North Carolina State Extension — Bean Variety Trials"
+    ]
+  },
+  {
+    "slug": "czech-black-pepper",
+    "common_name": "Czech Black Pepper (Heirloom Black-Purple Ornamental Hot Pepper)",
+    "scientific_name": "Capsicum annuum 'Czech Black'",
+    "category": "vegetable",
+    "subcategory": "ornamental-edible hot pepper",
+    "days_to_germination": {"min": 10, "max": 21},
+    "germination_soil_temp_f": {"min": 75, "max": 85},
+    "days_to_maturity": {"min": 70, "max": 80},
+    "maturity_from": "transplant",
+    "sow_method": "indoor-start",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -10, "max": -8},
+      "note": "Start indoors 8-10 weeks before last frost; Czech Black is a Czech heirloom hot pepper grown for near-black foliage and small purple-black fruit."
+    },
+    "usda_zones": {"min": 4, "max": 11},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 12, "max": 18},
+    "spread_in": {"min": 12, "max": 18},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Start seed indoors 8-10 weeks before the last frost, since this compact ornamental-edible pepper benefits from an early start before transplanting into warm soil. Czech Black is a Czech heirloom grown as much for its striking near-black foliage and small, upright, glossy purple-black fruit as for its culinary heat, which ripens through purple shades to red as the pods mature. The dense, bushy plants stay compact enough for containers or small garden beds while still producing a heavy crop over a long season. Harvest pods at any color stage for fresh use, or let them ripen fully red for the hottest flavor and best drying.",
+    "sources": [
+      "Baker Creek Heirloom Seeds",
+      "Seed Savers Exchange"
+    ]
+  },
+  {
+    "slug": "husky-gold-tomato",
+    "common_name": "Husky Gold Tomato (AAS-Winning Compact Yellow Hybrid Tomato)",
+    "scientific_name": "Solanum lycopersicum 'Husky Gold'",
+    "category": "vegetable",
+    "subcategory": "tomato",
+    "days_to_germination": {"min": 5, "max": 10},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 70, "max": 80},
+    "maturity_from": "transplant",
+    "sow_method": "indoor-start",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -8, "max": -6},
+      "note": "Start indoors 6-8 weeks before last frost; Husky Gold is an All-America Selections winning compact semi-dwarf companion release to Husky Red, bearing golden-yellow fruit on sturdy, self-supporting stems."
+    },
+    "usda_zones": {"min": 3, "max": 10},
+    "spacing_in": {"min": 24, "max": 36},
+    "height_in": {"min": 36, "max": 48},
+    "spread_in": {"min": 24, "max": 36},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Start seed indoors 6-8 weeks before the last frost and transplant out once frost danger has passed, giving the thick, sturdy stems room to support a heavy fruit load with minimal staking. Husky Gold, an All-America Selections winning companion release to Husky Red, is a compact, semi-dwarf indeterminate tomato bred for small gardens and containers, setting clusters of smooth, golden-yellow, 6-8 ounce fruit with a mild, low-acid flavor. Its stout, self-supporting habit makes it more wind-resistant than typical indeterminate vines, though a short stake or cage still helps keep fruit off the ground. Pick fruit at full gold color for the sweetest, least acidic flavor, and feed regularly through the season to sustain production.",
+    "sources": [
+      "All-America Selections — Husky Gold Tomato Award Notes",
+      "Burpee Seed Company reference",
+      "Cornell University Vegetable Growing Guide"
+    ]
+  }
+]

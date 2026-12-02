@@ -1,0 +1,258 @@
+[
+  {
+    "slug": "nardostachys-jatamansi",
+    "common_name": "Jatamansi (Indian Spikenard)",
+    "scientific_name": "Nardostachys jatamansi",
+    "category": "herb",
+    "subcategory": "himalayan alpine medicinal perennial",
+    "days_to_germination": {"min": 30, "max": 90},
+    "germination_soil_temp_f": {"min": 50, "max": 65},
+    "days_to_maturity": {"min": 1095, "max": 1460},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Plant rhizome divisions in spring in cool, moist, humus-rich, well-drained soil; jatamansi is a high-altitude Himalayan alpine that needs cool summers and a distinct winter chill, making it unsuited to warm or humid lowland gardens."
+    },
+    "usda_zones": {"min": 5, "max": 7},
+    "spacing_in": {"min": 8, "max": 12},
+    "height_in": {"min": 6, "max": 24},
+    "spread_in": {"min": 6, "max": 12},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Plant rhizome divisions (or cold-stratified seed) in spring in cool, moist, humus-rich, well-drained soil in partial sun; jatamansi is a small rhizomatous perennial native to subalpine and alpine meadows of the Himalaya (3,000-5,000 m) from Nepal and northern India through Bhutan into southwestern China, and needs cool summer temperatures and a genuine winter chill to thrive, making it realistic only in cool mountain or northern gardens rather than typical lowland plots. The aromatic rhizome is the famous 'spikenard' of antiquity, prized since ancient times for its musky-sweet essential oil, and remains a major sedative, nervine, and hair-care ingredient in classical Ayurvedic medicine. Because of decades of overharvesting from wild Himalayan populations, jatamansi is listed as endangered by the IUCN and restricted under CITES Appendix II, so plants and rhizomes should be sourced only from cultivated, nursery-propagated stock. Rhizomes take three to four years of slow growth before reaching a harvestable size, and the small pink-purple flower clusters appear on short stalks in summer. Keep soil consistently moist but never waterlogged, and provide dappled shade or cool morning sun with protection from hot afternoon exposure.",
+    "sources": [
+      "Royal Botanic Gardens, Kew — Plants of the World Online",
+      "IUCN Red List of Threatened Species — Nardostachys jatamansi assessment",
+      "Ayurvedic Pharmacopoeia of India",
+      "Journal of Ethnopharmacology — Himalayan medicinal plant conservation literature"
+    ]
+  },
+  {
+    "slug": "swertia-chirata",
+    "common_name": "Chirata (Chirayita)",
+    "scientific_name": "Swertia chirata",
+    "category": "herb",
+    "subcategory": "himalayan bitter tonic annual",
+    "days_to_germination": {"min": 14, "max": 30},
+    "germination_soil_temp_f": {"min": 55, "max": 68},
+    "days_to_maturity": {"min": 270, "max": 365},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Direct sow in spring into cool, moist, humus-rich, well-drained soil in partial shade; chirata is a temperate Himalayan annual-to-biennial herb that needs cool growing conditions and is harvested whole, root included, once it flowers and begins to dry."
+    },
+    "usda_zones": {"min": 6, "max": 9},
+    "spacing_in": {"min": 6, "max": 12},
+    "height_in": {"min": 12, "max": 48},
+    "spread_in": {"min": 6, "max": 12},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Direct sow fine seed in spring into cool, moist, humus-rich, well-drained soil in partial shade, barely covering the seed; chirata is an erect, branching annual-to-biennial herb native to temperate Himalayan forests and meadows from 1,200 to 3,000 m in Nepal, Bhutan, and northern India, where it is traditionally harvested for the whole dried plant, among the most intensely bitter herbs used in Ayurvedic and folk medicine. The small four-petaled greenish-yellow flowers with purple spots appear in branching panicles toward the end of the growing season, after which the entire plant, including the fibrous root, is pulled, bundled, and dried for use as a classic bitter tonic for fevers, digestive complaints, and skin conditions. Because wild chirata is heavily collected and increasingly scarce, cultivated plantings from certified seed support conservation of wild Himalayan populations. Keep soil evenly moist through the growing season and avoid hot, dry exposure, which this cool-climate species does not tolerate well.",
+    "sources": [
+      "Ayurvedic Pharmacopoeia of India",
+      "Royal Botanic Gardens, Kew — Plants of the World Online",
+      "Journal of Ethnopharmacology — Swertia chirata phytochemistry and ethnobotany reviews",
+      "IUCN Red List assessments for Himalayan medicinal plants"
+    ]
+  },
+  {
+    "slug": "cyperus-rotundus",
+    "common_name": "Nagarmotha (Purple Nutsedge, Musta)",
+    "scientific_name": "Cyperus rotundus",
+    "category": "herb",
+    "subcategory": "invasive medicinal sedge",
+    "days_to_germination": {"min": 10, "max": 21},
+    "germination_soil_temp_f": {"min": 65, "max": 85},
+    "days_to_maturity": {"min": 90, "max": 150},
+    "maturity_from": "transplant",
+    "sow_method": "tuber",
+    "season": "warm",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 2},
+      "note": "Plant tubers after the last frost in moist, full-sun soil, but strongly consider a buried, bottomless container to contain the rhizomes; purple nutsedge is one of the world's most aggressive agricultural weeds as well as a classical Ayurvedic and traditional Chinese medicine root drug."
+    },
+    "usda_zones": {"min": 7, "max": 11},
+    "spacing_in": {"min": 6, "max": 12},
+    "height_in": {"min": 6, "max": 24},
+    "spread_in": {"min": 12, "max": 36},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Plant tubers after the last frost in full sun in moist soil, ideally confined in a sunken bottomless container or raised bed liner, since purple nutsedge spreads rapidly and persistently by chains of underground tubers and is widely regarded as one of the worst weeds in the world in warm-climate agriculture. Despite its reputation as a noxious weed, the aromatic tuber, known as musta in Ayurveda and xiang fu in traditional Chinese medicine, has been used for thousands of years as a digestive, anti-inflammatory, and fever-reducing remedy, and the plant is deliberately maintained in some ethnobotanical and medicinal-garden collections for this reason. The grass-like, glossy dark-green triangular stems and small reddish-brown flower spikelets appear through the warm season, while the chained, fibrous tubers that give the plant its persistence form just below the soil surface. Water moderately and divide or harvest tubers regularly to help keep the planting in check; gardeners in cooler zones can treat it as a tender perennial lifted and stored over winter rather than a permanent in-ground planting.",
+    "sources": [
+      "Flora of China",
+      "Ayurvedic Pharmacopoeia of India",
+      "Weed Science Society of America — Cyperus rotundus profile",
+      "USDA Natural Resources Conservation Service — invasive plant characteristics"
+    ]
+  },
+  {
+    "slug": "pueraria-tuberosa",
+    "common_name": "Vidarikand (Indian Kudzu)",
+    "scientific_name": "Pueraria tuberosa",
+    "category": "herb",
+    "subcategory": "tropical medicinal vine",
+    "days_to_germination": {"min": 10, "max": 21},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 730, "max": 1095},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Direct sow scarified seed after the last frost at the base of a very sturdy trellis, arbor, or tree in full sun; vidarikand is a vigorous frost-tender woody climber whose massive tuberous roots take two to three years to reach a harvestable size."
+    },
+    "usda_zones": {"min": 9, "max": 11},
+    "spacing_in": {"min": 72, "max": 120},
+    "height_in": {"min": 240, "max": 600},
+    "spread_in": {"min": 120, "max": 300},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Direct sow scarified seed after the last frost in full sun at the base of a very sturdy trellis, arbor, fence, or sacrificial tree, since this large deciduous woody climber, a relative of kudzu native to the Indian subcontinent, Nepal, and Myanmar, grows vigorously and will quickly overwhelm flimsy supports. The huge, starchy tuberous roots, which can weigh many kilograms and take two to three years of growth to mature, are the part used medicinally, prized in Ayurveda as a rejuvenating (rasayana) tonic and traditionally included in formulations for strength, lactation support, and general vitality. Clusters of small purple-blue pea-like flowers appear on the vine in the growing season, followed by flattened seed pods. Because of its vigor and tuber-forming habit it shares some of the invasive tendencies of its kudzu relatives in warm, humid climates, so site it where its aggressive growth and large root mass can be contained and monitored. Water moderately through establishment and reduce once the vine is well rooted.",
+    "sources": [
+      "Royal Botanic Gardens, Kew — Plants of the World Online",
+      "Ayurvedic Pharmacopoeia of India",
+      "Journal of Ethnopharmacology — Pueraria tuberosa ethnobotany and phytochemistry reviews",
+      "Flora of China / Flora of the Indian Subcontinent references"
+    ]
+  },
+  {
+    "slug": "symplocos-racemosa",
+    "common_name": "Lodhra",
+    "scientific_name": "Symplocos racemosa",
+    "category": "herb",
+    "subcategory": "tropical medicinal tree",
+    "days_to_germination": {"min": 30, "max": 60},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 1825, "max": 2555},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 8},
+      "note": "Transplant seedling or nursery trees in spring into moist, well-drained, slightly acidic soil in partial sun; lodhra is a frost-tender tree of lower Himalayan and sub-Himalayan forests that needs five to seven years of growth before its bark is traditionally harvestable."
+    },
+    "usda_zones": {"min": 9, "max": 11},
+    "spacing_in": {"min": 120, "max": 240},
+    "height_in": {"min": 120, "max": 360},
+    "spread_in": {"min": 96, "max": 240},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Transplant young seedling or nursery-grown trees in spring into moist, well-drained, slightly acidic soil in partial sun to light shade, replicating the forest-understory conditions of its native range in the sub-Himalayan tract, the Western Ghats, and parts of Myanmar and Sri Lanka. Lodhra is a small- to medium-sized evergreen tree bearing dense terminal spikes of fragrant white flowers followed by small black fruit, but it is the pale grayish-brown bark that has been used for centuries in classical Ayurvedic medicine, particularly in formulations for women's reproductive health, eye washes, and skin and wound care. The tree grows slowly and generally needs five to seven years before its bark is traditionally considered ready to harvest, making it a long-term planting suited to medicinal gardens, botanical collections, or agroforestry plots rather than a typical annual-turnover herb bed. Water regularly while young and reduce once established; it tolerates a range of soils but performs best with reliable moisture and some shelter from the hottest afternoon sun.",
+    "sources": [
+      "Royal Botanic Gardens, Kew — Plants of the World Online",
+      "Ayurvedic Pharmacopoeia of India",
+      "Journal of Ethnopharmacology — Symplocos racemosa bark use reviews",
+      "Flora of the Indian Subcontinent references"
+    ]
+  },
+  {
+    "slug": "butea-monosperma",
+    "common_name": "Palash (Flame of the Forest)",
+    "scientific_name": "Butea monosperma",
+    "category": "herb",
+    "subcategory": "tropical flowering medicinal tree",
+    "days_to_germination": {"min": 7, "max": 21},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 1460, "max": 2190},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 8},
+      "note": "Transplant young trees in spring into well-drained soil in full sun; palash is a frost-tender deciduous tree of South and Southeast Asian dry forests and grasslands that tolerates poor, dry soils once established but needs four to six years before flowering reliably."
+    },
+    "usda_zones": {"min": 10, "max": 12},
+    "spacing_in": {"min": 180, "max": 300},
+    "height_in": {"min": 180, "max": 480},
+    "spread_in": {"min": 180, "max": 360},
+    "sun": "full",
+    "water": "low",
+    "directions": "Transplant young trees in spring into well-drained soil in full sun; palash is a medium-sized deciduous tree native to dry deciduous forests, savannas, and grasslands across the Indian subcontinent and parts of Southeast Asia, tolerant of poor, rocky, and seasonally dry soils once established, and needing little supplemental water beyond its establishment period. It is famous for its spectacular display of dense, brilliant orange-red, curved flowers that cover the bare branches in late winter and early spring before the leaves emerge, a sight so vivid the tree is popularly called 'Flame of the Forest,' and the flowers are traditionally boiled to produce the vivid natural dye used for Holi festival colors. In Ayurvedic medicine the seeds are used as a traditional anthelmintic, the gum exuded from the bark (known in trade as Bengal kino) is used for digestive complaints, and the bark and flowers appear in various folk formulations. Trees typically take four to six years of growth before flowering profusely, and mature specimens are long-lived, drought-tolerant shade and roadside trees across their native range.",
+    "sources": [
+      "Royal Botanic Gardens, Kew — Plants of the World Online",
+      "Ayurvedic Pharmacopoeia of India",
+      "Journal of Ethnopharmacology — Butea monosperma ethnobotany reviews",
+      "Flora of the Indian Subcontinent references"
+    ]
+  },
+  {
+    "slug": "woodfordia-fruticosa",
+    "common_name": "Dhataki (Fire-Flame Bush)",
+    "scientific_name": "Woodfordia fruticosa",
+    "category": "herb",
+    "subcategory": "tropical medicinal shrub",
+    "days_to_germination": {"min": 14, "max": 30},
+    "germination_soil_temp_f": {"min": 65, "max": 80},
+    "days_to_maturity": {"min": 365, "max": 730},
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Root semi-hardwood cuttings and transplant in spring into well-drained soil in full sun; dhataki grows naturally up to 1,700 m in Himalayan foothill forests and tolerates light frost better than most tropical Asian medicinal shrubs, but still needs a warm, frost-free establishment period."
+    },
+    "usda_zones": {"min": 8, "max": 11},
+    "spacing_in": {"min": 36, "max": 72},
+    "height_in": {"min": 36, "max": 120},
+    "spread_in": {"min": 36, "max": 96},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Root semi-hardwood cuttings (or sow fresh seed) and transplant into well-drained soil in full sun in spring; dhataki is a deciduous to semi-evergreen shrub native across tropical and subtropical Asia and Africa, found from lowland scrub up to about 1,700 m in Himalayan foothill forests, which gives it somewhat more cold tolerance than most of its tropical medicinal-plant relatives. Its signature feature is a profusion of small, bright red to orange, four-petaled tubular flowers that bloom directly along the leafless or nearly leafless branches in a striking early-season display, giving rise to common names like 'fire-flame bush.' The dried flowers, known as dhataki phool, are a crucial ingredient in classical Ayurvedic pharmacy, traditionally used as a natural fermentation starter and catalyst in Arishta and Asava preparations, and are also used in folk medicine for bleeding disorders, diarrhea, and skin conditions. Water moderately through the growing season, prune after flowering to maintain a shrubby habit, and provide winter protection or overwinter in a container in zones cooler than 8.",
+    "sources": [
+      "Royal Botanic Gardens, Kew — Plants of the World Online",
+      "Ayurvedic Pharmacopoeia of India",
+      "Journal of Ethnopharmacology — Woodfordia fruticosa reviews",
+      "Flora of the Indian Subcontinent references"
+    ]
+  },
+  {
+    "slug": "allium-scorodoprasum",
+    "common_name": "Sand Leek (Rocambole, Giant Garlic)",
+    "scientific_name": "Allium scorodoprasum",
+    "category": "herb",
+    "subcategory": "perennial wild allium",
+    "days_to_germination": {"min": 14, "max": 30},
+    "germination_soil_temp_f": {"min": 50, "max": 65},
+    "days_to_maturity": {"min": 180, "max": 270},
+    "maturity_from": "transplant",
+    "sow_method": "bulb",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Plant bulbs or aerial bulbils 2-3 inches deep in fall in well-drained soil in full to partial sun; sand leek is a hardy European perennial allium that naturalizes readily and returns each year without replanting."
+    },
+    "usda_zones": {"min": 4, "max": 8},
+    "spacing_in": {"min": 4, "max": 8},
+    "height_in": {"min": 12, "max": 36},
+    "spread_in": {"min": 4, "max": 8},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Plant bulbs or the small aerial bulbils 2-3 inches deep in fall in well-drained soil in full sun to light partial shade; sand leek is a hardy wild perennial allium native to Europe and western Asia, naturalized in parts of Scandinavia and North America, that returns reliably each year from its underground bulb without needing to be replanted. Its flower head is topped by a dense cluster of small purplish aerial bulbils surrounding a few true purple flowers, a 'topsetting' habit similar to walking onions, and it was this species that gave rise to the old folk name 'rocambole' long before that name was borrowed for a type of hardneck garlic. The narrow, strap-like leaves and the mild-to-robust garlic-flavored underground bulbs and immature bulbils have traditionally been used as a flavoring potherb, in pickles, and as a garlic substitute in European folk and kitchen-garden cooking. The plant naturalizes freely in meadows, hedgerows, and open woodland edges once established, spreading slowly by both bulb offsets and bulbils. Water moderately through the growing season and allow foliage to die back naturally in summer before harvesting bulbs.",
+    "sources": [
+      "Royal Horticultural Society Plant Finder",
+      "Plants for a Future Database",
+      "Flora Europaea",
+      "Missouri Botanical Garden Plant Finder"
+    ]
+  }
+]

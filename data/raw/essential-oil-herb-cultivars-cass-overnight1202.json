@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "varico-3-thyme",
+    "common_name": "Varico 3 Thyme (High-Thymol Swiss Oil-Production Thyme)",
+    "scientific_name": "Thymus vulgaris 'Varico 3'",
+    "category": "herb",
+    "subcategory": "aromatic",
+    "days_to_germination": {"min": 14, "max": 21},
+    "germination_soil_temp_f": {"min": 60, "max": 75},
+    "days_to_maturity": {"min": 100, "max": 150},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Propagate only by division or rooted cuttings, since this hybrid thyme does not come true from seed; plant in well-drained, lean soil in full sun once the clump is established and roots are visible."
+    },
+    "usda_zones": {"min": 5, "max": 9},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 8, "max": 14},
+    "spread_in": {"min": 12, "max": 18},
+    "sun": "full",
+    "water": "low",
+    "directions": "Varico 3 is a hybrid culinary thyme bred at a Swiss agricultural research station specifically for essential-oil distillation, selected for an unusually high thymol content, often 60-75% of the distilled oil, well above that of ordinary garden thyme. Because it is a hybrid clone, it must be propagated vegetatively by division or cuttings to keep its chemistry consistent rather than grown from seed. Give it the same lean, sharply drained, slightly alkaline soil and full sun that any culinary thyme needs, and avoid rich or overly moist ground, which dilutes oil concentration. Harvest just before flowering for the strongest aroma, whether the crop is destined for the kitchen, herbal tea, or small-batch oil distillation.",
+    "sources": [
+      "Swiss and French agronomic research on the 'Varico 3' thyme hybrid (Agroscope / FAO AGRIS record)",
+      "European thyme essential-oil production literature"
+    ]
+  },
+  {
+    "slug": "native-spearmint",
+    "common_name": "Native Spearmint (Standard American Commercial Spearmint)",
+    "scientific_name": "Mentha spicata 'Native'",
+    "category": "herb",
+    "subcategory": "culinary",
+    "days_to_germination": {"min": 10, "max": 15},
+    "germination_soil_temp_f": {"min": 60, "max": 70},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -2, "max": 4},
+      "note": "Plant divisions or rooted cuttings after frost danger passes into moist, fertile soil in full sun; confine the spreading roots in a container or sunk barrier as with any mint."
+    },
+    "usda_zones": {"min": 5, "max": 9},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 18, "max": 30},
+    "spread_in": {"min": 18, "max": 36},
+    "sun": "full",
+    "water": "high",
+    "directions": "Native Spearmint is the original Mentha spicata clone that has long anchored American commercial spearmint oil production, grown alongside the sweeter, higher-carvone Scotch spearmint already familiar to gardeners. Its brighter, sharper raw-spearmint flavor and aroma, with somewhat less carvone than Scotch, makes it the preferred type for toothpaste, mouthwash, and other dental-hygiene flavoring, as well as fresh culinary use. Keep the soil consistently moist and the planting contained, since like all mints it spreads aggressively by rhizome, and shear plants back hard after flowering to renew tender new growth for harvest.",
+    "sources": [
+      "Purdue University and Oregon State University Extension mint production guides",
+      "USDA-ARS and university research comparing Native and Scotch spearmint oil composition",
+      "Pacific Northwest mint industry agronomic literature"
+    ]
+  },
+  {
+    "slug": "soroksari-fennel",
+    "common_name": "Soroksári Fennel (Hungarian Seed-and-Oil Sweet Fennel)",
+    "scientific_name": "Foeniculum vulgare 'Soroksári'",
+    "category": "herb",
+    "subcategory": "culinary herb",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 55, "max": 75},
+    "days_to_maturity": {"min": 90, "max": 120},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -4, "max": 2},
+      "note": "Direct sow in spring (or fall in mild climates); fennel resents transplanting, so always sow it in its final position and keep it well away from tomatoes, beans, and other plants sensitive to its allelopathic root exudates."
+    },
+    "usda_zones": {"min": 5, "max": 10},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 48, "max": 72},
+    "spread_in": {"min": 12, "max": 18},
+    "sun": "full",
+    "water": "low",
+    "directions": "Soroksári is a named Hungarian sweet-fennel cultivar bred specifically for seed and essential-oil production, grown on a large scale in Hungary, long one of the world's leading exporters of fennel essential oil, and studied for its distinctive anethole- and fenchone-rich seed oil. Unlike Florence fennel grown for its swollen bulb, Soroksári is left to flower and set its characteristic ribbed, anise-flavored seed, which is harvested for spice use, herbal tea, and oil distillation once the umbels turn brown and dry. Direct sow in full sun in moderately fertile, well-drained soil, and allow the full season needed for seed heads to mature and dry fully on the plant before cutting and threshing.",
+    "sources": [
+      "Journal of Essential Oil Bearing Plants — essential and fatty oil composition of Foeniculum vulgare cv. Soroksári",
+      "Hungarian fennel essential-oil export industry literature",
+      "University of Florida IFAS Extension fennel herb production guide"
+    ]
+  }
+]

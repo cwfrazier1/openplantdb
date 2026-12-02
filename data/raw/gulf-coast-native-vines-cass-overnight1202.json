@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "tievine",
+    "common_name": "Tievine (Purple Bindweed)",
+    "scientific_name": "Ipomoea cordatotriloba",
+    "category": "flower",
+    "subcategory": "native vine",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 2},
+      "note": "Direct sow after last frost, nicking the hard seed coat to speed germination, into average to sandy, well-drained soil in full sun; tievine is a common native twining vine of fencerows, dunes, and disturbed ground across the Gulf Coast and southern US."
+    },
+    "usda_zones": {"min": 8, "max": 11},
+    "spacing_in": {"min": 24, "max": 36},
+    "height_in": {"min": 36, "max": 96},
+    "spread_in": {"min": 24, "max": 48},
+    "sun": "full",
+    "water": "low",
+    "directions": "Direct sow after nicking the hard seed coat into average to sandy, well-drained soil in full sun; tievine is a trailing and twining native morning-glory relative found along fencerows, dunes, fields, and roadsides across the Gulf Coast and southern US. Funnel-shaped pink to lavender-purple flowers with a darker throat open through the warm months and draw a steady stream of bees, including large carpenter bees and bumblebees, along with occasional hummingbird visits. It persists as a true perennial from a fleshy rootstock in zone 8 and warmer, dying back to the ground after frost and resprouting vigorously each spring. Let it scramble over a fence or through shrubby cover where its sprawling habit is an asset rather than a nuisance to a tidy border.",
+    "sources": [
+      "USDA PLANTS Database",
+      "Lady Bird Johnson Wildflower Center",
+      "Atlas of Florida Plants (University of South Florida Institute for Systematic Botany)"
+    ]
+  },
+  {
+    "slug": "whitestar-morning-glory",
+    "common_name": "Whitestar (Pitted Morning Glory)",
+    "scientific_name": "Ipomoea lacunosa",
+    "category": "flower",
+    "subcategory": "native annual vine",
+    "days_to_germination": {"min": 5, "max": 14},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 2},
+      "note": "Direct sow after last frost into moist to average garden soil in full sun; whitestar is a fast-growing native annual vine common along ditches, floodplains, and field edges across the eastern and southern US."
+    },
+    "usda_zones": {"min": 3, "max": 10},
+    "spacing_in": {"min": 12, "max": 24},
+    "height_in": {"min": 36, "max": 96},
+    "spread_in": {"min": 24, "max": 48},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Direct sow into moist to average garden soil in full sun after the last frost; whitestar is a fast-growing native annual morning-glory vine found along ditches, floodplains, and disturbed moist ground throughout the eastern and southern US, including Gulf Coast lowlands. Small, white to pale lavender, funnel-shaped flowers open in the morning from midsummer through fall and are visited by a range of native bees, while the abundant small seeds that follow are eaten by songbirds into winter. It climbs readily by twining onto fences, cornstalks, or neighboring vegetation and self-sows freely, making it useful for quickly screening a damp sunny spot or feeding birds at season's end. Thin seedlings to prevent overcrowding, as a single plant can cover several feet of support by late summer.",
+    "sources": [
+      "Illinois Wildflowers",
+      "USDA PLANTS Database",
+      "University of Florida IFAS Extension"
+    ]
+  },
+  {
+    "slug": "coastal-plain-dawnflower",
+    "common_name": "Coastal Plain Dawnflower (Trailing Bindweed)",
+    "scientific_name": "Stylisma humistrata",
+    "category": "flower",
+    "subcategory": "native vine",
+    "days_to_germination": {"min": 14, "max": 30},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 180, "max": 365},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Direct sow in spring into lean, deep, sandy, well-drained soil in full sun; this longleaf pine sandhill specialist of the southeastern coastal plain fails in rich or regularly irrigated garden soil."
+    },
+    "usda_zones": {"min": 7, "max": 9},
+    "spacing_in": {"min": 12, "max": 24},
+    "height_in": {"min": 4, "max": 12},
+    "spread_in": {"min": 24, "max": 60},
+    "sun": "full",
+    "water": "low",
+    "directions": "Direct sow into lean, deep, sandy soil in full sun; coastal plain dawnflower is a low, trailing perennial vine of the longleaf pine-wiregrass sandhills from the Carolinas to Florida and the western Gulf Coast, where fire and deep infertile sand keep competition low. White to pale pink, funnel-shaped flowers open each morning through summer and close by midday, drawing small native bees along with other generalist pollinators active in the early hours. Rather than climbing, it mostly trails along the ground or weaves low through sparse grasses, making it a useful groundcover for a hot, dry, sandy native planting. Avoid fertilizer, compost, and supplemental water once established, since rich or moist soil weakens this sandhill specialist.",
+    "sources": [
+      "USDA PLANTS Database",
+      "Florida Native Plant Society",
+      "North Carolina State Extension Plant Toolbox"
+    ]
+  },
+  {
+    "slug": "eastern-milkpea",
+    "common_name": "Eastern Milkpea",
+    "scientific_name": "Galactia regularis",
+    "category": "flower",
+    "subcategory": "native legume vine",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 65, "max": 80},
+    "days_to_maturity": {"min": 180, "max": 365},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 2},
+      "note": "Nick the seed coat and direct sow after last frost into sandy or well-drained, low-fertility soil in full to partial sun; inoculating with a compatible rhizobial inoculant improves nitrogen fixation and vigor in garden soil."
+    },
+    "usda_zones": {"min": 6, "max": 9},
+    "spacing_in": {"min": 18, "max": 30},
+    "height_in": {"min": 18, "max": 48},
+    "spread_in": {"min": 24, "max": 48},
+    "sun": "partial",
+    "water": "low",
+    "directions": "Nick the hard seed coat and direct sow into sandy or otherwise well-drained, low-fertility soil in full to partial sun; eastern milkpea is a slender, twining native legume of dry open woods, sandhills, and roadsides across the southeastern and Gulf Coast states. Small pink to purplish pea-like flowers appear in loose axillary clusters from midsummer into fall and are worked by native bees, and the foliage serves as a documented larval host for the Zarucco duskywing and other duskywing skippers. As a legume it fixes its own nitrogen and performs best left unfertilized in the lean, sandy soil it favors in the wild. Let it weave low through other sun-loving native plants or a split-rail fence rather than training it onto a formal trellis.",
+    "sources": [
+      "USDA PLANTS Database",
+      "Lady Bird Johnson Wildflower Center",
+      "Butterflies and Moths of North America"
+    ]
+  },
+  {
+    "slug": "white-twinevine",
+    "common_name": "White Twinevine",
+    "scientific_name": "Sarcostemma clausum",
+    "category": "flower",
+    "subcategory": "native vine",
+    "days_to_germination": {"min": 14, "max": 30},
+    "germination_soil_temp_f": {"min": 75, "max": 85},
+    "days_to_maturity": {"min": 180, "max": 365},
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 2, "max": 8},
+      "note": "Plant container stock or rooted stem cuttings in spring into moist, well-drained soil in full sun; this wetland-edge native of Florida and the Gulf Coast tolerates seasonal flooding once established."
+    },
+    "usda_zones": {"min": 9, "max": 11},
+    "spacing_in": {"min": 24, "max": 48},
+    "height_in": {"min": 36, "max": 96},
+    "spread_in": {"min": 36, "max": 72},
+    "sun": "full",
+    "water": "high",
+    "directions": "Plant container stock or rooted cuttings into moist, well-drained soil in full sun; white twinevine is a twining native milkweed relative of marsh edges, wet hammocks, and canal banks across Florida, the Gulf Coast, and the Caribbean. Clusters of small white, star-shaped flowers appear nearly year-round in frost-free climates and provide nectar for a wide range of pollinating insects, while the foliage serves as a documented alternate larval host for queen butterflies alongside true milkweeds. Milky latex sap exuded from cut or damaged stems is typical of the milkweed subfamily and can irritate skin. Grow it near a pond margin or in consistently moist soil where it can scramble over shrubs or a fence, cutting back hard after any frost damage since it resprouts readily from the base in zone 9 and warmer.",
+    "sources": [
+      "Atlas of Florida Plants (University of South Florida Institute for Systematic Botany)",
+      "Florida Native Plant Society",
+      "University of Florida IFAS Extension"
+    ]
+  },
+  {
+    "slug": "baldwins-milkvine",
+    "common_name": "Baldwin's Milkvine",
+    "scientific_name": "Matelea baldwyniana",
+    "category": "flower",
+    "subcategory": "native vine",
+    "days_to_germination": {"min": 14, "max": 28},
+    "germination_soil_temp_f": {"min": 65, "max": 75},
+    "days_to_maturity": {"min": 180, "max": 365},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 2},
+      "note": "Direct sow at or just after last frost into rich, moist, well-drained soil in partial shade; seed benefits from a few weeks of cold-moist stratification before sowing. Site along a woodland edge or fence where twining stems can climb through adjacent shrubs."
+    },
+    "usda_zones": {"min": 6, "max": 9},
+    "spacing_in": {"min": 24, "max": 36},
+    "height_in": {"min": 60, "max": 180},
+    "spread_in": {"min": 24, "max": 36},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Direct sow into rich, moist, well-drained soil in partial shade at a woodland edge or along a fence where slender twining stems can climb through nearby shrubs. Baldwin's milkvine is a native perennial in the milkweed family found in rich woods and thickets from the Gulf Coast states north through the mid-South, producing small, star-shaped, dull maroon-brown flowers in late spring and summer that give off a faint carrion-like scent to attract fly pollinators rather than bees, a strategy shared by many of its milkvine relatives. Slender seed pods that follow split open to release silk-plumed seeds that disperse on the wind. Like other members of the genus it exudes milky latex sap when cut and is best given an inconspicuous spot to weave through existing woodland vegetation rather than a showy trellis.",
+    "sources": [
+      "USDA PLANTS Database",
+      "Lady Bird Johnson Wildflower Center",
+      "Missouri Botanical Garden Plant Finder"
+    ]
+  }
+]

@@ -1,0 +1,219 @@
+[
+{
+  "slug": "mountain-rye-secale-montanum",
+  "common_name": "Mountain Rye (Perennial Wild Rye, Montana Rye)",
+  "scientific_name": "Secale montanum",
+  "category": "cover-crop",
+  "subcategory": "grass",
+  "days_to_germination": {"min": 10, "max": 14},
+  "germination_soil_temp_f": {"min": 45, "max": 65},
+  "days_to_maturity": {"min": 60, "max": 120},
+  "maturity_from": "seed",
+  "sow_method": "direct",
+  "season": "perennial",
+  "frost_tolerance": "hardy",
+  "planting": {
+    "anchor": "fall",
+    "weeks_from_anchor": {"min": -6, "max": 0},
+    "note": "Direct-seed into a firm, weed-free seedbed in late summer or early fall, or seed in very early spring on reclamation sites once the ground is workable; mountain rye is a long-lived perennial relative of cultivated cereal rye native to mountainous country from the Mediterranean to the Caucasus and Central Asia."
+  },
+  "usda_zones": {"min": 3, "max": 8},
+  "spacing_in": {"min": 6, "max": 12},
+  "height_in": {"min": 24, "max": 48},
+  "spread_in": {"min": 12, "max": 18},
+  "sun": "full",
+  "water": "low",
+  "directions": "Broadcast or drill seed into a firm, weed-free seedbed in late summer to early fall so plants can establish a crown before winter, or seed in early spring on disturbed sites once soil is workable; unlike annual cereal rye, mountain rye is a true cool-season perennial bunchgrass that regrows from the same crown for many years. It is deep-rooted and highly drought tolerant once established, which has made it a standard component of USDA-NRCS conservation and mine-land reclamation seed mixes in the semi-arid Mountain West and Great Plains, where it provides long-term ground cover, erosion control, and early-spring and fall grazing on sites too dry or cold for most other perennial grasses. Growth is most vigorous in cool, moist weather and slows or goes dormant under summer heat and drought, resuming with fall moisture. It needs little fertility and tolerates poor, rocky, or disturbed soils far better than cultivated rye or wheatgrasses, but persists best where grazing or mowing is not excessively close or frequent during active growth.",
+  "sources": [
+    "USDA Natural Resources Conservation Service — Plant Materials Program (Bridger Plant Materials Center, Montana)",
+    "USDA GRIN Taxonomy for Plants — Secale montanum",
+    "Montana State University Extension — Forage and Range Plants"
+  ]
+},
+{
+  "slug": "signal-grass-basilisk-brachiaria-decumbens",
+  "common_name": "Basilisk Signal Grass (Tropical Pasture and Ground Cover Grass)",
+  "scientific_name": "Brachiaria decumbens 'Basilisk'",
+  "category": "cover-crop",
+  "subcategory": "grass",
+  "days_to_germination": {"min": 10, "max": 21},
+  "germination_soil_temp_f": {"min": 70, "max": 85},
+  "days_to_maturity": {"min": 60, "max": 90},
+  "maturity_from": "seed",
+  "sow_method": "direct",
+  "season": "warm",
+  "frost_tolerance": "tender",
+  "planting": {
+    "anchor": "last_frost",
+    "weeks_from_anchor": {"min": 2, "max": 8},
+    "note": "Direct-seed into a well-prepared, weed-free seedbed in warm, moist tropical or subtropical conditions well after any frost risk; Basilisk is a long-established CSIRO/Queensland DPI release of signal grass used throughout the tropics as a vigorous, stoloniferous grazing and ground-cover grass."
+  },
+  "usda_zones": {"min": 10, "max": 12},
+  "spacing_in": {"min": 12, "max": 18},
+  "height_in": {"min": 12, "max": 30},
+  "spread_in": {"min": 24, "max": 48},
+  "sun": "full",
+  "water": "moderate",
+  "directions": "Broadcast or drill seed into a firm, well-prepared seedbed in warm, moist tropical or subtropical conditions, since establishment is poor in cool soils; Basilisk spreads by creeping stolons that root at the nodes, quickly forming a dense sod that suppresses weeds and protects soil on slopes and disturbed ground. Released from CSIRO breeding work in Australia, it became one of the most widely sown tropical pasture grasses in Brazil, tropical Africa, and Southeast Asia because of its fast establishment, good grazing tolerance, and ability to persist under moderately low fertility. It tolerates light shade well enough to be undersown beneath young coconut or oil palm, but it is frost-tender and dies back completely with cold winter temperatures, so it is suited only to true tropical and warm subtropical zones. Watch for spittlebug (Aeneolamia/Mahanarva) damage, to which Basilisk is notably susceptible, and manage grazing or mowing to prevent the sod from becoming overly rank.",
+  "sources": [
+    "Tropical Forages: an interactive selection tool (CSIRO, Queensland DAF, CIAT, ILRI)",
+    "CSIRO — Brachiaria decumbens cultivar Basilisk release notes",
+    "FAO Grassland Index — Brachiaria decumbens"
+  ]
+},
+{
+  "slug": "milgarra-butterfly-pea",
+  "common_name": "Milgarra Butterfly Pea (Tropical Pasture and Cover Crop Legume)",
+  "scientific_name": "Clitoria ternatea 'Milgarra'",
+  "category": "cover-crop",
+  "subcategory": "legume",
+  "days_to_germination": {"min": 7, "max": 14},
+  "germination_soil_temp_f": {"min": 70, "max": 85},
+  "days_to_maturity": {"min": 90, "max": 150},
+  "maturity_from": "seed",
+  "sow_method": "direct",
+  "season": "warm",
+  "frost_tolerance": "tender",
+  "planting": {
+    "anchor": "last_frost",
+    "weeks_from_anchor": {"min": 2, "max": 10},
+    "note": "Direct-seed scarified, inoculated seed into a warm, weed-free seedbed well after frost danger has passed; Milgarra was released in Australia as a deep-rooted, drought-tolerant butterfly pea cultivar bred for self-regenerating tropical and subtropical pasture and cover-crop mixes."
+  },
+  "usda_zones": {"min": 9, "max": 11},
+  "spacing_in": {"min": 12, "max": 24},
+  "height_in": {"min": 12, "max": 36},
+  "spread_in": {"min": 24, "max": 48},
+  "sun": "full",
+  "water": "low",
+  "directions": "Scarify and inoculate seed with the appropriate rhizobium strain before direct-sowing into a warm, well-drained seedbed in late spring or early summer once soil temperatures are reliably warm; Milgarra is a twining, deep-rooted perennial legume selected and released in northern Australia for its exceptional drought tolerance and ability to persist and self-regenerate in tropical and subtropical grazing and cover-crop systems. Once established it fixes atmospheric nitrogen, tolerates heavy grazing and extended dry periods better than most tropical legumes, and produces abundant hard seed that allows stands to thicken and regenerate from one wet season to the next with minimal reseeding. It is commonly sown in mixtures with tropical grasses such as buffel grass or Rhodes grass to add nitrogen and improve forage quality, and it climbs over companion grasses rather than forming a dense sod on its own. Being strictly tropical and frost-tender, it is only suited to warm, frost-free regions and will not survive winter outside the warmest zones.",
+  "sources": [
+    "Tropical Forages: an interactive selection tool (CSIRO, Queensland DAF, CIAT, ILRI)",
+    "Queensland Department of Agriculture and Fisheries — Milgarra Butterfly Pea cultivar notes",
+    "FAO Grassland Index — Clitoria ternatea"
+  ]
+},
+{
+  "slug": "kazungula-setaria",
+  "common_name": "Kazungula Setaria (Stoloniferous Tropical Pasture Grass)",
+  "scientific_name": "Setaria sphacelata 'Kazungula'",
+  "category": "cover-crop",
+  "subcategory": "grass",
+  "days_to_germination": {"min": 10, "max": 21},
+  "germination_soil_temp_f": {"min": 65, "max": 85},
+  "days_to_maturity": {"min": 60, "max": 90},
+  "maturity_from": "seed",
+  "sow_method": "direct",
+  "season": "warm",
+  "frost_tolerance": "half-hardy",
+  "planting": {
+    "anchor": "last_frost",
+    "weeks_from_anchor": {"min": 2, "max": 8},
+    "note": "Direct-seed or establish from stolon cuttings into a warm, moist seedbed after frost danger has passed; Kazungula is a low, stoloniferous selection of golden timothy grass derived from material collected near Kazungula on the Zambia/Zimbabwe border and released for tropical pasture and ground cover use."
+  },
+  "usda_zones": {"min": 9, "max": 11},
+  "spacing_in": {"min": 12, "max": 18},
+  "height_in": {"min": 12, "max": 24},
+  "spread_in": {"min": 18, "max": 36},
+  "sun": "full",
+  "water": "moderate",
+  "directions": "Establish from seed or stolon cuttings into a warm, fertile, moisture-retentive seedbed, since Kazungula performs best on heavier soils with reliable rainfall or irrigation rather than deep sands. Unlike the taller, more erect setaria types, Kazungula spreads by stolons to form a lower, denser ground cover that tolerates closer, more frequent grazing and resists pulling out of the soil, making it useful for erosion control on tropical and subtropical pastures as well as for grazing. It responds strongly to nitrogen fertility and regular defoliation, producing leafy regrowth, but quality declines quickly if it is allowed to grow tall and stemmy before grazing or cutting. It tolerates brief cool spells better than strictly tropical grasses but is still damaged by hard frost, so it is best suited to warm subtropical and tropical regions free of prolonged freezing weather.",
+  "sources": [
+    "Tropical Forages: an interactive selection tool (CSIRO, Queensland DAF, CIAT, ILRI)",
+    "Queensland Department of Agriculture and Fisheries — Setaria sphacelata cultivar notes",
+    "FAO Grassland Index — Setaria sphacelata"
+  ]
+},
+{
+  "slug": "callide-rhodes-grass",
+  "common_name": "Callide Rhodes Grass (Stoloniferous Tropical Pasture and Erosion-Control Grass)",
+  "scientific_name": "Chloris gayana 'Callide'",
+  "category": "cover-crop",
+  "subcategory": "grass",
+  "days_to_germination": {"min": 7, "max": 14},
+  "germination_soil_temp_f": {"min": 65, "max": 85},
+  "days_to_maturity": {"min": 45, "max": 75},
+  "maturity_from": "seed",
+  "sow_method": "direct",
+  "season": "warm",
+  "frost_tolerance": "half-hardy",
+  "planting": {
+    "anchor": "last_frost",
+    "weeks_from_anchor": {"min": 1, "max": 6},
+    "note": "Direct-seed into a firm, weed-free seedbed in warm weather after frost danger has passed; Callide is a leafier, more stoloniferous Queensland-released Rhodes grass cultivar bred for pasture, hay, and erosion-control use in subtropical Australia."
+  },
+  "usda_zones": {"min": 8, "max": 11},
+  "spacing_in": {"min": 8, "max": 16},
+  "height_in": {"min": 18, "max": 36},
+  "spread_in": {"min": 18, "max": 36},
+  "sun": "full",
+  "water": "low",
+  "directions": "Broadcast or drill fine seed shallowly into a firm, weed-free seedbed in warm weather, since Rhodes grass establishes poorly if sown too deep. Callide spreads by surface stolons that root down at the nodes, building a dense, leafy sod more quickly than erect-type Rhodes grasses, which makes it well suited to stabilizing bare or eroding ground as well as to grazing and hay production in subtropical pastures. It is fast to establish, tolerates moderate drought and a wide range of soil types once rooted in, and regrows readily after cutting or grazing provided fertility is maintained. Growth slows sharply with cool weather and the crown can be damaged by hard, prolonged frost, so in cooler parts of its range it behaves as a warm-season perennial that goes dormant over winter rather than a true year-round pasture grass.",
+  "sources": [
+    "Tropical Forages: an interactive selection tool (CSIRO, Queensland DAF, CIAT, ILRI)",
+    "Queensland Department of Agriculture and Fisheries — Chloris gayana cultivar notes",
+    "FAO Grassland Index — Chloris gayana"
+  ]
+},
+{
+  "slug": "bambatsi-panic",
+  "common_name": "Bambatsi Panic (Drought-Tolerant Tropical Pasture Grass)",
+  "scientific_name": "Panicum coloratum 'Bambatsi'",
+  "category": "cover-crop",
+  "subcategory": "grass",
+  "days_to_germination": {"min": 10, "max": 21},
+  "germination_soil_temp_f": {"min": 65, "max": 85},
+  "days_to_maturity": {"min": 60, "max": 90},
+  "maturity_from": "seed",
+  "sow_method": "direct",
+  "season": "warm",
+  "frost_tolerance": "half-hardy",
+  "planting": {
+    "anchor": "last_frost",
+    "weeks_from_anchor": {"min": 2, "max": 8},
+    "note": "Direct-seed into a firm, weed-free seedbed in warm weather after frost danger has passed; Bambatsi is a robust, tufted kleingrass cultivar selected from South African material and released in Australia for drought-tolerant pasture and ground cover on heavier clay soils."
+  },
+  "usda_zones": {"min": 8, "max": 11},
+  "spacing_in": {"min": 12, "max": 20},
+  "height_in": {"min": 24, "max": 48},
+  "spread_in": {"min": 18, "max": 30},
+  "sun": "full",
+  "water": "low",
+  "directions": "Broadcast or drill seed shallowly into a firm, weed-free seedbed during warm weather, then roll to ensure good seed-to-soil contact, since establishment can be slow and uneven on rough ground. Bambatsi forms large, deep-rooted tussocks that tolerate extended dry periods and heavier, cracking clay soils better than most other tropical pasture grasses, which has made it a standard drought-reserve and erosion-control grass in semi-arid subtropical Australia. It cures reasonably well on the stem for standing dry-season grazing and tolerates moderate grazing pressure, though it is less palatable and lower in quality than leafier tropical grasses once mature, so it performs best when grazed while still relatively young and leafy or managed for hay. Growth slows markedly in cool weather and the plant is damaged by hard frost, so it is suited to warm subtropical and tropical regions rather than areas with severe winters.",
+  "sources": [
+    "Tropical Forages: an interactive selection tool (CSIRO, Queensland DAF, CIAT, ILRI)",
+    "Queensland Department of Agriculture and Fisheries — Panicum coloratum cultivar notes",
+    "FAO Grassland Index — Panicum coloratum"
+  ]
+},
+{
+  "slug": "premier-digit-grass",
+  "common_name": "Premier Digit Grass (Leafy Tropical Pasture and Ground Cover Grass)",
+  "scientific_name": "Digitaria eriantha 'Premier'",
+  "category": "cover-crop",
+  "subcategory": "grass",
+  "days_to_germination": {"min": 10, "max": 21},
+  "germination_soil_temp_f": {"min": 70, "max": 85},
+  "days_to_maturity": {"min": 60, "max": 90},
+  "maturity_from": "seed",
+  "sow_method": "direct",
+  "season": "warm",
+  "frost_tolerance": "tender",
+  "planting": {
+    "anchor": "last_frost",
+    "weeks_from_anchor": {"min": 2, "max": 8},
+    "note": "Direct-seed or establish from sprigs into a well-prepared, weed-free seedbed in warm, moist conditions well after frost danger; Premier is a leafy, stoloniferous Queensland-released digit grass bred for high-quality subtropical and tropical grazing pastures."
+  },
+  "usda_zones": {"min": 9, "max": 11},
+  "spacing_in": {"min": 10, "max": 16},
+  "height_in": {"min": 18, "max": 36},
+  "spread_in": {"min": 18, "max": 36},
+  "sun": "full",
+  "water": "moderate",
+  "directions": "Establish from seed or sprigs into a fertile, well-drained seedbed in warm, moist weather, since digit grass germinates and roots best when soil temperatures are consistently warm. Premier spreads by creeping stolons to form a dense, leafy sod that is notably softer and more palatable to livestock than coarser pangola-type digitgrasses, making it a popular choice for improved subtropical dairy and beef pastures in Australia. It responds well to nitrogen fertility and regular grazing or mowing, which keeps it leafy and encourages dense stolon spread, but quality drops quickly if growth is allowed to become tall and stemmy. It is more cold-sensitive than many other tropical pasture grasses and top growth is killed by frost, so it is best reserved for genuinely frost-free or near-frost-free tropical and warm subtropical sites.",
+  "sources": [
+    "Tropical Forages: an interactive selection tool (CSIRO, Queensland DAF, CIAT, ILRI)",
+    "Queensland Department of Agriculture and Fisheries — Digitaria eriantha cultivar notes",
+    "FAO Grassland Index — Digitaria eriantha"
+  ]
+}
+]

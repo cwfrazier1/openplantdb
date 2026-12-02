@@ -1,0 +1,248 @@
+[
+  {
+    "slug": "teramnus-labialis",
+    "common_name": "Teramnus (Teramnus Bean, Rabbit Vine)",
+    "scientific_name": "Teramnus labialis",
+    "category": "cover-crop",
+    "subcategory": "tropical perennial nitrogen-fixing twining legume",
+    "days_to_germination": {"min": 10, "max": 21},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 90, "max": 150},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Scarify seed and direct sow into warm, well-drained, neutral to alkaline, heavier-textured soil after the last frost; Teramnus labialis is a slow-twining tropical legume that is under-utilized but widespread through the humid and sub-humid tropics, where it persists in mixed pastures and produces considerable bulk without smothering companion grasses."
+    },
+    "usda_zones": {"min": 10, "max": 12},
+    "spacing_in": {"min": 12, "max": 24},
+    "height_in": {"min": 6, "max": 24},
+    "spread_in": {"min": 24, "max": 60},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Scarify the hard seed coat and direct sow in full sun into warm, moderately fertile, neutral-to-alkaline, heavier-textured soil after the last frost date; inoculate with the appropriate Bradyrhizobium strain for best nitrogen fixation. Teramnus labialis is a twining, herbaceous to semi-woody tropical legume in the Fabaceae family, ranging from low soft herbs to vigorous twining growth over a meter high, and is considered the most widespread species in its genus across the tropics. It establishes slowly but, once in place, grows well sown into mixed grass pastures, persisting and contributing considerable leafy bulk and nitrogen without overwhelming the companion grasses. Seeds and foliage have also been used as a minor food and fodder source by tribal communities in parts of its native range. As a cover crop it is best suited to humid and sub-humid tropical and subtropical gardens and plantations on heavier, fertile soils, where it functions as a persistent, low-maintenance, nitrogen-fixing groundcover and companion legume.",
+    "sources": [
+      "Tropical Forages (CSIRO/ILRI/FAO) database — Teramnus labialis",
+      "Journal of Food Composition and Analysis — Genetic Diversity for Seed Mineral Composition in the Wild Legume Teramnus labialis"
+    ]
+  },
+  {
+    "slug": "lotononis-bainesii-miles",
+    "common_name": "Miles Lotononis (Register of Australian Herbage Plant Cultivars)",
+    "scientific_name": "Lotononis bainesii 'Miles'",
+    "category": "cover-crop",
+    "subcategory": "subtropical perennial legume groundcover",
+    "days_to_germination": {"min": 14, "max": 28},
+    "germination_soil_temp_f": {"min": 65, "max": 80},
+    "days_to_maturity": {"min": 120, "max": 180},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Sow the very fine seed shallowly into a firm, weed-free, well-limed seedbed in spring; 'Miles' lotononis (CPI 16833), released in Australia in 1966, is slow and difficult to establish from its tiny seed but forms a persistent, mat-forming, stoloniferous legume once set, with good cool-season growth and moderate to good frost tolerance."
+    },
+    "usda_zones": {"min": 9, "max": 11},
+    "spacing_in": {"min": 12, "max": 24},
+    "height_in": {"min": 4, "max": 10},
+    "spread_in": {"min": 24, "max": 48},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Prepare a firm, weed-free seedbed and sow the very fine, slow-establishing seed shallowly in spring, limed if soil pH is low; growth is slow at first so keep competing weeds down during establishment. 'Miles' lotononis (Lotononis bainesii, CPI 16833) is a creeping, soft-stemmed, tap-rooted perennial legume released as a herbage cultivar in Australia in 1966 and still the standard cultivar used across subtropical and tropical pasture regions. It forms a dense, low, stoloniferous mat under grazing or a more upright 20 cm sward under lenient management, bearing dense globose racemes of 8-25 small yellow pea-type flowers through the warm season. Lotononis is adapted to infertile, acidic soils, is comparable to alfalfa in forage nutritive value, tolerates heavy grazing and waterlogging, and has useful drought and frost tolerance for a tropical legume. As a cover crop or pasture companion it is sown with compatible grasses to supply nitrogen and high-quality grazing, though its high seed cost and slow seedling growth make careful site preparation important.",
+    "sources": [
+      "Tropical Forages (CSIRO/ILRI/FAO) database — Lotononis bainesii",
+      "NSW Department of Primary Industries — Lotononis pasture legume factsheet",
+      "Register of Australian Herbage Plant Cultivars — Lotononis bainesii cv. Miles"
+    ]
+  },
+  {
+    "slug": "centrosema-macrocarpum",
+    "common_name": "Centrosema Macrocarpum (Large-Seeded Centro)",
+    "scientific_name": "Centrosema macrocarpum",
+    "category": "cover-crop",
+    "subcategory": "tropical perennial nitrogen-fixing vine legume",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Inoculate seed with the recommended Rhizobium strain (CIAT 3101 / CB 3125) and direct sow in full sun after the last frost; Centrosema macrocarpum is a tap-rooted, trailing, very drought-tolerant CIAT forage legume used in grazed mixed pastures, legume-only protein banks, cut-and-carry systems, and as a soil cover beneath orchard and plantation crops."
+    },
+    "usda_zones": {"min": 10, "max": 12},
+    "spacing_in": {"min": 18, "max": 24},
+    "height_in": {"min": 6, "max": 18},
+    "spread_in": {"min": 36, "max": 72},
+    "sun": "full",
+    "water": "low",
+    "directions": "Inoculate seed with Rhizobium strain CIAT 3101 (CB 3125 in Australia) prior to sowing, then direct sow in full sun into well-drained soil after the last frost date. Centrosema macrocarpum is a tap-rooted, trailing perennial legume held in the CIAT tropical forages germplasm collection in Colombia; slender stems root at the nodes in some genotypes, and the species is notably drought tolerant, performing well across both wet and dry testing periods in multilocational trials across the humid tropics of South America. It is used in grazed pastures sown with companion grasses, as a legume-only protein bank for cut-and-carry feeding, and as a nitrogen-fixing soil cover beneath tree crops and plantations. In frost-free or near-frost-free zone 10-12 gardens it provides a trailing, self-sustaining nitrogen-fixing groundcover for difficult, dry sites.",
+    "sources": [
+      "Tropical Forages (CSIRO/ILRI/FAO) database — Centrosema macrocarpum",
+      "CIAT — Multilocational testing of grasses and legumes in the humid tropics of South America",
+      "AGRIS/FAO record — Centrosema macrocarpum Benth."
+    ]
+  },
+  {
+    "slug": "centrosema-brasilianum",
+    "common_name": "Centrosema Brasilianum (Brazilian Centro)",
+    "scientific_name": "Centrosema brasilianum",
+    "category": "cover-crop",
+    "subcategory": "tropical perennial nitrogen-fixing vine legume",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Direct sow inoculated seed in full sun on lean, acid, well-drained soils after the last frost; Centrosema brasilianum is a drought-tolerant, twining tropical legume native to South American savannas, used as a nitrogen-fixing pasture and cover legume on infertile acid soils where many other legumes fail to persist."
+    },
+    "usda_zones": {"min": 10, "max": 12},
+    "spacing_in": {"min": 18, "max": 24},
+    "height_in": {"min": 6, "max": 18},
+    "spread_in": {"min": 36, "max": 72},
+    "sun": "full",
+    "water": "low",
+    "directions": "Inoculate seed with an appropriate Rhizobium strain and direct sow in full sun on lean, acid, well-drained soil after the last frost date. Centrosema brasilianum is a twining, trailing perennial legume native to the savannas and seasonally dry woodlands of Brazil, Venezuela, and neighboring South American countries, held in tropical forage germplasm collections for its strong drought tolerance and ability to persist on infertile, acid soils that limit many other pasture legumes. It is used as a nitrogen-fixing component of mixed tropical pastures and as a soil-improving cover legume on degraded or sandy range land. In frost-free zone 10-12 plantings it forms a sprawling, trailing nitrogen-fixing groundcover suited to dry, lean sites.",
+    "sources": [
+      "Tropical Forages (CSIRO/ILRI/FAO) database — Centrosema brasilianum",
+      "CIAT germplasm records — Centrosema brasilianum"
+    ]
+  },
+  {
+    "slug": "stylosanthes-capitata",
+    "common_name": "Capitata Stylo (Acid-Soil Cerrado Pasture Legume)",
+    "scientific_name": "Stylosanthes capitata",
+    "category": "cover-crop",
+    "subcategory": "tropical legume groundcover",
+    "days_to_germination": {"min": 7, "max": 21},
+    "germination_soil_temp_f": {"min": 65, "max": 85},
+    "days_to_maturity": {"min": 90, "max": 150},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Direct sow into lean, acid (pH below 5), infertile, well-drained soil in full sun after the last frost; Stylosanthes capitata only nodulates effectively at low soil pH and will not persist on soils above pH 5.5, so avoid liming. It is the dominant (80%) component of the widely grown Brazilian commercial pasture-legume mixture 'Campo Grande', grown on roughly 150,000 hectares of acid-soil cerrado rangeland."
+    },
+    "usda_zones": {"min": 9, "max": 12},
+    "spacing_in": {"min": 12, "max": 24},
+    "height_in": {"min": 12, "max": 30},
+    "spread_in": {"min": 18, "max": 36},
+    "sun": "full",
+    "water": "low",
+    "directions": "Direct sow in full sun into lean, acid, infertile, well-drained soil after the last frost date, do not lime, since Stylosanthes capitata only nodulates effectively and persists at soil pH below about 5.5. Stylosanthes capitata is an important tropical pasture legume that occurs naturally on acid, infertile, well-drained soils of the Brazilian cerrado, where large germplasm collections (over 190 accessions) are maintained by Embrapa Cerrados for breeding and conservation. Commercially, it is best known as the dominant 80% component of 'Estilosantes Campo Grande', a physical seed mixture with Stylosanthes macrocephala (20%) released by Embrapa Gado de Corte in 2000, now sown across roughly 150,000 hectares of Brazilian rangeland for forage production and pasture rehabilitation on acid, low-fertility soils. As a cover crop or forage legume it fixes nitrogen and provides grazing on sites too acid and infertile for most other pasture legumes.",
+    "sources": [
+      "Tropical Forages (CSIRO/ILRI/FAO) database — Stylosanthes capitata",
+      "Using genetic diversity information to establish core collections of Stylosanthes capitata and Stylosanthes macrocephala (PMC)",
+      "Scientia Agricola — Diagnostic fingerprints ISSR/SSR for Stylosanthes capitata and Stylosanthes macrocephala"
+    ]
+  },
+  {
+    "slug": "stylosanthes-macrocephala",
+    "common_name": "Macrocephala Stylo (Pioneer Cerrado Pasture Legume)",
+    "scientific_name": "Stylosanthes macrocephala",
+    "category": "cover-crop",
+    "subcategory": "tropical legume groundcover",
+    "days_to_germination": {"min": 7, "max": 21},
+    "germination_soil_temp_f": {"min": 65, "max": 85},
+    "days_to_maturity": {"min": 90, "max": 150},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Direct sow into lean, acid, infertile, well-drained soil in full sun after the last frost; Stylosanthes macrocephala is used as forage, cover crop, and a pioneer legume for recovering degraded land, and makes up the remaining 20% of the Brazilian 'Campo Grande' stylo pasture-legume mixture alongside Stylosanthes capitata (80%)."
+    },
+    "usda_zones": {"min": 9, "max": 12},
+    "spacing_in": {"min": 12, "max": 24},
+    "height_in": {"min": 12, "max": 30},
+    "spread_in": {"min": 18, "max": 36},
+    "sun": "full",
+    "water": "low",
+    "directions": "Direct sow in full sun into lean, acid, infertile, well-drained soil after the last frost date. Stylosanthes macrocephala is a leguminous forage species native to the Brazilian cerrado, maintained in substantial germplasm collections (over 130 accessions) at Embrapa Cerrados, and used both as a pasture forage and as a pioneer, soil-improving cover legume for rehabilitating degraded, infertile land. It is best known commercially as the 20% minor component of 'Estilosantes Campo Grande', a physical seed mixture with the dominant Stylosanthes capitata (80%) released by Embrapa Gado de Corte in 2000 and now sown across roughly 150,000 hectares of acid-soil Brazilian rangeland. As with other acid-adapted stylos, avoid liming the planting site, since the species is best suited to the same low-pH, infertile conditions that limit most other forage legumes.",
+    "sources": [
+      "Tropical Forages (CSIRO/ILRI/FAO) database — Stylosanthes macrocephala",
+      "Using genetic diversity information to establish core collections of Stylosanthes capitata and Stylosanthes macrocephala (PMC)",
+      "Scientia Agricola — Diagnostic fingerprints ISSR/SSR for Stylosanthes capitata and Stylosanthes macrocephala"
+    ]
+  },
+  {
+    "slug": "centrosema-pascuorum-cavalcade",
+    "common_name": "Cavalcade Centro (Northern Territory Cover Crop Cultivar)",
+    "scientific_name": "Centrosema pascuorum 'Cavalcade'",
+    "category": "cover-crop",
+    "subcategory": "tropical annual nitrogen-fixing twining legume",
+    "days_to_germination": {"min": 5, "max": 14},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Broadcast or drill seed into warm, well-drained soil in full sun with the start of the warm, wet season; 'Cavalcade' is the result of an Australian breeding program (1976-1981) selected for high forage and seed yield and resistance to root-knot nematode (Meloidogyne spp.), for which it is a non-host, making it a useful rotation cover crop ahead of nematode-susceptible vegetable or grain crops."
+    },
+    "usda_zones": {"min": 9, "max": 12},
+    "spacing_in": {"min": 12, "max": 24},
+    "height_in": {"min": 6, "max": 18},
+    "spread_in": {"min": 24, "max": 48},
+    "sun": "full",
+    "water": "low",
+    "directions": "Broadcast or drill seed in full sun into warm, well-drained soil at the start of the warm, wet season; Cavalcade grows and sets seed within a single warm season as a self-regenerating annual. Centrosema pascuorum cv. Cavalcade is a prostrate, twining annual tropical legume native to South and Central America and released from an Australian breeding program (1976-1981) in the Northern Territory for its combination of high forage and seed yield; under favorable conditions it roots along trailing stems. It is grown on thousands of hectares annually in northern Australia, mostly for hay, and is especially suited to regions with short wet seasons and modest rainfall (roughly 700-900 mm). Cavalcade is a non-host for root-knot nematode (Meloidogyne spp.) and is used as a nematode-break rotation or cover crop ahead of susceptible vegetable and grain crops, in addition to fixing nitrogen and improving soil cover during the warm season.",
+    "sources": [
+      "Northern Territory Government — Agnote E14: Cavalcade (Centrosema pascuorum)",
+      "Register of Australian Herbage Plant Cultivars — Centrosema pascuorum cv. Cavalcade",
+      "Tropical Forages (CSIRO/ILRI/FAO) database — Centrosema pascuorum"
+    ]
+  },
+  {
+    "slug": "arachis-pintoi-amarillo",
+    "common_name": "Amarillo Pinto Peanut (Register of Australian Herbage Plant Cultivars)",
+    "scientific_name": "Arachis pintoi 'Amarillo'",
+    "category": "cover-crop",
+    "subcategory": "perennial legume groundcover cultivar",
+    "days_to_germination": {"min": 7, "max": 21},
+    "germination_soil_temp_f": {"min": 65, "max": 85},
+    "days_to_maturity": {"min": 90, "max": 180},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Plant rooted sprigs, stolon cuttings, or seed-in-pod of 'Amarillo' in full sun in well-drained soil after the last frost; 'Amarillo' was released in Australia in 1989 as the first widely grown registered cultivar of pinto peanut, with moderate to high resistance to root-knot nematodes and to groundnut rust and leaf-spot diseases."
+    },
+    "usda_zones": {"min": 9, "max": 11},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 4, "max": 8},
+    "spread_in": {"min": 18, "max": 60},
+    "sun": "full",
+    "water": "low",
+    "directions": "Plant rooted sprigs, stolon cuttings, or seed-in-pod in full sun into well-drained, moderately fertile to lean soil after the last frost date; 'Amarillo' spreads by stolons to form a dense mat and is mowed occasionally to keep it tidy. 'Amarillo' is a registered cultivar of Arachis pintoi (pinto peanut) released in Australia in 1989, now the most widely planted pinto peanut cultivar and grown throughout tropical and subtropical pasture, orchard-floor, and amenity-groundcover plantings worldwide, including extensively in Florida and the Gulf Coast. It is a stoloniferous, mat-forming perennial legume producing small (12-17 mm) pale-to-lemon-yellow pea-type flowers nearly continuously through the warm season, and has demonstrated moderate to high resistance to several root-knot nematode species as well as resistance to the major groundnut diseases rust and leaf-spot. Seed-in-pod yields over 1 tonne per hectare have been reported for the cultivar. As with the species generally, 'Amarillo' fixes atmospheric nitrogen through root nodule symbiosis, improving soil fertility while suppressing weeds as a dense, low, mowable groundcover; in zone 9 it may die back to the roots in hard freezes but regrows vigorously in spring.",
+    "sources": [
+      "Register of Australian Herbage Plant Cultivars — Arachis pintoi cv. Amarillo",
+      "Tropical Forages (CSIRO/ILRI/FAO) database — Arachis pintoi",
+      "University of Hawaii CTAHR — Perennial Peanut, Arachis pintoi"
+    ]
+  }
+]
