@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "early-scarlet-southern-pea",
+    "common_name": "Early Scarlet Southern Pea",
+    "scientific_name": "Vigna unguiculata 'Early Scarlet'",
+    "category": "vegetable",
+    "subcategory": "southern pea",
+    "days_to_germination": {"min": 7, "max": 12},
+    "germination_soil_temp_f": {"min": 65, "max": 85},
+    "days_to_maturity": {"min": 60, "max": 70},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 1, "max": 10},
+      "note": "Direct sow once soil has warmed past 65F in spring, and stagger additional sowings into midsummer; Early Scarlet was bred for a semi-bush habit and dependable yield under hot Gulf South growing conditions."
+    },
+    "usda_zones": {"min": 6, "max": 11},
+    "spacing_in": {"min": 4, "max": 8},
+    "height_in": {"min": 16, "max": 22},
+    "spread_in": {"min": 16, "max": 24},
+    "sun": "full",
+    "water": "low",
+    "directions": "Early Scarlet is a semi-bush, pinkeye-type southern pea released by the University of Arkansas southern pea breeding program under Dr. T.E. Morelock, and remains one of the most popular selections with southeast Arkansas growers for its dependable yield and medium maturity. The upright, branching plant sets rust-colored pods with cream, pinkeye-pattern seed over a relatively concentrated harvest window compared with vining types. Direct sow after the soil has warmed in spring and stagger plantings every few weeks through midsummer to spread out the harvest. Pick at the green-shell stage for fresh shelling and cooking, or allow pods to dry fully on the plant for storage peas.",
+    "sources": [
+      "University of Arkansas Division of Agriculture - Fresh Market Southern Pea Production in South Arkansas (FSA-6102)",
+      "University of Arkansas Cooperative Extension Service - Plant of the Week: Southern Peas"
+    ]
+  }
+]
