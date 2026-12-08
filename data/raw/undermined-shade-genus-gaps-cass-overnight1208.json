@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "huperzia-selago",
+    "common_name": "Northern Firmoss",
+    "scientific_name": "Huperzia selago",
+    "category": "flower",
+    "subcategory": "shade evergreen clubmoss",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": null,
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Transplant rooted shoot fragments in spring into cool, constantly moist, acidic humus; spores are extremely slow to establish so division of an existing clump is the practical method."
+    },
+    "usda_zones": {"min": 2, "max": 6},
+    "spacing_in": {"min": 4, "max": 6},
+    "height_in": {"min": 2, "max": 6},
+    "spread_in": {"min": 4, "max": 8},
+    "sun": "shade",
+    "water": "high",
+    "directions": "Northern firmoss is a circumboreal clubmoss of cool, mossy conifer forests, damp rock ledges, and tundra hummocks across North America, Europe, and Asia, forming dense tufts of erect, dichotomously forked evergreen shoots that look more like a stiff moss than a typical plant. Unlike its running relatives it produces no distinct strobilus, instead bearing spore cases tucked among the upper leaves along the stem. It needs a permanently damp, acidic, humus-rich spot in deep to dappled shade that mimics a mossy forest floor, and resents any summer drying or lime in the soil. Because viable commercial stock is scarce, plants are best obtained as nursery-grown divisions and kept undisturbed once established, since the shallow root mat is easily damaged.",
+    "sources": ["Flora of North America", "E-Flora BC", "British Pteridological Society"]
+  },
+  {
+    "slug": "galearis-rotundifolia",
+    "common_name": "Small Round-Leaf Orchid",
+    "scientific_name": "Galearis rotundifolia",
+    "category": "flower",
+    "subcategory": "shade native terrestrial orchid",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {"min": 730, "max": 1825},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Move nursery-propagated plants with intact surrounding duff in spring into cool, moist, calcareous forest soil under closed canopy; bare-root transplanting rarely succeeds because the plant depends on specific native soil fungi."
+    },
+    "usda_zones": {"min": 2, "max": 6},
+    "spacing_in": {"min": 6, "max": 10},
+    "height_in": {"min": 4, "max": 10},
+    "spread_in": {"min": 4, "max": 6},
+    "sun": "shade",
+    "water": "high",
+    "directions": "Also long known as Amerorchis rotundifolia or Orchis rotundifolia, the small round-leaf orchid grows in cool, mossy cedar swamps and mixed boreal forest across Alaska, Canada, the northern Great Lakes, and northern Eurasia, always under a closed, shading canopy. A single broad, rounded basal leaf lies flat against the moss, from which a short, loose spike of small white flowers marked with magenta-purple spotting on the lip opens in late spring to early summer. Like most native terrestrial orchids it relies on an intact mycorrhizal partnership built up in undisturbed forest soil, so it is a specialist planting for a shaded, consistently moist, humus-rich native garden rather than a general-purpose perennial bed. It is best left undisturbed once sited, since the shallow roots and fungal connections are easily broken by digging or soil amendment.",
+    "sources": ["Flora of North America", "Go Botany (Native Plant Trust)", "USDA Forest Service Plant of the Week"]
+  },
+  {
+    "slug": "pertya-scandens",
+    "common_name": "Scrambling Pertya",
+    "scientific_name": "Pertya scandens",
+    "category": "flower",
+    "subcategory": "partial-shade woodland-margin subshrub",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": null,
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Set out container-grown plants in spring beside a shrub, fence, or support that the wiry stems can scramble over; well-drained, humus-rich soil at a woodland edge suits it best."
+    },
+    "usda_zones": {"min": 6, "max": 9},
+    "spacing_in": {"min": 24, "max": 36},
+    "height_in": {"min": 36, "max": 72},
+    "spread_in": {"min": 24, "max": 48},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Scrambling pertya is a wiry-stemmed, deciduous Asteraceae subshrub native to Japanese woodland margins and thickets, where its slender twining branches lean and scramble over neighboring shrubs rather than climbing by tendrils. The alternate, ovate leaves are unremarkable through summer, but in autumn the plant produces small tubular, pale pink-to-whitish flower heads in the leaf axils, giving it seasonal interest after most woodland-edge shrubs have finished flowering. It performs best at a lightly shaded woodland margin with some direct light to encourage bloom, planted next to an open shrub or low trellis it can lean against, in humus-rich soil that drains well but does not dry out completely. Propagate by semi-hardwood cuttings taken in summer, since it is rarely offered as seed and layering of the sprawling stems is slow.",
+    "sources": ["Flora of Japan", "Flora of China (eFloras)", "Royal Botanic Gardens, Kew — Plants of the World Online"]
+  }
+]

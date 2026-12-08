@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "wall-lettuce",
+    "common_name": "Wall Lettuce",
+    "scientific_name": "Lactuca muralis",
+    "category": "vegetable",
+    "subcategory": "dry-shade salad green",
+    "days_to_germination": {"min": 10, "max": 21},
+    "germination_soil_temp_f": {"min": 50, "max": 68},
+    "days_to_maturity": {"min": 45, "max": 60},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": -2, "max": 2},
+      "note": "Can also be sown in late summer for overwintering rosettes that bolt and flower the following year."
+    },
+    "usda_zones": {"min": 4, "max": 8},
+    "spacing_in": {"min": 6, "max": 10},
+    "height_in": {"min": 12, "max": 40},
+    "spread_in": {"min": 6, "max": 12},
+    "sun": "shade",
+    "water": "low",
+    "directions": "Wall lettuce forms a low rosette of deeply lobed, oak-shaped leaves that handles deep, dry shade better than almost any other salad green, making it a good filler for the dim, root-choked ground under trees or against a shaded wall. Pick the young basal leaves for a mild, slightly bitter lettuce-like salad before the plant sends up its thin, airy flowering stalk topped with small yellow dandelion-like heads. Once a few plants are allowed to go to seed, it will self-sow into cracks and shaded edges and persist with almost no care. Keep it on drier ground rather than consistently damp soil, since its main selling point is thriving where moisture-loving shade plants struggle.",
+    "sources": ["USDA PLANTS Database", "Go Botany (Native Plant Trust)", "Plants For A Future"]
+  }
+]

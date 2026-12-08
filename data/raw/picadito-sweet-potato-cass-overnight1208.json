@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "picadito-sweet-potato",
+    "common_name": "Picadito Sweet Potato",
+    "scientific_name": "Ipomoea batatas 'Picadito'",
+    "category": "vegetable",
+    "subcategory": "sweet potato",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {"min": 110, "max": 130},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 2, "max": 5},
+      "note": "Best set out after soil is reliably warm, since Picadito needs a long, hot season to size up its dry-fleshed roots; well suited to extended Gulf Coast growing seasons."
+    },
+    "usda_zones": {"min": 9, "max": 11},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 10, "max": 14},
+    "spread_in": {"min": 48, "max": 90},
+    "sun": "full",
+    "water": "low",
+    "directions": "A boniato-type sweet potato favored in South Florida and Caribbean home gardens for its pale, dry, starchy flesh and mild flavor rather than the moist sweetness of orange-fleshed types. Grow on raised beds in sandy, well-drained soil, since Picadito is prone to rot in heavy or waterlogged ground. Allow vines to sprawl and root at nodes, which helps the planting shade out weeds once established. Dig roots promptly once mature, as Picadito stores less well than firmer-skinned Southern cultivars.",
+    "sources": ["University of Florida IFAS Extension", "University of Puerto Rico Agricultural Experiment Station"]
+  }
+]
