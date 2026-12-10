@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "summer-set-tomato",
+    "common_name": "Summer Set Tomato",
+    "scientific_name": "Solanum lycopersicum 'Summer Set'",
+    "category": "vegetable",
+    "subcategory": "heat-set hybrid tomato",
+    "days_to_germination": {"min": 6, "max": 14},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 70, "max": 80},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 1, "max": 3},
+      "note": "Also suitable for a second planting in mid-to-late summer for a fall crop, since this variety keeps setting fruit through the hottest, most humid stretches."
+    },
+    "usda_zones": {"min": 3, "max": 11},
+    "spacing_in": {"min": 24, "max": 36},
+    "height_in": {"min": 36, "max": 48},
+    "spread_in": {"min": 24, "max": 36},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Choose this semi-determinate hybrid when nighttime heat and humidity typically cause normal tomatoes to drop blossoms, since its heat-set genetics let pollen stay viable even above 85F nights. Stake or cage plants at transplanting time and mulch heavily to keep root zones cool and moisture consistent through Gulf summers. The firm, globe-shaped fruit resists cracking during sudden downpours, which is a common problem for soft-fleshed heirlooms in subtropical gardens. Because the plant carries resistance to fusarium wilt and tomato mosaic virus, it holds up well in the warm, disease-favoring soils typical of the Gulf South.",
+    "sources": ["Bonnie Plants", "LSU AgCenter", "Texas A&M AgriLife Extension"]
+  },
+  {
+    "slug": "equinox-tomato",
+    "common_name": "Equinox Tomato",
+    "scientific_name": "Solanum lycopersicum 'Equinox'",
+    "category": "vegetable",
+    "subcategory": "heat-tolerant fresh market tomato",
+    "days_to_germination": {"min": 6, "max": 14},
+    "germination_soil_temp_f": {"min": 70, "max": 85},
+    "days_to_maturity": {"min": 75, "max": 85},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 1, "max": 3},
+      "note": "Bred at the University of Florida's Gulf Coast Research and Education Center to set fruit reliably in both spring and fall heat, so a fall-season planting works as well as a spring one in zone 9-10 gardens."
+    },
+    "usda_zones": {"min": 3, "max": 11},
+    "spacing_in": {"min": 24, "max": 36},
+    "height_in": {"min": 36, "max": 48},
+    "spread_in": {"min": 24, "max": 36},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Grow this determinate Florida-bred variety where afternoon heat and thick humidity routinely abort blossoms on standard slicers, since it was selected specifically for fruit set under those conditions. It needs no trellising thanks to its compact determinate habit, though a short stake helps keep the medium-to-large fruit off wet soil. Built-in resistance to fusarium and verticillium wilts plus gray leaf spot matters in the Gulf Coast's warm, wet soils where these diseases build up quickly. Water at the base on a consistent schedule rather than overhead, since wet foliage in humid air invites the leaf spot this variety otherwise tolerates well.",
+    "sources": ["University of Florida IFAS Extension", "Dave's Garden PlantFiles"]
+  },
+  {
+    "slug": "rooster-spur-pepper",
+    "common_name": "Rooster Spur Pepper",
+    "scientific_name": "Capsicum annuum 'Rooster Spur'",
+    "category": "vegetable",
+    "subcategory": "heirloom hot pepper",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 75, "max": 85},
+    "days_to_maturity": {"min": 75, "max": 90},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {"min": 2, "max": 4},
+      "note": "Set transplants out once soil is reliably warm; in zone 9b-11 gardens the plant can survive as a short-lived perennial if mulched through mild winters."
+    },
+    "usda_zones": {"min": 3, "max": 11},
+    "spacing_in": {"min": 18, "max": 24},
+    "height_in": {"min": 24, "max": 36},
+    "spread_in": {"min": 24, "max": 36},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "This century-old Jones County, Mississippi family heirloom thrives on the same heat and humidity that stresses many sweet peppers, producing sprawling, heavily branched plants loaded with small, fiery pods. Let plants branch naturally without heavy pruning, since the bushy habit is what lets a single plant carry such a large crop through a long Gulf Coast season. Pick continuously once pods color up to keep new flushes coming, and expect very high heat levels in each small pepper, so harvest with gloves if skin sensitivity is a concern. The fruit is traditionally pickled whole, dried and ground like cayenne, or worked into sausage, and the plant's drought tolerance makes it forgiving during the dog days of a Louisiana or Texas summer.",
+    "sources": ["Seed Savers Exchange", "Southern Exposure Seed Exchange"]
+  }
+]

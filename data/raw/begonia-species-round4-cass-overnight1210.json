@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "begonia-obliqua",
+    "common_name": "Oblique-Leaf Begonia",
+    "scientific_name": "Begonia obliqua",
+    "category": "flower",
+    "subcategory": "shrubby species begonia",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {"min": 180, "max": 365},
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Best moved outdoors to a shaded spot only after nights stay reliably above 55F."
+    },
+    "usda_zones": {"min": 10, "max": 11},
+    "spacing_in": {"min": 12, "max": 18},
+    "height_in": {"min": 12, "max": 36},
+    "spread_in": {"min": 10, "max": 24},
+    "sun": "shade",
+    "water": "moderate",
+    "directions": "This is the shrubby, cane-forming begonia historically used by Linnaeus to describe the genus, so it rewards a classic begonia setup: loose, well-drained potting mix, bright but indirect light, and even moisture that never sits soggy around the roots. Pinch young canes to encourage branching and a fuller shape, since unpinched stems tend to grow tall and leggy toward any light source. Propagate new plants easily from stem cuttings taken below a node and rooted in moist, airy mix. Protect it from any temperature below the mid-50s and keep humidity moderate to prevent the asymmetric, oblique leaves from crisping at the edges.",
+    "sources": ["American Begonia Society", "Kew Plants of the World Online"]
+  },
+  {
+    "slug": "begonia-rubrovenia",
+    "common_name": "Red-Vein Begonia",
+    "scientific_name": "Begonia rubrovenia",
+    "category": "flower",
+    "subcategory": "rhizomatous terrarium begonia",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {"min": 150, "max": 300},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Thrives in enclosed terrariums or vivarium-style setups where humidity stays consistently high."
+    },
+    "usda_zones": {"min": 10, "max": 11},
+    "spacing_in": {"min": 8, "max": 12},
+    "height_in": {"min": 6, "max": 10},
+    "spread_in": {"min": 8, "max": 12},
+    "sun": "shade",
+    "water": "high",
+    "directions": "Native to the humid forest floor of Southeast Asia, this small rhizomatous begonia is prized for the deep red venation that traces across its leaf surface in low light. Grow it in a fine, chunky, well-aerated substrate and keep humidity high, ideally above 70 percent, since dry air quickly browns the leaf margins. Water whenever the surface begins to dry rather than on a fixed schedule, and avoid letting the creeping rhizome sit in standing water. Divide the rhizome into segments with at least one growth point to start new plants, and keep divisions shaded and humid until new roots establish.",
+    "sources": ["American Begonia Society", "Kew Plants of the World Online"]
+  },
+  {
+    "slug": "begonia-oxyphylla",
+    "common_name": "Sharp-Leaf Begonia",
+    "scientific_name": "Begonia oxyphylla",
+    "category": "flower",
+    "subcategory": "rhizomatous terrarium begonia",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {"min": 150, "max": 300},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Best suited to a closed terrarium or greenhouse bench rather than open room air."
+    },
+    "usda_zones": {"min": 10, "max": 11},
+    "spacing_in": {"min": 8, "max": 14},
+    "height_in": {"min": 6, "max": 12},
+    "spread_in": {"min": 8, "max": 14},
+    "sun": "shade",
+    "water": "high",
+    "directions": "This Malesian rhizomatous begonia carries narrow, sharply pointed leaves that distinguish it from rounder-leaved relatives, and it stays low and spreading as its rhizome creeps across the soil surface. Pot it shallowly in a chunky, fast-draining mix and keep the growing area warm, shaded, and consistently humid to mimic the deep forest floor it comes from. Water lightly and often rather than drenching the pot, letting only the very top layer of mix dry between waterings. Multiply the plant by cutting the rhizome into rooted sections and resetting them into fresh mix, keeping new divisions out of direct sun while they recover.",
+    "sources": ["American Begonia Society", "Kew Plants of the World Online"]
+  }
+]

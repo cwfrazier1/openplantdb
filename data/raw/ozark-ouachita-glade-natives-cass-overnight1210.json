@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "pediomelum-subacaule",
+    "common_name": "Dwarf Scurfpea (Subacaulis Scurfpea)",
+    "scientific_name": "Pediomelum subacaule",
+    "category": "flower",
+    "subcategory": "Ozark-Ouachita dolomite glade native perennial",
+    "days_to_germination": {"min": 21, "max": 60},
+    "germination_soil_temp_f": {"min": 60, "max": 70},
+    "days_to_maturity": {"min": 365, "max": 730},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Nick the hard seed coat and sow directly onto thin, gravelly, alkaline soil in fall so winter freeze-thaw finishes stratifying it; this deep-taprooted legume cannot be moved once established."
+    },
+    "usda_zones": {"min": 5, "max": 8},
+    "spacing_in": {"min": 10, "max": 16},
+    "height_in": {"min": 4, "max": 8},
+    "spread_in": {"min": 10, "max": 16},
+    "sun": "full",
+    "water": "low",
+    "directions": "Plant on thin, rocky, alkaline soil over limestone or dolomite in full sun, mimicking the exposed Ozark glades where this scurfpea naturally grows flattened against bare bedrock. The silvery, silky-haired palmate leaves form a low mound that hugs the ground, topped in mid-spring by short clusters of violet-blue pea flowers held just above the foliage. Never amend the planting site with compost or fertilizer and avoid summer irrigation once roots are established, since rich or moist soil causes this true xeric specialist to rot or get outcompeted. Pair it with little bluestem, prairie fameflower, or other short glade companions in a constructed rock garden that drains fast after rain.",
+    "sources": ["Missouri Botanical Garden Plant Finder", "Grow Native! (Missouri Prairie Foundation)", "USDA PLANTS Database"]
+  },
+  {
+    "slug": "scutellaria-bushii",
+    "common_name": "Bush's Skullcap",
+    "scientific_name": "Scutellaria bushii",
+    "category": "flower",
+    "subcategory": "Ozark-Ouachita glade native perennial",
+    "days_to_germination": {"min": 14, "max": 35},
+    "germination_soil_temp_f": {"min": 60, "max": 70},
+    "days_to_maturity": {"min": 300, "max": 500},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": -2, "max": 4},
+      "note": "Direct sow in fall on lean, rocky glade soil so freeze-thaw cycles break seed dormancy; this mint-family endemic needs sharp drainage and resents mulch or rich beds."
+    },
+    "usda_zones": {"min": 5, "max": 8},
+    "spacing_in": {"min": 8, "max": 14},
+    "height_in": {"min": 6, "max": 12},
+    "spread_in": {"min": 8, "max": 14},
+    "sun": "full",
+    "water": "low",
+    "directions": "Site this low, mounding mint relative on thin, rocky, well-drained soil in full to light-afternoon-shaded sun, matching the open dolomite and chert glades of Missouri, Arkansas, and Oklahoma where it is found growing wild. Square stems bear small opposite leaves and short spikes of blue-violet, two-lipped flowers from late spring into summer that draw small native bees. It is intolerant of standing water or heavy clay, so raised, gravelly plantings or a dedicated rock garden bed work far better than typical perennial borders. Once established it needs no supplemental water beyond rainfall and spreads slowly into a tidy, low patch rather than running aggressively.",
+    "sources": ["Missouri Botanical Garden Plant Finder", "Grow Native! (Missouri Prairie Foundation)", "USDA PLANTS Database"]
+  },
+  {
+    "slug": "clinopodium-arkansanum",
+    "common_name": "Limestone Calamint (Ozark Calamint)",
+    "scientific_name": "Clinopodium arkansanum",
+    "category": "flower",
+    "subcategory": "Ozark-Ouachita glade and rocky streambank native perennial",
+    "days_to_germination": {"min": 14, "max": 30},
+    "germination_soil_temp_f": {"min": 60, "max": 70},
+    "days_to_maturity": {"min": 180, "max": 365},
+    "maturity_from": "seed",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Division of established clumps in early spring is more reliable than seed; set divisions into gravelly, calcareous soil that stays lightly moist near rock seeps but drains quickly after rain."
+    },
+    "usda_zones": {"min": 5, "max": 8},
+    "spacing_in": {"min": 8, "max": 12},
+    "height_in": {"min": 6, "max": 12},
+    "spread_in": {"min": 8, "max": 14},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Plant this slender, aromatic mint relative in gravelly or rocky soil over limestone or dolomite, in full sun to light shade, reproducing the glade seeps and rocky streambank margins of the Ozark region where it naturally occurs. Crushed foliage releases a sharp minty-camphor scent, and small white to pale lavender flowers appear in loose clusters through summer. It tolerates both brief seasonal wetness near seeps and the drier spells of open glades, making it more forgiving of occasional watering than most true glade specialists, but still needs fast drainage and cannot sit in heavy, waterlogged clay. Use it as a textural filler among glade rocks or at the edge of a rain garden built on alkaline soil.",
+    "sources": ["Missouri Botanical Garden Plant Finder", "Illinois Wildflowers", "USDA PLANTS Database"]
+  }
+]
