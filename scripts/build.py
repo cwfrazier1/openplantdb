@@ -205,8 +205,11 @@ def main():
     records.sort(key=lambda r: (r.get("category", ""), r.get("common_name", "")))
 
     with open(os.path.join(ROOT, "data", "plants.json"), "w") as fh:
-        json.dump(records, fh, indent=2, ensure_ascii=False)
-        fh.write("\n")
+        # One compact record per line: still valid JSON and line-greppable, but
+        # ~17% smaller than indent=2, which was nearing GitHub's 100 MB file cap.
+        fh.write("[\n")
+        fh.write(",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in records))
+        fh.write("\n]\n")
 
     with open(os.path.join(ROOT, "data", "plants.csv"), "w", newline="") as fh:
         w = csv.writer(fh)
