@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "grouse-chicory",
+    "common_name": "Grouse Chicory (Early-Flowering Brassica-Companion Forage Chicory)",
+    "scientific_name": "Cichorium intybus 'Grouse'",
+    "category": "cover-crop",
+    "subcategory": "perennial forage/cover chicory",
+    "days_to_germination": {"min": 7, "max": 14},
+    "germination_soil_temp_f": {"min": 50, "max": 70},
+    "days_to_maturity": {"min": 60, "max": 100},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {"anchor": "spring", "weeks_from_anchor": {"min": 0, "max": 4}, "note": "Broadcast or drill into a firm, weed-free seedbed in spring once soil has warmed; 'Grouse' is commonly sown as a companion alongside forage brassicas such as rape or kale rather than as a pure stand, and seed should be covered only shallowly."},
+    "usda_zones": {"min": 4, "max": 9},
+    "spacing_in": {"min": 4, "max": 8},
+    "height_in": {"min": 12, "max": 30},
+    "spread_in": {"min": 8, "max": 16},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "'Grouse' is a New Zealand-bred forage chicory grown mainly as a planting companion with forage brassicas in mixed grazing crops, giving livestock a protein-rich, mineral-scavenging understory alongside the brassica canopy. Compared with other forage chicory cultivars it tends toward earlier flowering (bolting) and develops a relatively tall, exposed crown, so it is more easily damaged by close or repeated overgrazing and benefits from rotational rather than continuous stocking. Like other forage chicories it sends down a deep taproot that draws up subsoil moisture and minerals while its broad leaves suppress weeds between brassica rows. Topping or grazing before seed stalks fully elongate helps keep the stand leafy and extends its useful life within a mixed cover-crop or forage planting.",
+    "sources": ["Advances in Agronomy, Volume 88 (D.L. Sparks, ed.)", "AgResearch New Zealand"]
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "poj-2878-sugarcane",
+    "common_name": "POJ 2878 Sugarcane (Historic Disease-Resistant \"Java Wondercane\")",
+    "scientific_name": "Saccharum officinarum 'POJ 2878'",
+    "category": "vegetable",
+    "subcategory": "grass",
+    "days_to_germination": {"min": null, "max": null},
+    "germination_soil_temp_f": {"min": 65, "max": 85},
+    "days_to_maturity": {"min": 270, "max": 365},
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {"anchor": "spring", "weeks_from_anchor": {"min": 2, "max": 4}, "note": "Plant two- or three-node stalk sections (billets) horizontally in a shallow furrow after the last frost; in zone 9 plant February through April, the same window used for other Gulf Coast sugarcane varieties."},
+    "usda_zones": {"min": 8, "max": 11},
+    "spacing_in": {"min": 24, "max": 36},
+    "height_in": {"min": 84, "max": 144},
+    "spread_in": {"min": 24, "max": 36},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Plant billets with two or three nodes in loose, fertile, well-drained soil in full sun, keeping the bed consistently moist through the long warm season. POJ 2878 was bred in the early 1920s at the Dutch sugar research station at Pasoeroean on Java (work associated with breeder Jacob Jeswiet) by crossing noble sugarcane with wild Saccharum spontaneum, producing a hybrid prized for its unusual disease resistance and vigor; it became known in its own era as the 'Javan wondercane' and went on to be used as breeding stock behind a large share of the world's modern commercial sugarcane. Its resistance to mosaic virus made it historically significant in Gulf South cane country during the early twentieth century, when mosaic disease was devastating older soft purple and ribbon-cane stands. Home growers can treat it like other dooryard sugarcanes: harvest in late fall after the first light frosts sweeten the stalks, strip the leaves, and either chew the stalks fresh or crush and cook the juice into syrup; the clumping perennial grass dies back after a hard freeze in zone 8-9 and regrows from the rhizome each spring.",
+    "sources": ["Wikipedia — Jacob Jeswiet (sugarcane breeding history, Pasoeroean research station, POJ 2878)", "American Society of Sugar Cane Technologists variety and breeding history notes"]
+  }
+]
