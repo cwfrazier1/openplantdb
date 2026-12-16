@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "carex-picta",
+    "common_name": "Boat Sedge",
+    "scientific_name": "Carex picta",
+    "category": "flower",
+    "subcategory": "native shade ornamental sedge",
+    "days_to_germination": {"min": 21, "max": 45},
+    "germination_soil_temp_f": {"min": 55, "max": 65},
+    "days_to_maturity": {"min": 60, "max": 90},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Set divisions or nursery plants in spring into moist, humus-rich, circumneutral to slightly acidic woodland soil in dappled to full shade; it occurs naturally on rich, mesic Appalachian cove slopes, often over calcareous or mafic parent material."
+    },
+    "usda_zones": {"min": 5, "max": 8},
+    "spacing_in": {"min": 10, "max": 16},
+    "height_in": {"min": 6, "max": 14},
+    "spread_in": {"min": 10, "max": 18},
+    "sun": "shade",
+    "water": "moderate",
+    "directions": "This Appalachian-endemic woodland sedge forms neat, slowly spreading tufts of narrow, dark green, semi-evergreen foliage, each blade tinged with a distinctive wine-purple base where it emerges from the crown. It is found in the wild on rich, moist, often rocky cove-forest slopes from West Virginia and Virginia south through the Carolinas to Georgia and Alabama, typically on sites with some calcium enrichment in the soil. In the garden it works well as a fine-textured underplanting among trilliums, hepaticas, and ferns, and tolerates summer dry spells better than many wetland sedges once established. It is uncommon in the wild and only occasionally offered by regional native-plant specialty nurseries, so garden stock should be propagated by division rather than wild-collected.",
+    "sources": ["USDA PLANTS Database", "North Carolina State Extension", "Flora of the Southeastern United States (Weakley)"]
+  }
+]
