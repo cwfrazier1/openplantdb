@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "helenium-vernale",
+    "common_name": "Spring Sneezeweed",
+    "scientific_name": "Helenium vernale",
+    "category": "flower",
+    "subcategory": "native wet savanna perennial wildflower",
+    "days_to_germination": { "min": 10, "max": 21 },
+    "germination_soil_temp_f": { "min": 65, "max": 75 },
+    "days_to_maturity": { "min": 120, "max": 180 },
+    "maturity_from": "transplant",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": { "min": 0, "max": 4 },
+      "note": "Plant divisions or direct-sow in consistently moist to seasonally wet, sunny sites; this is one of the few Helenium species that flowers in spring rather than late summer or fall."
+    },
+    "usda_zones": { "min": 7, "max": 9 },
+    "spacing_in": { "min": 12, "max": 18 },
+    "height_in": { "min": 12, "max": 30 },
+    "spread_in": { "min": 12, "max": 18 },
+    "sun": "full",
+    "water": "high",
+    "directions": "Spring sneezeweed is native to wet pine savannas, bogs, and ditch edges of the Atlantic and Gulf Coastal Plain from North Carolina south to Florida and west to Louisiana. Unlike the familiar fall-blooming Helenium autumnale, this species flowers from late winter into spring, producing yellow daisy-like heads with drooping rays above narrow basal foliage. Grow in full sun to light shade in consistently moist, acidic, sandy soil, mimicking the seasonally saturated flatwoods and savannas where it naturally occurs. It provides an early-season nectar source for native bees in habitats that are otherwise easy to overlook until its distinctive early bloom appears.",
+    "sources": [
+      "USDA PLANTS Database",
+      "Lady Bird Johnson Wildflower Center Native Plant Database",
+      "Atlas of Florida Plants, University of South Florida"
+    ]
+  },
+  {
+    "slug": "gaillardia-spathulata",
+    "common_name": "Western Blanketflower",
+    "scientific_name": "Gaillardia spathulata",
+    "category": "flower",
+    "subcategory": "native high-desert perennial wildflower",
+    "days_to_germination": { "min": 10, "max": 21 },
+    "germination_soil_temp_f": { "min": 65, "max": 75 },
+    "days_to_maturity": { "min": 90, "max": 150 },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": { "min": -4, "max": 0 },
+      "note": "Direct-sow into lean, fast-draining soil in early spring or fall; the taproot resents transplanting, and excellent drainage is essential."
+    },
+    "usda_zones": { "min": 4, "max": 8 },
+    "spacing_in": { "min": 10, "max": 14 },
+    "height_in": { "min": 8, "max": 16 },
+    "spread_in": { "min": 10, "max": 14 },
+    "sun": "full",
+    "water": "low",
+    "directions": "Western blanketflower is native to the pinyon-juniper woodlands, sagebrush flats, and dry clay or gravelly slopes of the Colorado Plateau region in Utah and Colorado. It forms a compact, low mound distinctly smaller than its well-known relative Gaillardia aristata, with yellow daisy-like flowers produced over a long season from May into October. Plant in full sun in lean, alkaline, well-drained soil and avoid overwatering or rich amendments, which encourage floppy growth and rot. Once established its deep taproot makes it tough and drought-tolerant, suited to xeric rock gardens and high-plains native plantings.",
+    "sources": [
+      "USDA PLANTS Database",
+      "Lady Bird Johnson Wildflower Center Native Plant Database",
+      "SEINet Arizona-New Mexico Chapter / Southwest Environmental Information Network"
+    ]
+  },
+  {
+    "slug": "dalea-lasiathera",
+    "common_name": "Purple Dalea",
+    "scientific_name": "Dalea lasiathera",
+    "category": "flower",
+    "subcategory": "native desert grassland perennial subshrub",
+    "days_to_germination": { "min": 14, "max": 30 },
+    "germination_soil_temp_f": { "min": 65, "max": 75 },
+    "days_to_maturity": { "min": 90, "max": 150 },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": { "min": -8, "max": 2 },
+      "note": "Scarify seed and inoculate with legume rhizobia before sowing into a firm, weed-free seedbed; this nitrogen-fixer is slow to establish from seed."
+    },
+    "usda_zones": { "min": 7, "max": 9 },
+    "spacing_in": { "min": 10, "max": 14 },
+    "height_in": { "min": 8, "max": 14 },
+    "spread_in": { "min": 10, "max": 16 },
+    "sun": "full",
+    "water": "low",
+    "directions": "Purple dalea is a low, woody-based perennial legume native to limestone hills, desert grasslands, and shrublands of the Chihuahuan Desert in west Texas and southern New Mexico. It forms a dense, rounded subshrub of finely divided gray-green foliage topped in spring by short spikes of rose-purple flowers that attract native bees. Grow in full sun in lean, alkaline, well-drained soil; it fixes its own nitrogen and performs best with minimal supplemental water once established. Its small stature and heat tolerance make it a good choice for xeriscapes and rock gardens in hot, dry climates.",
+    "sources": [
+      "USDA PLANTS Database",
+      "Lady Bird Johnson Wildflower Center Native Plant Database",
+      "New Mexico State University Cooperative Extension"
+    ]
+  },
+  {
+    "slug": "coreopsis-bigelovii",
+    "common_name": "Bigelow's Coreopsis",
+    "scientific_name": "Coreopsis bigelovii",
+    "category": "flower",
+    "subcategory": "native California desert annual wildflower",
+    "days_to_germination": { "min": 10, "max": 21 },
+    "germination_soil_temp_f": { "min": 55, "max": 65 },
+    "days_to_maturity": { "min": 60, "max": 90 },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": { "min": 0, "max": 4 },
+      "note": "Direct-sow on the soil surface in fall ahead of winter rains in mild-winter climates; seeds need cool temperatures and moisture to break dormancy."
+    },
+    "usda_zones": { "min": 7, "max": 10 },
+    "spacing_in": { "min": 4, "max": 8 },
+    "height_in": { "min": 4, "max": 12 },
+    "spread_in": { "min": 4, "max": 8 },
+    "sun": "full",
+    "water": "low",
+    "directions": "Bigelow's coreopsis is a small, fast-cycling annual endemic to California, found in the interior Coast Ranges, Tehachapi Mountains, southern Sierra Nevada foothills, and the western Mojave Desert. It produces bright yellow daisy flowers on short, slender stems from late winter into spring as part of the desert and foothill wildflower displays. Sow seed directly in fall so germination coincides with cool-season rains, and provide full sun and fast-draining, lean soil; established plants need little to no supplemental water. It completes its life cycle quickly before summer drought and self-sows readily in favorable sites.",
+    "sources": [
+      "Calflora",
+      "Calscape, California Native Plant Society",
+      "Theodore Payne Foundation"
+    ]
+  }
+]

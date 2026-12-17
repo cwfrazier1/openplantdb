@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "pterocarya-macroptera",
+    "common_name": "Large-Winged Wingnut",
+    "scientific_name": "Pterocarya macroptera",
+    "category": "fruit",
+    "subcategory": "nut tree",
+    "days_to_germination": {"min": 30, "max": 90},
+    "germination_soil_temp_f": {"min": 50, "max": 65},
+    "days_to_maturity": {"min": 1825, "max": 3650},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Plant balled-and-burlapped or container nursery stock in spring in deep, consistently moist soil in full sun; stratified nuts can also be direct-sown outdoors in fall for growers starting trees from seed."
+    },
+    "usda_zones": {"min": 5, "max": 8},
+    "spacing_in": {"min": 300, "max": 480},
+    "height_in": {"min": 360, "max": 900},
+    "spread_in": {"min": 300, "max": 720},
+    "sun": "full",
+    "water": "high",
+    "directions": "Large-winged wingnut is a vigorous streamside tree from the mountain forests of central and southwestern China, closely related to the more familiar Caucasian and Chinese wingnuts but bearing noticeably bigger, broader-winged nutlets strung along its long pendulous fruit chains. It remains rare in North American cultivation, though mature specimens grow at the U.S. National Arboretum and several British arboreta, confirming its reliable hardiness well into zone 5. Give it deep, consistently moist soil along a streambank or low spot and full sun, since like its relatives it thrives fastest with abundant water and resents prolonged drought. Site it well away from structures and pavement, since it eventually forms a very large, broad-crowned tree and can sucker from the base like other wingnuts.",
+    "sources": ["Trees and Shrubs Online (International Dendrology Society) — Pterocarya macroptera", "U.S. National Arboretum living collections", "Flora of China, Vol. 4 — Juglandaceae"]
+  },
+  {
+    "slug": "pterocarya-hupehensis",
+    "common_name": "Hubei Wingnut",
+    "scientific_name": "Pterocarya hupehensis",
+    "category": "fruit",
+    "subcategory": "nut tree",
+    "days_to_germination": {"min": 30, "max": 90},
+    "germination_soil_temp_f": {"min": 50, "max": 65},
+    "days_to_maturity": {"min": 1825, "max": 3650},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Plant nursery-grown trees in spring in deep, moist, well-drained soil in full sun; nuts collected in late summer can be cold-stratified over winter and direct-sown the following spring."
+    },
+    "usda_zones": {"min": 5, "max": 8},
+    "spacing_in": {"min": 240, "max": 420},
+    "height_in": {"min": 300, "max": 792},
+    "spread_in": {"min": 240, "max": 600},
+    "sun": "full",
+    "water": "high",
+    "directions": "Hubei wingnut is a little-known Chinese relative of the wingnuts, growing wild along mountain streambanks of Hubei, Shaanxi, Sichuan, and Guizhou provinces at moderate elevation, where its pale, deeply fissured gray bark and pinnately compound foliage give it a hickory-like appearance. It is grown in only a handful of specialist collections in the West, including long-established specimens at the Arnold Arboretum and Morton Arboretum, which document its hardiness through at least zone 5 winters. Like other wingnuts, it performs best in deep, reliably moist, well-drained soil in full sun and is best reserved for parks, arboreta, or large properties where its eventual size and tendency to sucker will not crowd structures or walkways. Its chains of small winged nutlets mature in late summer and can be collected for propagation once they begin to dry and detach freely.",
+    "sources": ["Trees and Shrubs Online (International Dendrology Society) — Pterocarya hupehensis", "Arnold Arboretum of Harvard University — plant records", "Morton Arboretum plant collections"]
+  }
+]

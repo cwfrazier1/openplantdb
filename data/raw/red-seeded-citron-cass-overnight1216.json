@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "red-seeded-citron",
+    "common_name": "Red Seeded Citron (Preserving Melon)",
+    "scientific_name": "Citrullus lanatus var. citroides 'Red Seeded Citron'",
+    "category": "vegetable",
+    "subcategory": "melon",
+    "days_to_germination": {"min": 7, "max": 12},
+    "germination_soil_temp_f": {"min": 70, "max": 95},
+    "days_to_maturity": {"min": 90, "max": 105},
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {"anchor": "last_frost", "weeks_from_anchor": {"min": 1, "max": 3}, "note": "Direct sow once soil is thoroughly warm; fruit must stay on the vine until the rind has hardened fully, so allow the full growing season before first frost rather than picking young."},
+    "usda_zones": {"min": 3, "max": 10},
+    "spacing_in": {"min": 48, "max": 72},
+    "height_in": {"min": 8, "max": 12},
+    "spread_in": {"min": 72, "max": 120},
+    "sun": "full",
+    "water": "low",
+    "directions": "Red Seeded Citron is a nineteenth-century American heirloom citron melon, grown not for fresh eating but for its hard, pale, nearly flavorless flesh that holds its shape and texture when cooked down into citron preserves, pickles, or mock-pineapple conserve. It was once a common dooryard and farmstead crop across the rural South and parts of the Great Plains, valued for tolerating drought, heat, and poor soil far better than dessert watermelons grown alongside it. The red-seeded strain distinguishes this line from the green-seeded citron melons also grown historically, and fruit should be left on the vine until the rind is fully hard and pale rather than harvested at a sweet-watermelon stage of ripeness. Give it the same sprawling space and long hot season as a standard watermelon, and expect the thick, dense rind to keep the harvested fruit in storage for months.",
+    "sources": ["Seed Savers Exchange", "Southern Exposure Seed Exchange", "USDA Germplasm Resources Information Network (GRIN)"]
+  }
+]
