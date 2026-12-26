@@ -1,0 +1,476 @@
+[
+  {
+    "slug": "durian-black-thorn",
+    "common_name": "Black Thorn Durian (Deep Orange Penang Specialty Cultivar)",
+    "scientific_name": "Durio zibethinus 'Black Thorn'",
+    "category": "fruit",
+    "subcategory": "durian",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 1825,
+      "max": 2555
+    },
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 4,
+        "max": 10
+      },
+      "note": "Site in full tropical sun with deep, fertile, well-drained soil; this premium Penang cultivar is slower to come into bearing than many other clones."
+    },
+    "usda_zones": {
+      "min": 10,
+      "max": 12
+    },
+    "spacing_in": {
+      "min": 420,
+      "max": 600
+    },
+    "height_in": {
+      "min": 480,
+      "max": 720
+    },
+    "spread_in": {
+      "min": 360,
+      "max": 480
+    },
+    "sun": "full",
+    "water": "high",
+    "directions": "Black Thorn (D200) takes its name from the reddish-brown line running along the middle of the husk and the dark stamen protruding from its base. The deep orange flesh is creamy and custard-like, with a strong aroma frequently compared to Musang King, making it one of Penang's most sought-after premium cultivars. It performs best with consistent deep watering through fruit swell followed by a brief dry period to concentrate sugars.",
+    "sources": [
+      "SAYS.com durian cultivar comparison",
+      "duriansupplier.com Black Thorn guide"
+    ]
+  },
+  {
+    "slug": "durian-chanee",
+    "common_name": "Chanee Durian (Disease-Resistant Thai Workhorse Cultivar)",
+    "scientific_name": "Durio zibethinus 'Chanee'",
+    "category": "fruit",
+    "subcategory": "durian",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 1825,
+      "max": 2555
+    },
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 4,
+        "max": 10
+      },
+      "note": "Chanee's relative tolerance of Phytophthora root rot makes it a dependable choice for humid, disease-prone tropical plantings."
+    },
+    "usda_zones": {
+      "min": 10,
+      "max": 12
+    },
+    "spacing_in": {
+      "min": 360,
+      "max": 540
+    },
+    "height_in": {
+      "min": 420,
+      "max": 660
+    },
+    "spread_in": {
+      "min": 300,
+      "max": 420
+    },
+    "sun": "full",
+    "water": "high",
+    "directions": "Chanee (D123) is a large, elongated, brownish-green durian long used as a commercial workhorse in Thai orchards for its firm, creamy, golden-yellow flesh with a strong aroma. It stands out among major cultivars for its comparatively strong resistance to Phytophthora palmivora infection, a disease that heavily limits other clones in wet climates. Plant where drainage is good but humidity stays high, and expect steadier yields than more disease-susceptible cultivars.",
+    "sources": [
+      "itfnet.org durian variety guide",
+      "Year of the Durian Thailand durian variety archive"
+    ]
+  },
+  {
+    "slug": "durian-kradum-thong",
+    "common_name": "Kradum Thong Durian (Golden Button, Early-Season Thai Cultivar)",
+    "scientific_name": "Durio zibethinus 'Kradum Thong'",
+    "category": "fruit",
+    "subcategory": "durian",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 1825,
+      "max": 2555
+    },
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 4,
+        "max": 10
+      },
+      "note": "One of Thailand's five major large-scale commercial cultivars; grows well alongside Chanee and Monthong in orchard plantings."
+    },
+    "usda_zones": {
+      "min": 10,
+      "max": 12
+    },
+    "spacing_in": {
+      "min": 420,
+      "max": 600
+    },
+    "height_in": {
+      "min": 480,
+      "max": 720
+    },
+    "spread_in": {
+      "min": 360,
+      "max": 480
+    },
+    "sun": "full",
+    "water": "high",
+    "directions": "Kradum Thong, meaning golden button in Thai, is named for its small, round flower buds that resemble old-style Chinese shirt buttons. The oval, symmetrically lobed fruit carries thin, brownish-green spiny rind and pale yellow arils with a mild odor but intensely concentrated flavor, more so than Monthong. It ripens early in the Thai season, around March, ahead of most other commercial cultivars.",
+    "sources": [
+      "freshplaza.com Kradum Thong market report",
+      "durianinfo.blogspot.com durian variety guide"
+    ]
+  },
+  {
+    "slug": "jackfruit-j33-tekam-yellow",
+    "common_name": "J-33 Jackfruit (Tekam Yellow / Honey Jackfruit, Export Cultivar)",
+    "scientific_name": "Artocarpus heterophyllus 'J-33'",
+    "category": "fruit",
+    "subcategory": "jackfruit",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1460
+    },
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 2,
+        "max": 8
+      },
+      "note": "Give this large-fruited cultivar plenty of room to spread; its long shelf life makes it well suited to home growers who want to share or sell fruit."
+    },
+    "usda_zones": {
+      "min": 9,
+      "max": 11
+    },
+    "spacing_in": {
+      "min": 240,
+      "max": 360
+    },
+    "height_in": {
+      "min": 240,
+      "max": 360
+    },
+    "spread_in": {
+      "min": 216,
+      "max": 336
+    },
+    "sun": "full",
+    "water": "high",
+    "directions": "J-33, known commercially as Tekam Yellow or Honey Jackfruit, bears large elongated fruit of 12-25 kg with yellowish-green skin and a distinctively dented shoulder. The medium-thick flesh is yellow, crispy, and very sweet, with 31-35% flesh recovery and notably long shelf life that suits it for export. It is a strong choice where larger fruit size and storage durability matter more than compact tree size.",
+    "sources": [
+      "growables.org jackfruit cultivar descriptions (Fairchild Tropical Botanic Garden)"
+    ]
+  },
+  {
+    "slug": "jackfruit-cheena",
+    "common_name": "Cheena Jackfruit (Natural Jackfruit-Champedak Hybrid)",
+    "scientific_name": "Artocarpus heterophyllus 'Cheena'",
+    "category": "fruit",
+    "subcategory": "jackfruit",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1460
+    },
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 2,
+        "max": 8
+      },
+      "note": "Space generously; Cheena's long, narrow fruit form uniformly along the trunk and benefit from thinning for even sizing."
+    },
+    "usda_zones": {
+      "min": 9,
+      "max": 11
+    },
+    "spacing_in": {
+      "min": 216,
+      "max": 324
+    },
+    "height_in": {
+      "min": 216,
+      "max": 324
+    },
+    "spread_in": {
+      "min": 192,
+      "max": 300
+    },
+    "sun": "full",
+    "water": "high",
+    "directions": "Cheena is a natural hybrid between jackfruit and its close relative champedak, producing long, narrow, uniformly shaped fruit averaging 6.7 kg. The green skin bears blunt spines that yellow and open slightly at maturity, revealing deep orange flesh that is firm to soft with a strong, sweet flavor and aroma. At 35% edible flesh, it separates easily from the rind compared with most standard jackfruit cultivars.",
+    "sources": [
+      "growables.org jackfruit cultivar descriptions (Fairchild Tropical Botanic Garden)"
+    ]
+  },
+  {
+    "slug": "jackfruit-dang-rasimi",
+    "common_name": "Dang Rasimi Jackfruit (High-Yielding Thai Cultivar)",
+    "scientific_name": "Artocarpus heterophyllus 'Dang Rasimi'",
+    "category": "fruit",
+    "subcategory": "jackfruit",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1460
+    },
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 2,
+        "max": 8
+      },
+      "note": "Thin fruiting spurs to one fruit each for uniform shape; this Thai cultivar is one of the heaviest-yielding jackfruit selections available."
+    },
+    "usda_zones": {
+      "min": 9,
+      "max": 11
+    },
+    "spacing_in": {
+      "min": 216,
+      "max": 324
+    },
+    "height_in": {
+      "min": 216,
+      "max": 324
+    },
+    "spread_in": {
+      "min": 192,
+      "max": 300
+    },
+    "sun": "full",
+    "water": "high",
+    "directions": "Dang Rasimi, a Thai cultivar, bears bright green to pale yellow fruit that grow uniform in shape only when thinned to one per fruiting spur. Each roughly 8-pound fruit yields deep orange, firm-to-soft flesh with a mild, sweet flavor and pleasant aroma and about 32% edible recovery. Trees are highly productive, yielding 75-125 kg of fruit per tree in good conditions, making it a strong choice for growers prioritizing total harvest volume.",
+    "sources": [
+      "growables.org jackfruit cultivar descriptions (Fairchild Tropical Botanic Garden)"
+    ]
+  },
+  {
+    "slug": "breadfruit-otea",
+    "common_name": "Otea Breadfruit (Prolific French Polynesian Cultivar)",
+    "scientific_name": "Artocarpus altilis 'Otea'",
+    "category": "fruit",
+    "subcategory": "breadfruit",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 1095,
+      "max": 1825
+    },
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 2,
+        "max": 8
+      },
+      "note": "Otea is more compact and bears more prolifically than many other Polynesian breadfruit cultivars, making it productive in a smaller footprint."
+    },
+    "usda_zones": {
+      "min": 10,
+      "max": 12
+    },
+    "spacing_in": {
+      "min": 300,
+      "max": 420
+    },
+    "height_in": {
+      "min": 300,
+      "max": 480
+    },
+    "spread_in": {
+      "min": 240,
+      "max": 360
+    },
+    "sun": "full",
+    "water": "high",
+    "directions": "Otea originated in French Polynesia and produces round, firm fruit with a taste and texture similar to the common Hawaiian ulu. It is more compact in growth habit and more prolific in fruit production than many other Polynesian breadfruit varieties, making it a productive option where space is at a premium. Give it consistent deep irrigation through fruit development for best size and quality.",
+    "sources": [
+      "eatbreadfruit.com Ulu Varieties guide"
+    ]
+  },
+  {
+    "slug": "breadfruit-maopo",
+    "common_name": "Maopo Breadfruit (Widespread Pacific Seedless Cultivar)",
+    "scientific_name": "Artocarpus altilis 'Maopo'",
+    "category": "fruit",
+    "subcategory": "breadfruit",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 1095,
+      "max": 1825
+    },
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 2,
+        "max": 8
+      },
+      "note": "One of the most widely distributed Pacific breadfruit cultivars; it was carried across the region and even introduced to the Caribbean by Captain Bligh."
+    },
+    "usda_zones": {
+      "min": 10,
+      "max": 12
+    },
+    "spacing_in": {
+      "min": 300,
+      "max": 420
+    },
+    "height_in": {
+      "min": 300,
+      "max": 480
+    },
+    "spread_in": {
+      "min": 240,
+      "max": 360
+    },
+    "sun": "full",
+    "water": "high",
+    "directions": "Maopo is widespread across the Pacific under many regional names, including Hamoa in the Society Islands, Mei aukape in the Marquesas, and Uto lolo in Fiji, and was historically introduced to the Caribbean by Captain Bligh. It bears oval to broad-ovoid, seedless fruit with pale white to creamy flesh, and is considered one of the best varieties in Samoa, where it is very common. Its leaves are nearly entire or only very shallowly lobed, distinguishing it from more deeply cut-leaved cultivars.",
+    "sources": [
+      "agroforestry.org farm and forestry production and marketing profile for breadfruit"
+    ]
+  },
+  {
+    "slug": "breadfruit-puaa",
+    "common_name": "Pua'a Breadfruit (Round Seedless French Polynesian Cultivar)",
+    "scientific_name": "Artocarpus altilis 'Pua'a'",
+    "category": "fruit",
+    "subcategory": "breadfruit",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 1095,
+      "max": 1825
+    },
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 2,
+        "max": 8
+      },
+      "note": "Documented by the National Tropical Botanical Garden from French Polynesian germplasm; grows well alongside other Polynesian ulu cultivars."
+    },
+    "usda_zones": {
+      "min": 10,
+      "max": 12
+    },
+    "spacing_in": {
+      "min": 300,
+      "max": 420
+    },
+    "height_in": {
+      "min": 300,
+      "max": 480
+    },
+    "spread_in": {
+      "min": 240,
+      "max": 360
+    },
+    "sun": "full",
+    "water": "high",
+    "directions": "Pua'a is a seedless breadfruit cultivar from French Polynesia, documented in the National Tropical Botanical Garden's breadfruit collection and now also offered commercially through Hawaii nurseries. Its round-to-oval fruit weigh 1.0-3.1 kg and carry creamy to pale yellow flesh, cooking to the same tender, starchy texture prized in other Polynesian ulu varieties. It performs best in consistently warm, humid tropical conditions with rich, well-drained soil.",
+    "sources": [
+      "eatbreadfruit.com Pua'a product listing",
+      "agroforestry.org farm and forestry production and marketing profile for breadfruit"
+    ]
+  },
+  {
+    "slug": "breadfruit-afara",
+    "common_name": "Afara Breadfruit (Pink-Skinned Society Islands Cultivar)",
+    "scientific_name": "Artocarpus altilis 'Afara'",
+    "category": "fruit",
+    "subcategory": "breadfruit",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 1095,
+      "max": 1825
+    },
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 2,
+        "max": 8
+      },
+      "note": "Grown as an ornamental-and-edible novelty for its unusual skin color; needs the same warm, humid conditions as other Society Islands breadfruit."
+    },
+    "usda_zones": {
+      "min": 10,
+      "max": 12
+    },
+    "spacing_in": {
+      "min": 300,
+      "max": 420
+    },
+    "height_in": {
+      "min": 300,
+      "max": 480
+    },
+    "spread_in": {
+      "min": 240,
+      "max": 360
+    },
+    "sun": "full",
+    "water": "high",
+    "directions": "Afara, from the Society Islands, is an unusual breadfruit cultivar distinguished by its pinkish or orange-brown skin, in contrast to the green-to-yellow rind typical of most varieties. Fruit measure about 13 by 13 cm, are seedless, and retain their distinctive pink-orange coloring even at full maturity. It makes a striking and conversation-worthy addition to a tropical fruit collection alongside more common green-skinned ulu cultivars.",
+    "sources": [
+      "agroforestry.org farm and forestry production and marketing profile for breadfruit"
+    ]
+  }
+]
