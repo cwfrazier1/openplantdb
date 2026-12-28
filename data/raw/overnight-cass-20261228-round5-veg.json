@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "champion-cream-southern-pea",
+    "common_name": "Champion Cream Southern Pea (Historic 1962 Texas A&M Upright Cream Cowpea)",
+    "scientific_name": "Vigna unguiculata 'Champion'",
+    "category": "vegetable",
+    "subcategory": "legume",
+    "days_to_germination": { "min": 5, "max": 10 },
+    "germination_soil_temp_f": { "min": 65, "max": 95 },
+    "days_to_maturity": { "min": 70, "max": 80 },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": { "min": 2, "max": 4 },
+      "note": "Direct sow seed about 1 inch deep after all danger of frost has passed and soil has warmed into the mid-60s or above; Champion's upright, high-podding habit and uniform ripening make it well suited to a single concentrated harvest rather than repeated picking."
+    },
+    "usda_zones": { "min": 6, "max": 11 },
+    "spacing_in": { "min": 4, "max": 6 },
+    "height_in": { "min": 18, "max": 24 },
+    "spread_in": { "min": 18, "max": 24 },
+    "sun": "full",
+    "water": "low",
+    "directions": "Direct sow into warm, well-drained soil in full sun after the danger of frost has passed and soil temperatures have reliably reached the mid-60s. Champion, also historically marketed as Cream 76, was bred from a cross of Cream 14 and California Blackeye 5 and released by the Texas Agricultural Experiment Station in 1962, and it remains one of Texas A&M AgriLife Extension's longest-standing recommended cream-type southern peas. Its upright growth habit holds pods well above the foliage and ripens them uniformly, letting gardeners harvest the whole planting in one or two passes rather than picking over sprawling vines repeatedly. The smooth, pale cream peas shell easily and are prized fresh, frozen, or canned, and like other cowpeas the plant fixes nitrogen in the soil as it grows.",
+    "sources": ["Texas A&M AgriLife Extension - Suggested Varieties for Texas", "Victory Seed Company variety catalog"]
+  },
+  {
+    "slug": "market-prize-cabbage",
+    "common_name": "Market Prize Cabbage (Blue-Green Uniform Second-Early Hybrid Cabbage)",
+    "scientific_name": "Brassica oleracea var. capitata 'Market Prize'",
+    "category": "vegetable",
+    "subcategory": "cabbage",
+    "days_to_germination": { "min": 5, "max": 10 },
+    "germination_soil_temp_f": { "min": 45, "max": 75 },
+    "days_to_maturity": { "min": 73, "max": 76 },
+    "maturity_from": "transplant",
+    "sow_method": "indoor-start",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "first_frost",
+      "weeks_from_anchor": { "min": -14, "max": -10 },
+      "note": "Start indoors and transplant for a fall-to-winter Gulf Coast harvest; Market Prize's quick, uniform maturity lets gardeners size up a crop before hard freezes arrive, and its tolerance to cabbage yellows (Fusarium wilt) is valuable in soils where cabbage has been grown repeatedly."
+    },
+    "usda_zones": { "min": 2, "max": 10 },
+    "spacing_in": { "min": 12, "max": 15 },
+    "height_in": { "min": 8, "max": 10 },
+    "spread_in": { "min": 14, "max": 16 },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Transplant into fertile, well-drained soil in full sun, spacing plants 12-15 inches apart in rows 24-30 inches apart. Market Prize is an F1 hybrid bred for uniform, second-early maturity, producing compact, round heads with a distinctive blue-green color and good hybrid vigor that size up quickly and evenly across a planting. It carries resistance to cabbage yellows (Fusarium wilt), a soilborne disease that can build up in gardens where cabbage and other brassicas are grown year after year, making it a dependable choice for continuous vegetable rotations. Its shorter days-to-maturity compared to many main-season cabbages helps Gulf Coast gardeners fit a crop into the narrow window between lingering summer heat and hard winter freezes.",
+    "sources": ["Texas A&M AgriLife Extension - Suggested Varieties for Texas", "Cornell University Vegetable Varieties for Gardeners database"]
+  },
+  {
+    "slug": "spartan-bonus-carrot",
+    "common_name": "Spartan Bonus Carrot (Michigan State High-Nutrient Processing Danvers-Type Carrot)",
+    "scientific_name": "Daucus carota 'Spartan Bonus'",
+    "category": "vegetable",
+    "subcategory": "root",
+    "days_to_germination": { "min": 10, "max": 21 },
+    "germination_soil_temp_f": { "min": 45, "max": 80 },
+    "days_to_maturity": { "min": 70, "max": 80 },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": { "min": -3, "max": 2 },
+      "note": "Direct sow shallowly into loose, stone-free soil; Spartan Bonus is a Danvers-type processing carrot bred at Michigan State University and remains on Texas A&M AgriLife's recommended variety list for Texas gardens."
+    },
+    "usda_zones": { "min": 3, "max": 10 },
+    "spacing_in": { "min": 2, "max": 3 },
+    "height_in": { "min": 10, "max": 14 },
+    "spread_in": { "min": 4, "max": 6 },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Direct sow seed shallowly into loose, stone-free soil in full sun, thinning seedlings to 2-3 inches apart once true leaves appear. Spartan Bonus was bred at Michigan State University as a Danvers-type processing carrot selected from Danvers breeding lines for notably higher nutrient content than standard Danvers while keeping the same tapered, conical root shape suited to heavier garden soils. Though developed for northern muckland processing fields, it remains on Texas A&M AgriLife Extension's list of recommended carrot varieties, performing well as a reliable, high-yielding fresh-eating and storage carrot in Gulf Coast fall and winter gardens. Harvest once roots reach full color and size, typically 70-80 days after sowing, and before warming soil encourages splitting.",
+    "sources": ["Texas A&M AgriLife Extension - Suggested Varieties for Texas", "CarrotOmics cultivar database"]
+  }
+]
