@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "snowhaven-peach",
+    "common_name": "Snowhaven Peach (Late-Blooming White-Fleshed Arkansas Peach)",
+    "scientific_name": "Prunus persica 'A-898'",
+    "category": "fruit",
+    "subcategory": "stone fruit",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 140,
+      "max": 160
+    },
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -8,
+        "max": -2
+      },
+      "note": "Plant bare-root trees in late winter before bud break in deep, well-drained soil in full sun; Snowhaven (test name A-898) is the twelfth peach released from the University of Arkansas's peach and nectarine breeding program, selected in part for blooming later than most peaches, which helps its flowers dodge damaging late-spring frosts."
+    },
+    "usda_zones": {
+      "min": 6,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 180,
+      "max": 240
+    },
+    "height_in": {
+      "min": 144,
+      "max": 240
+    },
+    "spread_in": {
+      "min": 144,
+      "max": 216
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Snowhaven is a 2026 release from the University of Arkansas Division of Agriculture's peach and nectarine breeding program, bred to combine late bloom timing with an early-ripening harvest, an unusual pairing that lets the tree dodge spring frost damage while still delivering fruit ahead of most other peaches in its ripening window. The white-fleshed fruit is firm with good flavor and holds up well after picking, giving home growers and small-scale market growers a longer window to harvest and sell before the fruit softens. Plant in full sun on deep, well-drained soil, thin fruit after the June drop to improve size, and prune to an open vase form to maintain airflow and reduce brown rot pressure in humid climates.",
+    "sources": [
+      "University of Arkansas Division of Agriculture Agricultural Experiment Station — Peach and Nectarine Breeding Program",
+      "University of Arkansas Division of Agriculture News"
+    ]
+  },
+  {
+    "slug": "fl16-754-blueberry",
+    "common_name": "FL16-754 Blueberry (Low-Chill Deerberry-Hybrid Southern Blueberry)",
+    "scientific_name": "Vaccinium corymbosum x Vaccinium stamineum 'FL16-754'",
+    "category": "berry",
+    "subcategory": "shrub fruit",
+    "days_to_germination": {
+      "min": null,
+      "max": null
+    },
+    "germination_soil_temp_f": {
+      "min": null,
+      "max": null
+    },
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": 0,
+        "max": 4
+      },
+      "note": "Plant container-grown shrubs in spring in strongly acidic, well-drained, organically rich soil in full sun; FL16-754 is a University of Florida release (US Plant Patent PP36,879) that incorporates wild deerberry genetics for an unusually low chilling requirement in both flower and vegetative buds, making it well suited to the warmest, lowest-chill parts of the Gulf South."
+    },
+    "usda_zones": {
+      "min": 8,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 48,
+      "max": 60
+    },
+    "height_in": {
+      "min": 48,
+      "max": 72
+    },
+    "spread_in": {
+      "min": 48,
+      "max": 60
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "FL16-754 is a patented University of Florida blueberry (US Plant Patent PP36,879) notable for being the breeding program's first cultivar to incorporate genetics from wild deerberry (Vaccinium stamineum), crossed in specifically to push the chilling requirement for both flower and vegetative buds lower than typical southern highbush varieties can manage. The vigorous, bushy plant produces firm-to-crisp, medium-large berries in loose clusters with a good dry scar, and its high fertility as both a pollen and seed parent has also made it useful in further breeding work. Grow in strongly acidic, well-drained soil heavily amended with pine bark or peat, test and adjust pH with elemental sulfur as needed, and mulch generously to protect the shallow root system through the Gulf South's hot summers. Plant alongside a second compatible southern highbush variety to improve pollination and berry size.",
+    "sources": [
+      "USPTO Plant Patent PP36,879 — Blueberry plant named 'FL16-754'",
+      "G3: Genes, Genomes, Genetics — Vaccinium stamineum genome and blueberry breeding (2026)"
+    ]
+  },
+  {
+    "slug": "nicola-black-currant",
+    "common_name": "Nicola Black Currant",
+    "scientific_name": "Ribes nigrum 'Nicola'",
+    "category": "berry",
+    "subcategory": "currant",
+    "days_to_germination": {
+      "min": 30,
+      "max": 120
+    },
+    "germination_soil_temp_f": {
+      "min": 55,
+      "max": 68
+    },
+    "days_to_maturity": {
+      "min": 365,
+      "max": 730
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {
+        "min": 0,
+        "max": 8
+      },
+      "note": "Plant dormant bushes in fall or early spring in fertile, moisture-retentive soil; Nicola is a McGinnis Berry Crops (British Columbia) release, patented as US Plant Patent PP34,161, bred from a 2004 cross of 'Orlovskaya Serenada' and 'Titania' for North American commercial production."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 7
+    },
+    "spacing_in": {
+      "min": 48,
+      "max": 60
+    },
+    "height_in": {
+      "min": 48,
+      "max": 60
+    },
+    "spread_in": {
+      "min": 48,
+      "max": 60
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Nicola is a Canadian black currant bred by McGinnis Berry Crops of Victoria, British Columbia from a 2004 cross of 'Orlovskaya Serenada' and 'Titania' and patented in 2022 (US Plant Patent PP34,161). It grows long, upright shoots that carry multiple fruiting racemes per bud, producing large berries with appealing, well-balanced flavor on a plant bred specifically for frost hardiness and North American commercial conditions. Grow in fertile, well-drained soil enriched with compost, mulch to conserve moisture, and prune out roughly a quarter of the oldest wood each winter to encourage new fruiting canes, since black currants crop best on one- and two-year-old growth. As with other black currants it performs best where summers stay relatively cool.",
+    "sources": [
+      "USPTO Plant Patent PP34,161 — Black currant plant named 'Nicola'",
+      "Canadian Food Inspection Agency Plant Breeders' Rights crop report"
+    ]
+  }
+]

@@ -1,0 +1,534 @@
+[
+  {
+    "slug": "apache-carrot",
+    "common_name": "Apache Carrot",
+    "scientific_name": "Daucus carota 'Apache'",
+    "category": "vegetable",
+    "subcategory": "carrot",
+    "days_to_germination": {
+      "min": 10,
+      "max": 21
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 62,
+      "max": 68
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -6,
+        "max": -4
+      },
+      "note": "Direct sow in deep, loose, well-worked soil; LSU AgCenter lists Apache among the Nantes-Imperator hybrids recommended for Louisiana's deep sandy and silt-loam garden soils, where its longer, tapered roots size up evenly without the forking common on heavier ground."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 2,
+      "max": 3
+    },
+    "height_in": {
+      "min": 10,
+      "max": 14
+    },
+    "spread_in": {
+      "min": 2,
+      "max": 3
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Apache is a Nantes-Imperator hybrid carrot producing smooth, tapered, deep-orange roots 7-8 inches long with strong, disease-tolerant tops that hold up well through Gulf South humidity. Louisiana State University's AgCenter recommends it for the region's deep, sandy-to-silty garden beds, where the longer root profile sizes up straighter than it would in shallow or clay-heavy ground. Thin seedlings early to 2-3 inches apart so roots don't compete and bend against each other, and keep the bed consistently moist through germination since carrot seed dries out and stalls quickly in warm soil. Harvest once shoulders reach 1-1.5 inches across; roots left too long in warm Gulf soil can turn woody.",
+    "sources": [
+      "LSU AgCenter Louisiana Vegetable Planting Guide",
+      "Stokes Seeds"
+    ]
+  },
+  {
+    "slug": "enterprise-carrot",
+    "common_name": "Enterprise Carrot",
+    "scientific_name": "Daucus carota 'Enterprise'",
+    "category": "vegetable",
+    "subcategory": "carrot",
+    "days_to_germination": {
+      "min": 10,
+      "max": 21
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 65,
+      "max": 70
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -6,
+        "max": -4
+      },
+      "note": "Direct sow in deep, stone-free soil worked to 12 inches; LSU AgCenter groups Enterprise with the other deep-soil Nantes-type hybrids recommended for Louisiana home gardens."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 2,
+      "max": 3
+    },
+    "height_in": {
+      "min": 10,
+      "max": 14
+    },
+    "spread_in": {
+      "min": 2,
+      "max": 3
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Enterprise is a reliable Nantes-type hybrid carrot grown for its uniform, cylindrical, blunt-tipped roots and strong germination under the warm soil conditions typical of early-spring Gulf South sowing. LSU AgCenter lists it alongside Apache and Maverick as a dependable deep-soil selection for Louisiana home gardens. Work the bed deeply and remove rocks and clods before sowing, since any obstruction below the surface forks the taproot. Keep the top inch of soil evenly moist until germination, which can take two to three weeks in cool soil, then thin to 2-3 inches apart once true leaves appear.",
+    "sources": [
+      "LSU AgCenter Louisiana Vegetable Planting Guide"
+    ]
+  },
+  {
+    "slug": "maverick-carrot",
+    "common_name": "Maverick Carrot",
+    "scientific_name": "Daucus carota 'Maverick'",
+    "category": "vegetable",
+    "subcategory": "carrot",
+    "days_to_germination": {
+      "min": 10,
+      "max": 21
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 58,
+      "max": 65
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -6,
+        "max": -4
+      },
+      "note": "Direct sow in deep, loose soil; Maverick's resistance to Alternaria leaf blight and downy mildew, plus good bolt tolerance, makes it one of LSU AgCenter's recommended carrots for the Gulf South's humid, disease-pressured spring."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 2,
+      "max": 3
+    },
+    "height_in": {
+      "min": 10,
+      "max": 14
+    },
+    "spread_in": {
+      "min": 2,
+      "max": 3
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Maverick is an early-maturing Nantes-type hybrid carrot bred with resistance to Alternaria leaf blight and downy mildew and good resistance to premature bolting, traits that matter in Louisiana's humid, disease-prone spring gardens. LSU AgCenter recommends it for home growers wanting a fast, dependable crop ahead of summer heat. Sow directly into deep, loose soil as soon as it can be worked, keeping the surface consistently moist through the two-to-three-week germination period. Thin early to 2-3 inches apart, and harvest as soon as roots reach usable size since the short maturity window means they can bolt quickly if left too long once temperatures climb.",
+    "sources": [
+      "LSU AgCenter Louisiana Vegetable Planting Guide",
+      "Stokes Seeds"
+    ]
+  },
+  {
+    "slug": "choctaw-carrot",
+    "common_name": "Choctaw Carrot",
+    "scientific_name": "Daucus carota 'Choctaw'",
+    "category": "vegetable",
+    "subcategory": "carrot",
+    "days_to_germination": {
+      "min": 10,
+      "max": 21
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 65,
+      "max": 72
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -6,
+        "max": -4
+      },
+      "note": "Direct sow in deep, well-drained soil; LSU AgCenter's Louisiana planting guide lists Choctaw alongside Apache, Enterprise, Maverick, and Navajo as a fresh-market hybrid suited to the state's deep garden soils."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 2,
+      "max": 3
+    },
+    "height_in": {
+      "min": 10,
+      "max": 14
+    },
+    "spread_in": {
+      "min": 2,
+      "max": 3
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Choctaw is a fresh-market Nantes-type hybrid carrot grown for smooth, well-shaped roots and strong vigor in warm, humid conditions, and it appears on LSU AgCenter's list of hybrid carrots recommended for Louisiana's deep garden soils. Prepare the bed by loosening soil to a full 12 inches and removing rocks and clods so roots size up straight. Sow thinly and keep the surface evenly moist until seedlings emerge, then thin to 2-3 inches apart. Harvest once shoulders are 1-1.5 inches across for the best balance of size and sweetness.",
+    "sources": [
+      "LSU AgCenter Louisiana Vegetable Planting Guide"
+    ]
+  },
+  {
+    "slug": "navajo-carrot",
+    "common_name": "Navajo Carrot",
+    "scientific_name": "Daucus carota 'Navajo'",
+    "category": "vegetable",
+    "subcategory": "carrot",
+    "days_to_germination": {
+      "min": 10,
+      "max": 21
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 65,
+      "max": 72
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -6,
+        "max": -4
+      },
+      "note": "Direct sow in deep, loose soil; Navajo is grouped with Apache, Choctaw, Enterprise, and Maverick on LSU AgCenter's recommended list of hybrid carrots for Louisiana's deep home-garden soils."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 2,
+      "max": 3
+    },
+    "height_in": {
+      "min": 10,
+      "max": 14
+    },
+    "spread_in": {
+      "min": 2,
+      "max": 3
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Navajo is a Nantes-type hybrid carrot included on LSU AgCenter's list of recommended deep-soil carrots for Louisiana home gardens, grown for uniform, cylindrical roots and solid performance in warm spring soil. Work the planting bed deep and stone-free before sowing, since any compaction or debris below the surface will fork the taproot. Keep the seedbed evenly moist through the two-to-three-week germination period, then thin seedlings to 2-3 inches apart once they have true leaves. Pull roots once shoulders reach full size, before summer heat sets in and pushes them toward bitterness.",
+    "sources": [
+      "LSU AgCenter Louisiana Vegetable Planting Guide"
+    ]
+  },
+  {
+    "slug": "everest-broccoli",
+    "common_name": "Everest Broccoli",
+    "scientific_name": "Brassica oleracea 'Everest'",
+    "category": "vegetable",
+    "subcategory": "cole crop",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 85
+    },
+    "days_to_maturity": {
+      "min": 80,
+      "max": 90
+    },
+    "maturity_from": "transplant",
+    "sow_method": "indoor-start",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -4,
+        "max": -2
+      },
+      "note": "Start seed indoors 6-8 weeks before transplanting; LSU AgCenter's Horticulture Hints lists Everest for its tolerance of downy mildew, brown bead, and head rot, diseases favored by the Gulf South's humid spring weather."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 18,
+      "max": 24
+    },
+    "height_in": {
+      "min": 18,
+      "max": 24
+    },
+    "spread_in": {
+      "min": 18,
+      "max": 24
+    },
+    "sun": "full",
+    "water": "high",
+    "directions": "Everest is a hybrid broccoli valued for its tolerance of downy mildew, brown bead, and head rot, three problems that routinely show up in humid Gulf South spring gardens, which is why LSU AgCenter's Horticulture Hints includes it among recommended varieties for Louisiana. It produces a large, domed, tightly beaded main head followed by a useful crop of side shoots after the center is cut. Set out transplants as soon as the soil can be worked, since heads need to finish forming before sustained heat pushes the plant toward loose, flowering curds. Keep soil consistently moist and feed with a nitrogen-rich fertilizer at transplanting and again three weeks later to support steady head development.",
+    "sources": [
+      "LSU AgCenter Horticulture Hints",
+      "Cornell Vegetable Varieties for Gardeners"
+    ]
+  },
+  {
+    "slug": "atlantic-potato",
+    "common_name": "Atlantic Potato",
+    "scientific_name": "Solanum tuberosum 'Atlantic'",
+    "category": "vegetable",
+    "subcategory": "root",
+    "days_to_germination": {
+      "min": null,
+      "max": null
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 70
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 110
+    },
+    "maturity_from": "transplant",
+    "sow_method": "tuber",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -6,
+        "max": -4
+      },
+      "note": "Plant certified seed pieces 4-6 weeks before the last frost; Mississippi State University Extension recommends Atlantic for home gardens across the state for its high tuber solids and wide adaptability."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 10,
+      "max": 12
+    },
+    "height_in": {
+      "min": 18,
+      "max": 24
+    },
+    "spread_in": {
+      "min": 18,
+      "max": 24
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Atlantic is a round, buff-skinned, white-fleshed potato bred as a chip-processing variety but widely grown in Southern home gardens for its high tuber solids, dense texture, and short dormancy, which suits it to the region's compressed spring growing window. Mississippi State University Extension lists it as a reliable, widely adapted choice for home production across the state. Plant certified seed pieces 3-4 inches deep in loose, well-drained soil, hilling soil up around the stems as plants grow to keep developing tubers covered and out of the light. Harvest for storage once the vines yellow and die back, or dig a few hills early as new potatoes once plants begin blooming.",
+    "sources": [
+      "Mississippi State University Extension",
+      "LSU AgCenter Irish Potato Production Guide"
+    ]
+  },
+  {
+    "slug": "norchip-potato",
+    "common_name": "Norchip Potato",
+    "scientific_name": "Solanum tuberosum 'Norchip'",
+    "category": "vegetable",
+    "subcategory": "root",
+    "days_to_germination": {
+      "min": null,
+      "max": null
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 70
+    },
+    "days_to_maturity": {
+      "min": 80,
+      "max": 95
+    },
+    "maturity_from": "transplant",
+    "sow_method": "tuber",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -6,
+        "max": -4
+      },
+      "note": "Plant certified seed pieces 4-6 weeks before the last frost; Mississippi State University Extension recommends Norchip as an early-maturing variety for Southern home gardens looking to beat summer heat."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 10,
+      "max": 12
+    },
+    "height_in": {
+      "min": 18,
+      "max": 24
+    },
+    "spread_in": {
+      "min": 18,
+      "max": 24
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Norchip is an early-maturing, light-tan-skinned potato with round-oblong tubers and shallow eyes, bred as a chip variety but well suited to Southern home gardens that need to finish a potato crop before summer heat arrives. Mississippi State University Extension recommends it for its early harvest window and dependable yields. Plant certified seed pieces 3-4 inches deep in loose, well-drained soil in late winter, hilling soil over the base of the stems as they grow. Because it matures quickly, Norchip can be dug for fresh eating within three months of planting, well ahead of slower Southern-adapted varieties.",
+    "sources": [
+      "Mississippi State University Extension"
+    ]
+  },
+  {
+    "slug": "larouge-potato",
+    "common_name": "LaRouge Potato",
+    "scientific_name": "Solanum tuberosum 'LaRouge'",
+    "category": "vegetable",
+    "subcategory": "root",
+    "days_to_germination": {
+      "min": null,
+      "max": null
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 70
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 105
+    },
+    "maturity_from": "transplant",
+    "sow_method": "tuber",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -6,
+        "max": -4
+      },
+      "note": "Plant certified seed pieces January-February in zone 9 for a late-spring harvest; LaRouge is an LSU AgCenter-developed red-skinned potato bred specifically to handle Gulf South heat better than most northern-bred red potatoes."
+    },
+    "usda_zones": {
+      "min": 5,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 10,
+      "max": 12
+    },
+    "height_in": {
+      "min": 18,
+      "max": 24
+    },
+    "spread_in": {
+      "min": 18,
+      "max": 24
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "LaRouge is a red-skinned, white-fleshed potato developed by Louisiana State University specifically for Gulf South growing conditions, bred to tolerate the heat and wet winters of the Deep South better than the northern-bred red varieties most seed catalogs carry. The round tubers have smooth, deep-red skin and firm, waxy flesh that holds together well for boiling and potato salad. Plant certified seed pieces 3-4 inches deep in loose, well-drained soil as early as the ground can be worked, hilling soil up around stems as they grow. Dig as new potatoes once plants bloom, or wait for vines to yellow and die back for a full-size storage crop.",
+    "sources": [
+      "LSU AgCenter Irish Potato Production Guide",
+      "Mississippi State University Extension"
+    ]
+  },
+  {
+    "slug": "ormond-persimmon",
+    "common_name": "Ormond Persimmon (Christmas Persimmon)",
+    "scientific_name": "Diospyros kaki 'Ormond'",
+    "category": "fruit",
+    "subcategory": "tree",
+    "days_to_germination": {
+      "min": null,
+      "max": null
+    },
+    "days_to_maturity": {
+      "min": 1095,
+      "max": 1460
+    },
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": 0,
+        "max": 4
+      },
+      "note": "Plant bare-root or container trees in late winter to early spring in full sun on well-drained soil; Ormond is an astringent Japanese persimmon known for ripening unusually late, often not finishing until December or January, which extends the Gulf Coast persimmon harvest well past other cultivars."
+    },
+    "usda_zones": {
+      "min": 7,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 180,
+      "max": 240
+    },
+    "height_in": {
+      "min": 180,
+      "max": 300
+    },
+    "spread_in": {
+      "min": 180,
+      "max": 240
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Ormond, nicknamed the Christmas persimmon, is an astringent Japanese persimmon prized for ripening far later than most cultivars, often not finishing until December or even January in the Gulf South, which stretches the home persimmon harvest well into winter. Fruit is oblong-conical with reddish-yellow skin and soft, orange-red flesh once fully ripe; like other astringent types it must soften completely before eating or it will be unpalatably tannic. Plant in full sun on well-drained soil and water deeply during establishment and fruit development, since inconsistent moisture can cause fruit drop. Pick when fully colored but still firm and allow to finish softening indoors, or leave on the tree until soft if frost isn't an immediate threat.",
+    "sources": [
+      "University of Florida IFAS Extension: Japanese Persimmon Cultivars in Florida",
+      "growables.org Persimmon Monograph"
+    ]
+  }
+]
