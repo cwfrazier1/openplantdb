@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "caltha-biflora",
+    "common_name": "Broadleaf Marsh Marigold (Twinflowered Pacific Northwest Wetland Perennial)",
+    "scientific_name": "Caltha biflora",
+    "category": "flower",
+    "subcategory": "native wetland perennial",
+    "days_to_germination": {"min": 14, "max": 21},
+    "days_to_maturity": {"min": 90, "max": 180},
+    "germination_soil_temp_f": {"min": 40, "max": 55},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": -4, "max": 0},
+      "note": "Plant divisions in early spring in consistently moist to saturated soil in sun to partially shaded wet seeps; native from Alaska to California and western Nevada, mainly west of the Washington Cascades crest and coast, growing in bogs, fens, and seepage areas."
+    },
+    "usda_zones": {"min": 5, "max": 8},
+    "spacing_in": {"min": 9, "max": 15},
+    "height_in": {"min": 4, "max": 16},
+    "spread_in": {"min": 9, "max": 15},
+    "sun": "full",
+    "water": "high",
+    "directions": "Plant divisions in consistently moist to saturated, humus-rich soil at a stream margin, bog garden, or wet seep, in full sun to partial shade. Broadleaf Marsh Marigold is a fleshy Pacific Northwest native perennial, 4 to 16 inches tall, bearing showy white flowers in early-to-midsummer, often in pairs on a single stem, giving rise to its species name 'biflora.' It is native from Alaska to California and western Nevada, mostly along the coast and west of the Washington Cascades crest, growing in bogs, fens, and seepage areas alongside streams and in wet meadow margins. Although it tolerates sunnier sites than deep shade, it still performs well in partly shaded wet seeps typical of forest-edge wetlands. Keep soil consistently wet; this species declines quickly if allowed to dry out.",
+    "sources": ["Washington Native Plant Society native plant directory -- Caltha biflora"]
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "chosenia-arbutifolia",
+    "common_name": "Manchurian Cottonwood (Korean Willow, Monotypic Riparian Tree)",
+    "scientific_name": "Chosenia arbutifolia",
+    "category": "flower",
+    "subcategory": "deciduous riparian tree",
+    "days_to_germination": {"min": null, "max": null},
+    "germination_soil_temp_f": {"min": null, "max": null},
+    "days_to_maturity": {"min": 1095, "max": 2190},
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 4},
+      "note": "Push dormant hardwood cuttings into moist soil in late winter to early spring in full sun; cuttings can be difficult to establish, a trait documented even in long-term Arnold Arboretum cultivation of this monotypic genus."
+    },
+    "usda_zones": {"min": 3, "max": 7},
+    "spacing_in": {"min": 180, "max": 360},
+    "height_in": {"min": 240, "max": 480},
+    "spread_in": {"min": 180, "max": 300},
+    "sun": "full",
+    "water": "high",
+    "directions": "Plant in consistently moist to wet, fertile soil in full sun, mimicking the riverbank habitat where this tree is found across Northeast China, the Russian Far East, and Korea, including the Changbai Mountains border region. Manchurian cottonwood is the sole species in the monotypic genus Chosenia (sometimes treated as Salix arbutifolia), a fast-growing riparian tree reaching 30 to 40 feet with narrow leaves and the catkins typical of its willow relatives. It is fully cold-hardy and has been grown successfully at the Arnold Arboretum, though propagation from cuttings is notoriously difficult and establishment can be slow. Site it along a stream bank, pond edge, or any consistently moist low spot where its riparian nature can be put to use, and avoid letting young plants dry out during establishment.",
+    "sources": ["Arnoldia -- Capturing and Cultivating Chosenia (2005)", "Bean's Trees and Shrubs Online -- Salix arbutifolia"]
+  },
+  {
+    "slug": "bretschneidera-sinensis",
+    "common_name": "Chinese Bretschneidera (Monotypic Specimen Tree with Fragrant Racemes)",
+    "scientific_name": "Bretschneidera sinensis",
+    "category": "flower",
+    "subcategory": "shade understory tree",
+    "days_to_germination": {"min": null, "max": null},
+    "germination_soil_temp_f": {"min": null, "max": null},
+    "days_to_maturity": {"min": 1460, "max": 2555},
+    "maturity_from": "transplant",
+    "sow_method": "transplant",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Plant container-grown trees in spring in moist, well-drained, humus-rich soil in partial shade; this sole species of the monotypic family Bretschneideraceae is endangered in the wild but genuinely established in cultivation at collections including Kew and Cornwall gardens."
+    },
+    "usda_zones": {"min": 8, "max": 10},
+    "spacing_in": {"min": 180, "max": 300},
+    "height_in": {"min": 360, "max": 720},
+    "spread_in": {"min": 240, "max": 480},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Plant in moist, well-drained, humus-rich soil in partial shade, sheltered from harsh wind. Chinese Bretschneidera, the sole species of the monotypic plant family Bretschneideraceae, is native to relict forest refugia in southern and eastern China (including areas near the Changbai region), Taiwan, northern Vietnam, and northern Thailand, growing into a broad-canopied tree 30 to 65 feet tall. It is grown as a specimen or shade tree for its large, fragrant, white-to-pink-streaked flower racemes, 8 to 14 inches long, which open over an unusually long season from spring through fall. Endangered in its native habitat from deforestation, it survives in real specimen cultivation at collections such as Kew and several Cornwall estate gardens in the UK, where it tolerates temperate-to-subtropical conditions. Protect young trees from hard freezes and strong wind until well established, and avoid heavy, waterlogged soil.",
+    "sources": ["Trees and Shrubs Online -- Bretschneidera sinensis"]
+  },
+  {
+    "slug": "primula-laurentiana",
+    "common_name": "Laurentian Primrose (Calcareous Barrens Rock-Garden Primrose)",
+    "scientific_name": "Primula laurentiana",
+    "category": "flower",
+    "subcategory": "alpine perennial",
+    "days_to_germination": {"min": 21, "max": 60},
+    "germination_soil_temp_f": {"min": 50, "max": 65},
+    "days_to_maturity": {"min": 120, "max": 240},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": -2, "max": 4},
+      "note": "Plant offsets or container stock in spring in gritty, calcareous, sharply drained soil in full sun; native to limestone barrens and calcareous cliffs from Maine to Labrador, including western Newfoundland and the Gaspe Peninsula."
+    },
+    "usda_zones": {"min": 2, "max": 6},
+    "spacing_in": {"min": 6, "max": 10},
+    "height_in": {"min": 4, "max": 8},
+    "spread_in": {"min": 4, "max": 8},
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Plant in gritty, calcareous, sharply drained soil in full sun, unlike many shade-loving primrose relatives. Laurentian Primrose is a short-lived but readily growable rock-garden perennial native to calcareous barrens, cliffs, and marshes from Maine north to Hudson Bay and Labrador, including the limestone barrens of western Newfoundland and the Gaspe Peninsula, where it survives thin, mineral-rich, exposed soil. In cultivation it performs best in a rock garden, alpine trough, or scree bed with added lime or crushed limestone grit worked into the soil, rather than the humus-rich shade typical of woodland primrose species. Small clusters of pink to lavender flowers open on short stems in late spring. Divide offsets after flowering to maintain a vigorous colony, since individual plants can be short-lived.",
+    "sources": ["Alpine Garden Society -- Primula laurentiana", "Flora of Newfoundland and Labrador (Memorial University)"]
+  }
+]

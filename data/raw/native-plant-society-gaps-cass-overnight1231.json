@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "warriner-lytle-california-buckwheat",
+    "common_name": "Warriner Lytle California Buckwheat (Theodore Payne Spreading Selection)",
+    "scientific_name": "Eriogonum fasciculatum 'Warriner Lytle'",
+    "category": "flower",
+    "subcategory": "California native pollinator shrub",
+    "days_to_germination": {"min": null, "max": null},
+    "days_to_maturity": {"min": 365, "max": 545},
+    "germination_soil_temp_f": {"min": null, "max": null},
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {"min": -2, "max": 4},
+      "note": "Plant nursery starts in fall to early spring into lean, sharply drained soil in full sun; Warriner Lytle is a Theodore Payne Foundation-selected, fast-spreading groundcover form of California buckwheat."
+    },
+    "usda_zones": {"min": 7, "max": 10},
+    "spacing_in": {"min": 48, "max": 72},
+    "height_in": {"min": 12, "max": 24},
+    "spread_in": {"min": 48, "max": 96},
+    "sun": "full",
+    "water": "low",
+    "directions": "Plant in lean, sharply drained soil in full sun. Warriner Lytle is a low, spreading selection of California buckwheat, staying just 1 to 2 feet tall while spreading 4 to 8 feet wide, with finely textured woolly gray-green foliage and the same long succession of small white flowers aging to soft rust-pink that makes the species so valuable to native bees and other pollinators. Its wider, lower habit than the straight species makes it a strong groundcover or bank-stabilization choice where the taller wild form would be too upright. It thrives on neglect once established, needing no summer irrigation and often declining if watered on a typical garden schedule.",
+    "sources": ["Theodore Payne Foundation Native Plant Database -- Eriogonum fasciculatum 'Warriner Lytle'"]
+  },
+  {
+    "slug": "wootons-sedge",
+    "common_name": "Wooton's Sedge (Arizona-New Mexico Montane Meadow Sedge)",
+    "scientific_name": "Carex wootonii",
+    "category": "flower",
+    "subcategory": "dry montane meadow sedge",
+    "days_to_germination": {"min": 30, "max": 60},
+    "days_to_maturity": {"min": 365, "max": 730},
+    "germination_soil_temp_f": {"min": 50, "max": 65},
+    "maturity_from": "transplant",
+    "sow_method": "division",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {"min": 0, "max": 6},
+      "note": "Plant divisions in spring in well-drained soil in partial sun to full sun; native to montane meadows and rocky places in Arizona and New Mexico."
+    },
+    "usda_zones": {"min": 5, "max": 8},
+    "spacing_in": {"min": 10, "max": 16},
+    "height_in": {"min": 24, "max": 30},
+    "spread_in": {"min": 12, "max": 18},
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Plant divisions in well-drained soil in partial to full sun. Wooton's Sedge is an upright-growing perennial sedge reaching about 30 inches, native to montane meadows and rocky terrain in Arizona and New Mexico, producing green-brown spikelets from August through November. Its upright habit and native montane provenance suit a naturalized meadow planting or a native-plant border at higher elevation or cooler-summer sites. Divide congested clumps in spring as needed to control spread or propagate, and expect moderate water needs typical of a montane meadow species rather than the drought tolerance of a true desert sedge.",
+    "sources": ["Lady Bird Johnson Wildflower Center (Native Plant Information Network)"]
+  }
+]
