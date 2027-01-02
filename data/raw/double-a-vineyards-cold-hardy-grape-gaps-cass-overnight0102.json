@@ -1,0 +1,707 @@
+[
+  {
+    "slug": "kay-gray-grape",
+    "common_name": "Kay Gray Grape (Swenson Extreme-Cold-Hardy White Wine Grape)",
+    "scientific_name": "Vitis 'Kay Gray'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 7
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Kay Gray was bred by Elmer Swenson in Osceola, Wisconsin around 1980 and named for a family friend, valued for surviving mid-winter lows near minus 35 degrees Fahrenheit with little injury along with strong natural disease resistance. That combination makes it a genuinely low-spray white wine grape option for growers in the Upper Midwest, where few wine grapes tolerate the climate without heavy chemical intervention. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "sabrevois-grape",
+    "common_name": "Sabrevois Grape (Swenson Mildew-Resistant Deeply Colored Red Wine Grape)",
+    "scientific_name": "Vitis 'Sabrevois'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 7
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Sabrevois is another Elmer Swenson release, picking up its folk name from villagers along Quebec's Richelieu River who favored the variety for their own plantings. Cold-climate growers value it especially for strong resistance to mildew in wet growing seasons, a trait that matters a great deal in humid Northern vineyards, producing a deeply colored red wine from the harvested fruit. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "trollhaugen-grape",
+    "common_name": "Trollhaugen Grape (High-Sugar Cold-Hardy Concord-Type Table Grape)",
+    "scientific_name": "Vitis 'Trollhaugen'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Trollhaugen is a Swenson-bred Concord-type table grape notable for unusually high sugar content, giving growers in colder climates a hardy juice and fresh-eating alternative where true Concord often suffers winter dieback. Its flavor and use closely mirror Concord, making it a practical substitute rather than a specialty or novelty grape. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "michurinetz-grape",
+    "common_name": "Michurinetz Grape (Amur-Hybrid Russian-Bred Tannic Red Wine Grape)",
+    "scientific_name": "Vitis vinifera x amurensis 'Michurinetz'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 7
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Michurinetz comes from Russian breeding work using the extremely cold-hardy Amur grape as a parent, producing tannic, muscular red wines from a vine that tolerates winters far colder than standard vinifera grapes could survive. It has seen experimental use in New York's Finger Lakes region and commercial planting in Nova Scotia, where its Amur-grape cold tolerance is a genuine asset. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "osceola-muscat-grape",
+    "common_name": "Osceola Muscat Grape (Early-Budding Cold-Hardy True Muscat Hybrid)",
+    "scientific_name": "Vitis 'Osceola Muscat'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Osceola Muscat is a Swenson release valued for an unusual combination: true muscat aromatics paired with unusually early bud break and solid cold tolerance, a rarity among hardy hybrid grapes, most of which lack genuine muscat character even when they carry other good traits. Its complex four-species parentage reflects the decades of careful crossing needed to bring vinifera-style flavor into a genuinely cold-hardy vine. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "st-pepin-grape",
+    "common_name": "St. Pepin Grape (Self-Incompatible Aromatic Ice-Wine Hybrid)",
+    "scientific_name": "Vitis 'St. Pepin'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "St. Pepin, released by Elmer Swenson in 1983 and a parent of the later La Crescent grape, produces low-acid, muscat-floral white wines and is well suited to ice wine production, having been first commercialized at Wollersheim Winery in Wisconsin. Unlike many self-fertile hybrid grapes, St. Pepin is self-incompatible and needs a separate pollinator variety planted nearby to set a full fruit crop. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis, with a compatible grape pollinizer within reach.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "petite-jewel-grape",
+    "common_name": "Petite Jewel Grape (Self-Fertile Cold-Hardy Seedless Strawberry-Flavored Table Grape)",
+    "scientific_name": "Vitis 'Petite Jewel'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Petite Jewel is a Swenson-bred sister seedling to the well-known Petite Pearl, valued for a genuinely uncommon combination of seedlessness with true cold-climate hardiness, since most seedless table grapes are vinifera types that can't survive a harsh Northern winter. The self-fertile fruit carries a distinctive strawberry-like flavor with a spice note, making it a standout fresh-eating grape rather than just a wine or juice variety. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "crimson-pearl-grape",
+    "common_name": "Crimson Pearl Grape (Late-Budding Frost-Dodging Red Wine Hybrid)",
+    "scientific_name": "Vitis 'Crimson Pearl'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 7
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Crimson Pearl was bred by Tom Plocher in 1996 as a sister seedling to Petite Pearl, distinguished by unusually late bud break that helps the vine dodge the spring frosts that damage earlier-budding grape varieties in short-season climates. Despite budding late, it still ripens a deeply colored red wine grape reliably within a short Northern growing season. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "petite-amie-grape",
+    "common_name": "Petite Amie Grape (Muscat-Aromatic Vinifera x Riparia White Wine Hybrid)",
+    "scientific_name": "Vitis vinifera x riparia 'Petite Amie'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 5,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Petite Amie is a white wine grape with pronounced muscat character and a floral nose, bred to bring vinifera-style aromatics into a more cold-tolerant riparia-based background, ripening early-to-mid season in small-to-medium clusters. The muscat flavor sets it apart from many riparia hybrids, which often trade aromatic complexity for cold hardiness. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "lorelei-grape",
+    "common_name": "Lorelei Grape (Freckled Dual-Purpose Mild-Muscat Wine and Table Grape)",
+    "scientific_name": "Vitis 'Lorelei'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 5,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Lorelei is a dual-purpose wine and table grape with medium-yellow, dusty-bloomed berries marked by distinctive brown-red freckling, carrying a mild labrusca flavor lifted by light muscat and tropical notes. The fruit is notably sweet at harvest, making it a satisfying fresh-eating grape as well as a usable wine variety. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "king-of-the-north-grape",
+    "common_name": "King of the North Grape (Extreme-Cold-Hardy Foxy Concord-Type Grape)",
+    "scientific_name": "Vitis labrusca x riparia 'King of the North'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "King of the North is an extremely cold-hardy blue-black grape, reported to tolerate winter lows around minus 36 degrees Fahrenheit, with a rich, foxy flavor much like Concord that suits juice, jelly, and wine equally well. Its main drawback is susceptibility to downy mildew, so growers in humid climates should watch for the disease more closely than with some other hardy hybrids. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "valiant-grape",
+    "common_name": "Valiant Grape (South Dakota State Zone-3 Ultra-Hardy Juice Grape)",
+    "scientific_name": "Vitis 'Valiant'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Valiant was bred by the South Dakota State University grape breeding program specifically for zone 3 gardens, tolerating winter lows near minus 50 degrees Fahrenheit where few other grape varieties have any chance of survival. The self-fertile vine produces small, compact clusters of blue, Concord-flavored fruit used mainly for juice and jelly rather than fresh eating or wine. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "beta-grape",
+    "common_name": "Beta Grape (Historic Minnesota Riparia-Based Hardy Juice Grape)",
+    "scientific_name": "Vitis riparia hybrid 'Beta'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Beta is one of the oldest and hardiest riparia-based grape hybrids still grown today, historically the most widely planted grape in Minnesota before newer Swenson and University of Minnesota releases came along. It is valued for broad disease resistance and vigorous growth, used mainly for juice and jelly rather than fine wine, and is sometimes planted as an ornamental or rootstock vine as well as for its fruit. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis or arbor.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "everest-seedless-grape",
+    "common_name": "Everest Seedless Grape (Cornell Large-Berried Concord-Type Seedless Grape)",
+    "scientific_name": "Vitis 'Everest Seedless'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 5,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Everest Seedless, bred through Cornell University's grape breeding program under Bruce Reisch and exclusively licensed to Double A Vineyards, is a Concord-type seedless grape bearing berries nearly double the size of standard Concord while keeping the same attractive blue coloring. It ripens early-to-mid season with good cold tolerance and moderate disease resistance, giving growers a large-fruited seedless option without sacrificing the hardiness Concord-type grapes are known for. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis.",
+    "sources": [
+      "Double A Vineyards variety documentation"
+    ]
+  },
+  {
+    "slug": "swenson-white-grape",
+    "common_name": "Swenson White Grape (Early Elmer Swenson Floral Ice-Wine Hybrid)",
+    "scientific_name": "Vitis 'Swenson White'",
+    "category": "fruit",
+    "subcategory": "grape",
+    "days_to_germination": null,
+    "germination_soil_temp_f": null,
+    "days_to_maturity": {
+      "min": 730,
+      "max": 1095
+    },
+    "maturity_from": "transplant",
+    "sow_method": "cutting",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a trellis or arbor; a cold-climate hybrid grape bred for reliable winter survival well north of where vinifera grapes can be grown."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 72,
+      "max": 96
+    },
+    "height_in": {
+      "min": 72,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 120,
+      "max": 180
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Swenson White is an early-1960s Elmer Swenson cross, a sibling release alongside his many later, more widely known hybrids, hardy to about minus 35 degrees Celsius and producing a floral white wine with a slight foxy character reminiscent of its labrusca ancestry. It carries good ice-wine potential thanks to its aromatic intensity when left to concentrate sugars late into the fall, and the fruit also works as a table grape. Plant bare-root or potted vines in spring into well-drained soil in full sun, training onto a sturdy trellis.",
+    "sources": [
+      "University of Minnesota grape breeding program"
+    ]
+  }
+]

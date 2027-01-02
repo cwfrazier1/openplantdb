@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "welter-proso-millet-sunup",
+    "common_name": "Sunup Proso Millet (Early-Maturing Drought-Tolerant Grain and Cover Crop)",
+    "scientific_name": "Panicum miliaceum 'Sunup'",
+    "category": "cover-crop",
+    "subcategory": "grain cover crop",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 60,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 60,
+      "max": 70
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 2,
+        "max": 8
+      }
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 1,
+      "max": 2
+    },
+    "height_in": {
+      "min": 24,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 1,
+      "max": 2
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Sunup is an early-maturing proso millet selection bred for the short, dry growing seasons of the northern Plains, valued as both a quick grain crop and a fast-growing summer cover that needs little water once established. Its rapid 60 to 70 day cycle lets growers fit it into a rotation after an early-harvested crop or ahead of a fall planting. Sow directly into warm soil after the danger of frost passes, and expect it to tolerate drought conditions that would stress corn or sorghum.",
+    "sources": [
+      "Welter Seed & Honey Company variety documentation"
+    ]
+  },
+  {
+    "slug": "welter-forage-soybean-tecomate",
+    "common_name": "Tecomate Forage Soybean (Vining High-Protein Wildlife Food Plot Soybean)",
+    "scientific_name": "Glycine max 'Tecomate'",
+    "category": "cover-crop",
+    "subcategory": "legume cover crop",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 60,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 120
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 1,
+        "max": 4
+      }
+    },
+    "usda_zones": {
+      "min": 5,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 3,
+      "max": 6
+    },
+    "height_in": {
+      "min": 36,
+      "max": 60
+    },
+    "spread_in": {
+      "min": 24,
+      "max": 36
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Tecomate is a vining, high-protein forage soybean bred specifically for deer and wildlife food plots, producing abundant, palatable leaf growth through summer followed by pods that provide a concentrated late-season food source once other forages decline. Its vigorous, sprawling growth habit covers ground quickly and fixes nitrogen for the benefit of a following crop. Sow directly into warm soil after the last frost, ideally inoculated with the proper soybean rhizobium, and fence or otherwise protect young stands if browsing pressure is heavy before plants establish.",
+    "sources": [
+      "Welter Seed & Honey Company variety documentation"
+    ]
+  }
+]

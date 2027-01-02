@@ -1,0 +1,108 @@
+[
+  {
+    "slug": "stella-blue-winter-squash",
+    "common_name": "Stella Blue Winter Squash (Humboldt County Dry-Farmed Kabocha-Type)",
+    "scientific_name": "Cucurbita maxima 'Stella Blue'",
+    "category": "vegetable",
+    "subcategory": "winter squash",
+    "days_to_germination": {
+      "min": 7,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 70,
+      "max": 85
+    },
+    "days_to_maturity": {
+      "min": 95,
+      "max": 100
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 1,
+        "max": 3
+      }
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 11
+    },
+    "spacing_in": {
+      "min": 36,
+      "max": 48
+    },
+    "height_in": {
+      "min": 12,
+      "max": 18
+    },
+    "spread_in": {
+      "min": 72,
+      "max": 120
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Stella Blue is a blue-gray, ribbed, teardrop-shaped kabocha-type squash developed under dry-farming conditions in Humboldt County, California, bred specifically for flavor and drought performance on unirrigated ground rather than for maximum yield under regular watering. Its dense, sweet, dry flesh reflects that dry-farmed breeding background, concentrating flavor in a way many irrigated winter squash varieties don't match. Sow directly into warm soil after the last frost, and once established give it minimal supplemental water to encourage the same flavor concentration it was selected for.",
+    "sources": [
+      "Peaceful Valley Farm & Garden Supply variety documentation"
+    ]
+  },
+  {
+    "slug": "south-anna-butternut-squash",
+    "common_name": "South Anna Butternut Squash (Seminole x Waltham Downy-Mildew-Resistant Cross)",
+    "scientific_name": "Cucurbita moschata 'South Anna'",
+    "category": "vegetable",
+    "subcategory": "winter squash",
+    "days_to_germination": {
+      "min": 7,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 70,
+      "max": 85
+    },
+    "days_to_maturity": {
+      "min": 100,
+      "max": 110
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 1,
+        "max": 3
+      },
+      "note": "Sow directly into warm soil after the last frost in full sun; a modern organic-bred butternut crossing Seminole Pumpkin and Waltham Butternut, developed through Virginia organic seed breeding work specifically for downy mildew resistance and good storage."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 11
+    },
+    "spacing_in": {
+      "min": 36,
+      "max": 48
+    },
+    "height_in": {
+      "min": 12,
+      "max": 18
+    },
+    "spread_in": {
+      "min": 72,
+      "max": 120
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "South Anna crosses the heat- and disease-tolerant Seminole Pumpkin with the familiar Waltham Butternut, developed through Virginia organic seed breeding work specifically to build in resistance to downy mildew, a fungal disease that devastates butternut squash crops in humid, rainy climates including much of the Gulf South. It combines good storage life with the classic tan-skinned, orange-fleshed butternut form gardeners expect, while shrugging off disease pressure that would cut a conventional butternut planting short. Sow directly into warm soil after the last frost in full sun, and expect noticeably cleaner foliage late into the season compared to standard butternut varieties.",
+    "sources": [
+      "Peaceful Valley Farm & Garden Supply variety documentation",
+      "Virginia organic seed breeding program (Edmund Frost lineage)"
+    ]
+  }
+]

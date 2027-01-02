@@ -1,0 +1,320 @@
+[
+  {
+    "slug": "perplexed-tick-trefoil",
+    "common_name": "Perplexed Tick-Trefoil (Wildlife-Forage Native Prairie Legume)",
+    "scientific_name": "Desmodium perplexum",
+    "category": "cover-crop",
+    "subcategory": "native legume",
+    "days_to_germination": {
+      "min": 14,
+      "max": 30
+    },
+    "germination_soil_temp_f": {
+      "min": 60,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 150
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 0,
+        "max": 6
+      },
+      "note": "Broadcast or drill into a prepared seedbed in full sun to part shade after the last frost; a native nitrogen-fixing legume long confused with and recently split from Desmodium paniculatum, hence its common name."
+    },
+    "usda_zones": {
+      "min": 5,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 12,
+      "max": 18
+    },
+    "height_in": {
+      "min": 24,
+      "max": 48
+    },
+    "spread_in": {
+      "min": 12,
+      "max": 18
+    },
+    "sun": "partial",
+    "water": "low",
+    "directions": "Perplexed Tick-Trefoil takes its common name from a genuinely confusing taxonomic history, having long been lumped with and only recently split from the similar Desmodium paniculatum. It produces small pink flowers that age to blue over the late summer bloom period, followed by the sticky, segmented seed pods typical of tick-trefoils, which quail, turkey, grouse, and songbirds readily eat along with the foliage. Broadcast or drill into a prepared seedbed in full sun to part shade after the last frost, and expect it to fix nitrogen in disturbed or reclamation soils much like other native legumes.",
+    "sources": [
+      "Roundstone Native Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "upland-bentgrass",
+    "common_name": "Upland Bentgrass (Shaded Streambank Native Fine-Textured Bunchgrass)",
+    "scientific_name": "Agrostis perennans",
+    "category": "cover-crop",
+    "subcategory": "native grass",
+    "days_to_germination": {
+      "min": 10,
+      "max": 21
+    },
+    "germination_soil_temp_f": {
+      "min": 55,
+      "max": 70
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 180
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 4
+      },
+      "note": "Broadcast seed in spring or fall into light shade to full sun on moist to wet soil; a fine-textured native bunchgrass of woodland edges and shaded streambanks, performing in shaded sites most prairie grasses cannot tolerate."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 8,
+      "max": 12
+    },
+    "height_in": {
+      "min": 12,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 8,
+      "max": 12
+    },
+    "sun": "partial",
+    "water": "high",
+    "directions": "Upland Bentgrass is a fine-textured native bunchgrass of woodland edges and shaded streambanks, producing airy seed panicles roughly half the height of the plant and filling a shaded, moist niche that most prairie grasses used in conservation seeding simply cannot handle. It works more as understory ground cover and light wildlife forage than as a showy ornamental grass, valuable for stabilizing shaded streambank soil where open-sun natives would fail. Broadcast seed in spring or fall into light shade to full sun on moist to wet soil, and expect it to perform best where it gets some relief from full afternoon sun.",
+    "sources": [
+      "Roundstone Native Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "winter-bentgrass",
+    "common_name": "Winter Bentgrass (Persistent Cold-Season Wildlife Cover Grass)",
+    "scientific_name": "Agrostis hyemalis",
+    "category": "cover-crop",
+    "subcategory": "native grass",
+    "days_to_germination": {
+      "min": 10,
+      "max": 21
+    },
+    "germination_soil_temp_f": {
+      "min": 50,
+      "max": 65
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 180
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {
+        "min": -4,
+        "max": 2
+      },
+      "note": "Broadcast seed in fall into full sun to part shade on well-drained to moist soil; a delicate eastern native bunchgrass valued for persisting green and low through winter, giving wildlife cover and forage when most warm-season grasses have gone dormant."
+    },
+    "usda_zones": {
+      "min": 5,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 8,
+      "max": 12
+    },
+    "height_in": {
+      "min": 12,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 8,
+      "max": 12
+    },
+    "sun": "partial",
+    "water": "moderate",
+    "directions": "Winter Bentgrass is a delicate eastern native bunchgrass valued specifically for staying green and low through the winter months, a genuine niche distinct from its close relative upland bentgrass, which blooms and is most useful during the warmer growing season. That winter persistence gives ground-feeding wildlife a reliable source of low green cover and forage exactly when most warm-season grasses have senesced and gone dormant. Broadcast seed in fall into full sun to part shade on well-drained to moist soil, and expect fine, airy green flower spikes the following spring.",
+    "sources": [
+      "Roundstone Native Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "southeastern-wildrye",
+    "common_name": "Southeastern Wildrye (Summer-Flowering Clump-Forming Native Wildrye)",
+    "scientific_name": "Elymus glabriflorus",
+    "category": "cover-crop",
+    "subcategory": "native grass",
+    "days_to_germination": {
+      "min": 10,
+      "max": 21
+    },
+    "germination_soil_temp_f": {
+      "min": 55,
+      "max": 70
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 180
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {
+        "min": -4,
+        "max": 2
+      },
+      "note": "Broadcast or drill into a prepared seedbed in full sun to part shade; a clump-forming Southeastern native wildrye distinguished from the more northern Virginia wildrye by smoother seed heads and unusual summer-flowering timing for a cool-season grass."
+    },
+    "usda_zones": {
+      "min": 6,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 18,
+      "max": 24
+    },
+    "height_in": {
+      "min": 36,
+      "max": 60
+    },
+    "spread_in": {
+      "min": 18,
+      "max": 24
+    },
+    "sun": "partial",
+    "water": "low",
+    "directions": "Southeastern Wildrye is a clump-forming native grass distinguished from its more northern relative, Virginia wildrye, by noticeably smoother seed heads and an unusual habit of flowering in summer rather than the spring timing typical of most cool-season grasses. Marketed mainly for wildlife-cover and nesting-habitat seed mixes and for erosion control on Southeastern sites, it holds its structure well into winter, providing both cover and visual interest after most warm-season grasses have collapsed. Broadcast or drill into a prepared seedbed in full sun to part shade, and expect a tough, clumping presence well suited to naturalized meadow plantings.",
+    "sources": [
+      "Roundstone Native Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "nashs-blue-eyed-grass",
+    "common_name": "Nash's Blue-Eyed Grass (Diminutive Southeastern Coastal Plain Iris Relative)",
+    "scientific_name": "Sisyrinchium nashii",
+    "category": "flower",
+    "subcategory": "native wildflower",
+    "days_to_germination": {
+      "min": 14,
+      "max": 30
+    },
+    "germination_soil_temp_f": {
+      "min": 55,
+      "max": 65
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 180
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {
+        "min": -4,
+        "max": 2
+      },
+      "note": "Broadcast seed or plant divisions in fall into full sun on well-drained, disturbed or sandy soil; a diminutive Southeastern Coastal Plain species distinct from the more common Sisyrinchium angustifolium, sold in limited regional wildland-collection lots."
+    },
+    "usda_zones": {
+      "min": 7,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 6,
+      "max": 10
+    },
+    "height_in": {
+      "min": 6,
+      "max": 12
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 10
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Nash's Blue-Eyed Grass is a diminutive, little-traded member of the iris family native to disturbed and forested sites across the Southeastern Coastal Plain, distinct from the far more common Sisyrinchium angustifolium widely sold for gardens. Small blue-violet, yellow-centered flowers open in March and April on grass-like foliage only a few inches tall, best appreciated up close in a rock garden or native meadow planting rather than as a border statement. Broadcast seed or plant divisions in fall into full sun on well-drained, even sandy or disturbed soil, mimicking the open ground it favors in the wild.",
+    "sources": [
+      "Roundstone Native Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "bigtop-lovegrass",
+    "common_name": "Bigtop Lovegrass (Self-Seeding Erosion-Control Native Lovegrass)",
+    "scientific_name": "Eragrostis hirsuta",
+    "category": "cover-crop",
+    "subcategory": "native grass",
+    "days_to_germination": {
+      "min": 10,
+      "max": 21
+    },
+    "germination_soil_temp_f": {
+      "min": 65,
+      "max": 80
+    },
+    "days_to_maturity": {
+      "min": 60,
+      "max": 120
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 0,
+        "max": 6
+      },
+      "note": "Broadcast seed into disturbed, partly shaded to full-sun sites after the last frost; a prolifically self-seeding native lovegrass marketed mainly for early-establishing ground cover and erosion control rather than wildlife forage."
+    },
+    "usda_zones": {
+      "min": 6,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 8,
+      "max": 12
+    },
+    "height_in": {
+      "min": 12,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 8,
+      "max": 12
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Bigtop Lovegrass is a prolifically self-seeding native grass valued mainly as an early-establishing pioneer ground cover for stabilizing disturbed or partly shaded soil, producing an airy, lace-like seed panicle rather than offering the strong wildlife-food value that most of its native grass relatives carry. Its quick germination and aggressive reseeding make it useful for covering bare ground fast on a construction site, trail cut, or other disturbed area before more permanent plantings establish. Broadcast seed into disturbed sites after the last frost, and expect it to spread readily from self-sown seed in subsequent seasons.",
+    "sources": [
+      "Roundstone Native Seed variety documentation"
+    ]
+  }
+]

@@ -1,0 +1,426 @@
+[
+  {
+    "slug": "skorspelka-tomato",
+    "common_name": "Skorspelka Tomato (Rare Once-Wild Productive Slicer)",
+    "scientific_name": "Solanum lycopersicum 'Skorspelka'",
+    "category": "vegetable",
+    "subcategory": "tomato",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 70,
+      "max": 85
+    },
+    "days_to_maturity": {
+      "min": 70,
+      "max": 70
+    },
+    "maturity_from": "transplant",
+    "sow_method": "indoor-start",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 0,
+        "max": 2
+      },
+      "note": "Start indoors 6-8 weeks before last frost and transplant after frost danger passes; a fairly rare variety descended from once-wild tomato stock, with a compact, indeterminate habit."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 24,
+      "max": 30
+    },
+    "height_in": {
+      "min": 48,
+      "max": 60
+    },
+    "spread_in": {
+      "min": 24,
+      "max": 30
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Skorspelka is a fairly rare variety descended from once-wild tomato stock, bearing 2 to 4 ounce red fruit that looks much like a standard garden tomato despite its unusual ancestry. Plants stay relatively compact for an indeterminate tomato while remaining very productive over a long season. Start seed indoors 6-8 weeks before the last frost and transplant into full sun once frost danger has passed, staking or caging the vines for support.",
+    "sources": [
+      "Siskiyou Seeds variety documentation"
+    ]
+  },
+  {
+    "slug": "chesnovy-tomato",
+    "common_name": "Chesnovy Tomato (Ukrainian Traveler's Cluster Tomato)",
+    "scientific_name": "Solanum lycopersicum 'Chesnovy'",
+    "category": "vegetable",
+    "subcategory": "tomato",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 70,
+      "max": 85
+    },
+    "days_to_maturity": {
+      "min": 85,
+      "max": 85
+    },
+    "maturity_from": "transplant",
+    "sow_method": "indoor-start",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 0,
+        "max": 2
+      },
+      "note": "Start indoors 6-8 weeks before last frost and transplant after frost danger passes; a unique Ukrainian cultivar nicknamed 'the traveler's tomato' since fruit can be torn off by hand in chunks."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 24,
+      "max": 30
+    },
+    "height_in": {
+      "min": 60,
+      "max": 72
+    },
+    "spread_in": {
+      "min": 24,
+      "max": 30
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Chesnovy is a unique Ukrainian heirloom nicknamed \"the traveler's tomato,\" since its fruit grows as a connected bunch resembling a cluster of cherry tomatoes fused together rather than a single rounded globe, making it easy for a traveler to tear off a chunk and eat it out of hand. Individual fruit clusters can reach up to 14 ounces with a mild, sweet flavor. Start seed indoors 6-8 weeks before the last frost and transplant into full sun once frost danger has passed, staking the vines for support through a heavy fruit load.",
+    "sources": [
+      "Siskiyou Seeds variety documentation"
+    ]
+  },
+  {
+    "slug": "cappuccino-fava-bean",
+    "common_name": "Cappuccino Fava Bean (Peruvian Sacred Valley Quechua Heirloom)",
+    "scientific_name": "Vicia faba 'Cappuccino'",
+    "category": "vegetable",
+    "subcategory": "fava bean",
+    "days_to_germination": {
+      "min": 7,
+      "max": 14
+    },
+    "germination_soil_temp_f": {
+      "min": 40,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 80,
+      "max": 120
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "soil_workable",
+      "weeks_from_anchor": {
+        "min": 0,
+        "max": 4
+      },
+      "note": "Direct sow as soon as soil can be worked in early spring, or in fall in mild climates; obtained from a traditional Quechua seed-keeping family in the Amaru region near Peru's Sacred Valley, where it is known as 'Surcan.'"
+    },
+    "usda_zones": {
+      "min": 6,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 4,
+      "max": 6
+    },
+    "height_in": {
+      "min": 24,
+      "max": 60
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 12
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Cappuccino, known locally as Surcan, was obtained from a traditional Quechua seed-keeping family in the Amaru region near Peru's Sacred Valley, who selected it over many years for a distinctive brown-and-cream speckled seed coat resembling cappuccino sprinkles or a quail egg pattern. Green pods can be harvested fresh and boiled like edamame, or left to dry fully and used like chickpeas for hummus and other dishes. Direct sow as soon as soil can be worked in early spring, or in fall where winters are mild, since fava beans tolerate real cold but not summer heat.",
+    "sources": [
+      "Siskiyou Seeds variety documentation"
+    ]
+  },
+  {
+    "slug": "indian-woman-yellow-bush-bean",
+    "common_name": "Indian Woman Yellow Bush Bean (Mesoamerica-to-Montana Heirloom)",
+    "scientific_name": "Phaseolus vulgaris 'Indian Woman Yellow Bush'",
+    "category": "vegetable",
+    "subcategory": "bush dry bean",
+    "days_to_germination": {
+      "min": 6,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 65,
+      "max": 85
+    },
+    "days_to_maturity": {
+      "min": 65,
+      "max": 65
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 1,
+        "max": 2
+      },
+      "note": "Direct sow after last frost once soil has warmed; a bean of Mesoamerican origin that traveled to Sweden, was adapted there to short northern seasons, and came to Montana with Swedish immigrants in the 1800s, where it was adopted by local Native communities."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 3,
+      "max": 4
+    },
+    "height_in": {
+      "min": 14,
+      "max": 20
+    },
+    "spread_in": {
+      "min": 12,
+      "max": 16
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Indian Woman Yellow Bush traces an unusual path: a bean of Mesoamerican origin that traveled to Sweden and was adapted there to short northern growing seasons, then came to Montana with Swedish immigrants in the 1800s, where Native communities in the region adopted it as their own. The small, golden-yellow seed resembles a black turtle bean in size and shape, holds its shape well when cooked, and dries down dependably even in short, cool-summer climates. Direct sow after the last frost once soil has warmed, spacing plants 3 to 4 inches apart, and let pods dry fully on the bush before shelling for storage.",
+    "sources": [
+      "Siskiyou Seeds variety documentation"
+    ]
+  },
+  {
+    "slug": "emerald-tassels-amaranth",
+    "common_name": "Emerald Tassels Amaranth (Lime-Green Cascading Cut Flower)",
+    "scientific_name": "Amaranthus sp. 'Emerald Tassels'",
+    "category": "flower",
+    "subcategory": "ornamental amaranth / cutting and drying",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 65,
+      "max": 85
+    },
+    "days_to_maturity": {
+      "min": 65,
+      "max": 75
+    },
+    "maturity_from": "seed",
+    "sow_method": "indoor-start",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -2,
+        "max": 2
+      },
+      "note": "Start indoors 2-4 weeks before last frost or direct sow after frost, spacing plants 6-12 inches apart (closer spacing for smaller blooms)."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 6,
+      "max": 12
+    },
+    "height_in": {
+      "min": 30,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 12,
+      "max": 18
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Emerald Tassels produces cascading, lime-green tassel-form blooms on self-supporting 3-foot plants, standing out among ornamental amaranths for its cool, fresh color rather than the burgundy and crimson tones more typical of the group. The plumes hold their color and form well both as fresh cut flowers and dried for winter arrangements. Start seed indoors 2 to 4 weeks before the last frost or direct sow after frost danger has passed, spacing plants 6 to 12 inches apart, with closer spacing producing smaller, more numerous blooms.",
+    "sources": [
+      "Siskiyou Seeds variety documentation"
+    ]
+  },
+  {
+    "slug": "tiger-teddy-sunflower",
+    "common_name": "Tiger Teddy Sunflower (Bicolor Double Siskiyou Select)",
+    "scientific_name": "Helianthus annuus 'Tiger Teddy'",
+    "category": "flower",
+    "subcategory": "annual",
+    "days_to_germination": {
+      "min": 7,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 70,
+      "max": 85
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 90
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 0,
+        "max": 2
+      },
+      "note": "Direct sow in full sun after last frost; a Siskiyou Select Original bred by Don Tipping, blending 'Tiger's Eye' bicolor coloring with 'Teddy Bear' double-flower form."
+    },
+    "usda_zones": {
+      "min": 2,
+      "max": 11
+    },
+    "spacing_in": {
+      "min": 12,
+      "max": 18
+    },
+    "height_in": {
+      "min": 48,
+      "max": 72
+    },
+    "spread_in": {
+      "min": 18,
+      "max": 24
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Tiger Teddy is a Siskiyou Select Original bred by Don Tipping, combining the bronze, maroon, red, gold, and yellow bicolor coloring of 'Tiger's Eye' sunflower with the fluffy, fully double flower form of 'Teddy Bear,' producing blooms that are mostly double-petaled with the occasional fully double flower thrown in for variety. Plants reach 4 to 6 feet and make an excellent, long-lasting cut flower. Direct sow in full sun after the last frost, spacing plants 12 to 18 inches apart.",
+    "sources": [
+      "Siskiyou Seeds variety documentation"
+    ]
+  },
+  {
+    "slug": "rattle-poppy",
+    "common_name": "Rattle Poppy (Seed-Retaining Novelty Breadseed Poppy)",
+    "scientific_name": "Papaver somniferum 'Rattle Poppy'",
+    "category": "flower",
+    "subcategory": "annual",
+    "days_to_germination": {
+      "min": 10,
+      "max": 20
+    },
+    "germination_soil_temp_f": {
+      "min": 55,
+      "max": 65
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 90
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -6,
+        "max": -4
+      },
+      "note": "Surface sow as early as possible in late winter or earliest spring, since the seed needs light and cool soil to germinate; obtained from a Portland, Oregon gardener, this novelty poppy's seed pods lack the pores that let other poppies shed seed freely."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 6,
+      "max": 10
+    },
+    "height_in": {
+      "min": 30,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 10
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Rattle Poppy was obtained from a Portland, Oregon gardener and bears pale pink and white single-petal blooms, but its real novelty is in the seed pod: unlike ordinary poppies, which have pores around the rim that let ripe seed shed freely in the wind, Rattle Poppy's pods up to 1.5 inches across stay sealed, keeping the seed enclosed so the dried pod can be shaken like a tiny rattle. Scatter the tiny seed on the soil surface as early as possible in late winter or earliest spring, leaving it uncovered since light and cool temperatures aid germination.",
+    "sources": [
+      "Siskiyou Seeds variety documentation"
+    ]
+  },
+  {
+    "slug": "aster-moonstone",
+    "common_name": "Moonstone China Aster (Dusty Lavender Long-Lasting Cut Flower)",
+    "scientific_name": "Callistephus chinensis 'Moonstone'",
+    "category": "flower",
+    "subcategory": "annual",
+    "days_to_germination": {
+      "min": 10,
+      "max": 20
+    },
+    "germination_soil_temp_f": {
+      "min": 65,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 100,
+      "max": 110
+    },
+    "maturity_from": "seed",
+    "sow_method": "indoor-start",
+    "season": "warm",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -6,
+        "max": -4
+      },
+      "note": "Start indoors 4-6 weeks before last frost or direct sow after frost; a dusty lavender China aster with occasional creamy centers and unusual color gradation, noted for a cut-flower vase life of 7 to 21 days."
+    },
+    "usda_zones": {
+      "min": 2,
+      "max": 11
+    },
+    "spacing_in": {
+      "min": 9,
+      "max": 12
+    },
+    "height_in": {
+      "min": 24,
+      "max": 30
+    },
+    "spread_in": {
+      "min": 9,
+      "max": 12
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Moonstone bears dusty lavender blooms with gently incurved, slightly involute petals and, on some flowers, unusual creamy centers that give each bloom a bit of individual color gradation rather than perfect uniformity. It is especially prized by cut-flower growers for a vase life that can stretch from one to three weeks, exceptional for an aster. Start seed indoors 4 to 6 weeks before the last frost or direct sow after frost danger has passed, spacing plants 9 to 12 inches apart in full sun.",
+    "sources": [
+      "Siskiyou Seeds variety documentation"
+    ]
+  }
+]

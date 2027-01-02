@@ -1,0 +1,532 @@
+[
+  {
+    "slug": "crescent-sunn-hemp",
+    "common_name": "Crescent Sunn Hemp (Deep-Taproot Tropical Nitrogen-Fixing Legume)",
+    "scientific_name": "Crotalaria juncea 'Crescent'",
+    "category": "cover-crop",
+    "subcategory": "warm-season nitrogen-fixing cover crop",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 65,
+      "max": 95
+    },
+    "days_to_maturity": {
+      "min": 55,
+      "max": 80
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 1,
+        "max": 8
+      },
+      "note": "Broadcast or drill into warm soil after last frost; an erect tropical warm-season legume with a deep anchoring taproot, fixing nitrogen for following crops."
+    },
+    "usda_zones": {
+      "min": 6,
+      "max": 11
+    },
+    "spacing_in": {
+      "min": 3,
+      "max": 6
+    },
+    "height_in": {
+      "min": 60,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 12
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Crescent Sunn Hemp is an erect, fast-growing tropical legume sending down a deep anchoring taproot that breaks up compacted soil layers while fixing substantial nitrogen for the crop that follows, a useful combination in a single warm-season cover. It grows quickly enough to provide significant biomass and weed suppression within a single summer before frost cuts it down. Broadcast or drill into warm soil at least a quarter-inch deep after the last frost, and mow or terminate before seed set if regrowth the following year is not wanted.",
+    "sources": [
+      "Green Cover Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "fenugreek-exceed",
+    "common_name": "Fenugreek Exceed (Cold-Germinating OMRI Pre-Coat Inoculated Legume)",
+    "scientific_name": "Trigonella foenum-graecum 'Exceed'",
+    "category": "cover-crop",
+    "subcategory": "cool-season nitrogen-fixing annual legume",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 42,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 60,
+      "max": 90
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -8,
+        "max": -4
+      },
+      "note": "Broadcast or drill seed into a firm seedbed; pre-coated with OMRI-approved inoculant, notable for germinating in soil as cold as 42°F, unusually cold-tolerant for a warm-season legume."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 3,
+      "max": 6
+    },
+    "height_in": {
+      "min": 18,
+      "max": 30
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 12
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Exceed is a pre-coated, OMRI-inoculated fenugreek selection notable for germinating in soil as cold as 42°F, unusually cold-tolerant for a legume generally grown in warm conditions, which lets growers sow it earlier in spring than standard fenugreek. It produces dense, aromatic foliage useful for both grazing and nitrogen fixation in a cover crop rotation. Broadcast or drill seed into a firm seedbed in early spring or fall in mild-winter regions, and expect a dense stand within a few weeks of germination.",
+    "sources": [
+      "Green Cover Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "super-bee-phacelia",
+    "common_name": "Super Bee Phacelia (Top-Tier Pollinator Forage Cover Crop)",
+    "scientific_name": "Phacelia tanacetifolia 'Super Bee'",
+    "category": "cover-crop",
+    "subcategory": "flowering",
+    "days_to_germination": {
+      "min": 12,
+      "max": 30
+    },
+    "germination_soil_temp_f": {
+      "min": 37,
+      "max": 68
+    },
+    "days_to_maturity": {
+      "min": 45,
+      "max": 90
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": 0,
+        "max": 4
+      },
+      "note": "Broadcast sow in early spring or late summer on an oats-like schedule; seeds germinate best in darkness and cool soil. Selected specifically for top-tier bee and pollinator forage value."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 4,
+      "max": 8
+    },
+    "height_in": {
+      "min": 18,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 12
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Super Bee is a phacelia selection chosen specifically for its top-tier value as bee and pollinator forage, covering itself in the distinctive curling purple flower spikes the species is known for and drawing pollinators in heavy numbers during bloom. It works equally well as a cool-season cover crop, breaking down readily and suppressing weeds in the gap between cash crops. Broadcast sow in early spring or late summer, timing it much like oats, since seed germinates best in darkness and cool soil rather than bright, warm conditions.",
+    "sources": [
+      "Green Cover Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "chicory-antler",
+    "common_name": "Chicory Antler (Deep-Rooted OMRI Inoculated Perennial Forage Chicory)",
+    "scientific_name": "Cichorium intybus 'Antler'",
+    "category": "cover-crop",
+    "subcategory": "perennial forage/cover chicory",
+    "days_to_germination": {
+      "min": 7,
+      "max": 14
+    },
+    "germination_soil_temp_f": {
+      "min": 50,
+      "max": 70
+    },
+    "days_to_maturity": {
+      "min": 60,
+      "max": 100
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "perennial",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "spring",
+      "weeks_from_anchor": {
+        "min": 0,
+        "max": 4
+      },
+      "note": "Sow into a firm, weed-free seedbed in spring or late summer, covering seed only shallowly since it needs light and even moisture to germinate well; OMRI inoculated, deep-rooted, for perennial pasture mixes."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 4,
+      "max": 8
+    },
+    "height_in": {
+      "min": 18,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 8,
+      "max": 14
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Antler is an OMRI-inoculated forage chicory selected for deep rooting in perennial pasture mixes, drawing up minerals and moisture from well below where most pasture grasses reach, which translates into high-mineral, high-protein forage for grazing livestock. Its deep taproot also helps break up compacted subsoil over time, a useful secondary benefit in a pasture renovation program. Sow into a firm, weed-free seedbed in spring or late summer, covering seed only shallowly since it needs light and even moisture to germinate well.",
+    "sources": [
+      "Green Cover Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "safflower-baldy",
+    "common_name": "Safflower Baldy (Spineless Bare-Handed Grazing Selection)",
+    "scientific_name": "Carthamus tinctorius 'Baldy'",
+    "category": "cover-crop",
+    "subcategory": "broadleaf",
+    "days_to_germination": {
+      "min": 5,
+      "max": 14
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 130
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "soil_workable",
+      "weeks_from_anchor": {
+        "min": 0,
+        "max": 6
+      },
+      "note": "Sow in early spring; a spineless safflower selection bred specifically for grazing, safe to handle bare-handed at maturity unlike standard spiny safflower types, with a deep taproot to 8 feet."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 2,
+      "max": 6
+    },
+    "height_in": {
+      "min": 24,
+      "max": 48
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 14
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Baldy is a spineless safflower selection bred specifically for grazing, letting livestock and handlers work around mature plants bare-handed where standard safflower's sharp, spiny bracts would otherwise make the crop unpleasant to graze or handle at harvest. Its deep taproot, reaching as far as 8 feet, exploits subsoil moisture and helps break up compaction, making it a useful drought-tolerant addition to a diverse cover crop mix. Sow in early spring, and expect it to hold up well through dry summer stretches once established.",
+    "sources": [
+      "Green Cover Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "white-gold-mustard-cover",
+    "common_name": "White Gold Mustard (Fast-Blooming High-Glucosinolate Biofumigant)",
+    "scientific_name": "Sinapis alba 'White Gold'",
+    "category": "cover-crop",
+    "subcategory": "brassica cover crop",
+    "days_to_germination": {
+      "min": 3,
+      "max": 7
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 30,
+      "max": 45
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "first_frost",
+      "weeks_from_anchor": {
+        "min": -8,
+        "max": -5
+      },
+      "note": "Sow in late summer to early fall for a fall biofumigant cover, or as early as soil can be worked in spring; extremely fast growing, able to bloom within about 30 days, high glucosinolate content gives a strong biofumigation effect as residue decomposes."
+    },
+    "usda_zones": {
+      "min": 2,
+      "max": 11
+    },
+    "spacing_in": {
+      "min": 3,
+      "max": 6
+    },
+    "height_in": {
+      "min": 18,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 12
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "White Gold is an exceptionally fast-growing mustard, capable of reaching bloom within about 30 days of sowing, which makes it a strong competitor against weeds in the short window between cash crops. Its high glucosinolate content produces natural biofumigation compounds as the residue breaks down in soil, helping suppress certain soilborne pests and pathogens in the same way other high-glucosinolate mustards do. Sow in late summer to early fall for a fall biofumigant cover, or as early as soil can be worked in spring, and incorporate residue into the soil promptly after termination to maximize the biofumigant effect.",
+    "sources": [
+      "Green Cover Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "teff-grass-bonus",
+    "common_name": "Teff Grass Bonus (Heat-Tolerant Palatable Hay Grass)",
+    "scientific_name": "Eragrostis tef 'Bonus'",
+    "category": "cover-crop",
+    "subcategory": "grass",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 65,
+      "max": 85
+    },
+    "days_to_maturity": {
+      "min": 45,
+      "max": 60
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 2,
+        "max": 8
+      },
+      "note": "Direct sow once soil has warmed, planting only about 1/8 inch deep since the seed is extremely fine, smaller than alfalfa seed; very palatable hay grass, drought and heat tolerant but can be difficult to establish given how tiny the seed is."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 1,
+      "max": 2
+    },
+    "height_in": {
+      "min": 24,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 4,
+      "max": 6
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Bonus is a teff grass selection valued for exceptionally palatable hay, along with strong drought and heat tolerance that lets it hold up through summer conditions that stress many other forage grasses. The challenge with teff is its seed size, finer even than alfalfa, which means it must be planted only about an eighth of an inch deep or it will fail to establish; too-deep planting is the most common cause of a thin or failed stand. Direct sow once soil has warmed, using a very light touch with seeding depth, and expect a fast-growing, fine-textured hay crop within 45 to 60 days.",
+    "sources": [
+      "Green Cover Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "green-giant-pearl-millet",
+    "common_name": "Green Giant Hybrid Pearl Millet (Drought-Tolerant Grazing and Hay Millet)",
+    "scientific_name": "Pennisetum glaucum 'Green Giant Hybrid'",
+    "category": "cover-crop",
+    "subcategory": "grass",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 65,
+      "max": 90
+    },
+    "days_to_maturity": {
+      "min": 60,
+      "max": 90
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 1,
+        "max": 8
+      },
+      "note": "Direct sow once soil has warmed; among the best grazing and haying millet types, with a fibrous root system that thrives in hot, dry conditions."
+    },
+    "usda_zones": {
+      "min": 5,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 4,
+      "max": 8
+    },
+    "height_in": {
+      "min": 60,
+      "max": 96
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 12
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Green Giant Hybrid is a pearl millet selection considered among the best types for both grazing and hay production, building a dense, fibrous root system that lets it keep growing through hot, dry conditions that would stall many other summer forage grasses. It regrows well after cutting or grazing, supporting multiple harvests in a single warm season. Direct sow once soil has warmed well past the last frost, spacing plants 4 to 8 inches apart, and graze or cut at 18 to 24 inches for the best forage quality and regrowth response.",
+    "sources": [
+      "Green Cover Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "forage-soybean-laredo",
+    "common_name": "Forage Soybean Laredo (Older Black-Seeded Non-GMO Grazing Type)",
+    "scientific_name": "Glycine max 'Laredo'",
+    "category": "cover-crop",
+    "subcategory": "annual legume",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 60,
+      "max": 85
+    },
+    "days_to_maturity": {
+      "min": 60,
+      "max": 90
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 1,
+        "max": 8
+      },
+      "note": "Drill or broadcast after last frost once soil has warmed above 60°F into a firm, fertile seedbed in full sun; an older, non-GMO forage soybean variety distinguished by a black seed coat, bred for leafy biomass and regrowth rather than grain yield."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 2,
+      "max": 4
+    },
+    "height_in": {
+      "min": 36,
+      "max": 48
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 12
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Laredo is an older, non-GMO forage soybean variety easily distinguished from modern grain-type soybeans by its black seed coat, bred specifically for leafy biomass production and strong regrowth after grazing or mowing rather than for grain harvest. It fixes nitrogen like other soybeans while providing high-quality, protein-rich forage in a grazing or haying mix. Drill or broadcast after the last frost once soil has warmed above 60°F into a firm, fertile seedbed in full sun.",
+    "sources": [
+      "Green Cover Seed variety documentation"
+    ]
+  },
+  {
+    "slug": "triticale-forage-fx-1002",
+    "common_name": "Triticale Forage FX 1002 (Beardless High-Yield Forage Triticale)",
+    "scientific_name": "x Triticosecale 'Forage FX 1002'",
+    "category": "cover-crop",
+    "subcategory": "winter annual cover/forage cereal grain hybrid",
+    "days_to_germination": {
+      "min": 6,
+      "max": 12
+    },
+    "germination_soil_temp_f": {
+      "min": 40,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 150,
+      "max": 210
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {
+        "min": -8,
+        "max": -3
+      },
+      "note": "Drill into a prepared fall seedbed several weeks before the ground freezes so plants tiller before dormancy; a beardless, high-yielding forage triticale bred for heavy tonnage on dryland acres, protected under plant variety protection."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 1,
+      "max": 2
+    },
+    "height_in": {
+      "min": 36,
+      "max": 48
+    },
+    "spread_in": {
+      "min": 4,
+      "max": 6
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Forage FX 1002 is a beardless forage triticale, a wheat-rye hybrid grain, bred specifically for heavy-tonnage biomass production on dryland acres where water-limited conditions often cap forage yield. Its beardless heads make the harvested forage more palatable to livestock than bearded small-grain forages, which can irritate the mouths of grazing animals. Drill into a prepared fall seedbed several weeks before the ground freezes so plants tiller before winter dormancy, and expect strong winter survival and a productive spring biomass flush typical of forage triticale.",
+    "sources": [
+      "Green Cover Seed variety documentation"
+    ]
+  }
+]

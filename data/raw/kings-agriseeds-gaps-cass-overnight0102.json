@@ -1,0 +1,481 @@
+[
+  {
+    "slug": "backen-black-oats",
+    "common_name": "Backen Black Oats (Late-Maturing Allelopathic Weed-Suppressing Oat)",
+    "scientific_name": "Avena strigosa 'Backen'",
+    "category": "cover-crop",
+    "subcategory": "grass",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 40,
+      "max": 72
+    },
+    "days_to_maturity": {
+      "min": 60,
+      "max": 90
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "first_frost",
+      "weeks_from_anchor": {
+        "min": -8,
+        "max": -4
+      },
+      "note": "Sow 4-8 weeks before frost; a late-maturing black oat with allelopathic weed suppression and nematode-inhibiting properties, with a lower carbon-to-nitrogen ratio than other winter cereals, good for high-residue no-till termination."
+    },
+    "usda_zones": {
+      "min": 5,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 1,
+      "max": 2
+    },
+    "height_in": {
+      "min": 36,
+      "max": 60
+    },
+    "spread_in": {
+      "min": 4,
+      "max": 6
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Backen is a late-maturing black oat selected for strong allelopathic weed suppression and nematode-inhibiting properties, with a lower carbon-to-nitrogen ratio than standard winter cereals that lets its residue break down faster and release nutrients sooner for the following crop. It tolerates sandy, loamy, or heavy clay soils with some drought resistance, growing well up to 80°F before heat slows it. Sow 4 to 8 weeks before the first frost, and expect strong winter weed and nematode suppression through the cool season.",
+    "sources": [
+      "King's AgriSeeds variety documentation"
+    ]
+  },
+  {
+    "slug": "lifago-buckwheat",
+    "common_name": "Lifago Buckwheat (Large-Leaved European Smother-Crop Selection)",
+    "scientific_name": "Fagopyrum esculentum 'Lifago'",
+    "category": "cover-crop",
+    "subcategory": "broadleaf cover crop",
+    "days_to_germination": {
+      "min": 3,
+      "max": 7
+    },
+    "germination_soil_temp_f": {
+      "min": 55,
+      "max": 85
+    },
+    "days_to_maturity": {
+      "min": 30,
+      "max": 45
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "warm",
+    "frost_tolerance": "tender",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 1,
+        "max": 10
+      },
+      "note": "Broadcast or drill into warm soil after all danger of frost has passed; a European buckwheat cultivar with large leaves for weed smothering, smaller seed, and later bloom than standard buckwheat, killed by light frost leaving residue for no-till. Avoid planting after Atrazine, Pursuit, Sandea, Permit, or Reflex herbicide use."
+    },
+    "usda_zones": {
+      "min": 3,
+      "max": 10
+    },
+    "spacing_in": {
+      "min": 3,
+      "max": 6
+    },
+    "height_in": {
+      "min": 24,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 12
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Lifago is a European buckwheat cultivar bred with larger leaves than standard buckwheat varieties, giving it stronger ground coverage for smothering weeds, alongside smaller seed and a later bloom time than older cultivars. It is extremely frost-sensitive and killed outright by even a light frost, which growers can use to their advantage as a self-terminating summer cover that leaves clean residue for a no-till planting. Broadcast or drill into warm soil once all danger of frost has passed, and avoid planting into fields with recent Atrazine, Pursuit, Sandea, Permit, or Reflex herbicide residue, since buckwheat is sensitive to these products.",
+    "sources": [
+      "King's AgriSeeds variety documentation"
+    ]
+  },
+  {
+    "slug": "viper-balansa-clover",
+    "common_name": "Viper Balansa Clover (Deep-Taprooted High-Yielding Annual Legume)",
+    "scientific_name": "Trifolium michelianum 'Viper'",
+    "category": "cover-crop",
+    "subcategory": "legume",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 70
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 150
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "fall",
+      "weeks_from_anchor": {
+        "min": -8,
+        "max": -2
+      },
+      "note": "Plant early fall or spring depending on region; an early-maturing, high-yielding annual clover with a deep, multi-branched taproot, staying low if grazed or reaching up to 3 feet if left ungrazed, fixing 100 or more pounds of nitrogen per acre, and generating hard seed viable up to 3 years."
+    },
+    "usda_zones": {
+      "min": 6,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 3,
+      "max": 6
+    },
+    "height_in": {
+      "min": 12,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 10
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Viper is an early-maturing, high-yielding balansa clover with a deep, multi-branched taproot that helps it fix more than 100 pounds of nitrogen per acre while tolerating a wide pH range from 4.5 to 8.3 and even brief flooding. Its pollinator-attractive flowers draw bees readily, and the hard seed it generates can remain viable for up to three years, giving it some ability to reseed a stand naturally. Plant in early fall or spring depending on region, noting that it may winterkill in unusually harsh open winters, and graze or mow to keep growth low if a compact stand is wanted rather than the 3-foot height it reaches ungrazed.",
+    "sources": [
+      "King's AgriSeeds variety documentation"
+    ]
+  },
+  {
+    "slug": "au-merit-hairy-vetch",
+    "common_name": "AU Merit Hairy Vetch (Auburn High-Yield Disease-Resistant Legume)",
+    "scientific_name": "Vicia villosa 'AU Merit'",
+    "category": "cover-crop",
+    "subcategory": "legume",
+    "days_to_germination": {
+      "min": 7,
+      "max": 14
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 180,
+      "max": 220
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "first_frost",
+      "weeks_from_anchor": {
+        "min": -8,
+        "max": -2
+      },
+      "note": "Sow in fall for a winter-to-spring cover crop, inoculated with pea/vetch inoculant; an Auburn University-developed hairy vetch yielding up to 12% more forage than common hairy vetch, with early maturity, disease resistance, and vigorous seedlings, fixing up to 200 pounds of nitrogen per acre."
+    },
+    "usda_zones": {
+      "min": 5,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 3,
+      "max": 6
+    },
+    "height_in": {
+      "min": 24,
+      "max": 48
+    },
+    "spread_in": {
+      "min": 12,
+      "max": 24
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "AU Merit was developed at Auburn University as an improvement on common hairy vetch, yielding up to 12 percent more forage biomass along with earlier maturity, better disease resistance, and more vigorous seedling establishment, making it a strong choice for growers who already rely on hairy vetch for nitrogen. It can fix up to 200 pounds of nitrogen per acre under good conditions, among the highest nitrogen contributions of any common cover crop legume. Sow in fall for a winter-to-spring cover, inoculating seed with the appropriate pea/vetch rhizobium for best nodulation and nitrogen fixation.",
+    "sources": [
+      "King's AgriSeeds variety documentation",
+      "Auburn University Agricultural Experiment Station"
+    ]
+  },
+  {
+    "slug": "bayou-kale",
+    "common_name": "Bayou Forage Kale (High-Protein Cold-Hardy Grazing and Deer-Plot Kale)",
+    "scientific_name": "Brassica oleracea var. sabellica 'Bayou'",
+    "category": "cover-crop",
+    "subcategory": "forage brassica cover crop",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 70,
+      "max": 100
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 4,
+        "max": 10
+      },
+      "note": "Sow in late spring to late summer for fall and winter grazing or deer-plot use; up to 25% leaf protein and 16-18% crude protein overall, with vitamins A, C, and B-complex, surviving to 10°F but intolerant of waterlogging."
+    },
+    "usda_zones": {
+      "min": 5,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 6,
+      "max": 10
+    },
+    "height_in": {
+      "min": 24,
+      "max": 30
+    },
+    "spread_in": {
+      "min": 10,
+      "max": 14
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Bayou is a forage kale bred for unusually high leaf protein, up to 25 percent, and an overall crude protein content of 16 to 18 percent along with vitamins A, C, and B-complex, making it a genuinely nutritious grazing and deer food-plot crop rather than just a bulk biomass cover. It survives temperatures down to around 10°F but has a shallow root system that does not tolerate waterlogged soil, so it needs reasonably well-drained ground. Sow in late spring to late summer in sandy loam to light clay soil for fall and winter grazing, and expect palatability to decline somewhat as temperatures warm in late spring.",
+    "sources": [
+      "King's AgriSeeds variety documentation"
+    ]
+  },
+  {
+    "slug": "wyowinter-winter-pea",
+    "common_name": "WyoWinter Winter Pea (University of Wyoming Cold-Tolerant Austrian-Type Pea)",
+    "scientific_name": "Pisum sativum 'WyoWinter'",
+    "category": "cover-crop",
+    "subcategory": "cool-season forage and nitrogen-fixing pea",
+    "days_to_germination": {
+      "min": 7,
+      "max": 14
+    },
+    "germination_soil_temp_f": {
+      "min": 40,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 110
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "first_frost",
+      "weeks_from_anchor": {
+        "min": -8,
+        "max": -2
+      },
+      "note": "Drill in fall, inoculating seed for best performance; developed by the University of Wyoming by selection from Austrian winter pea stock for improved cold tolerance, with yellow cotyledons and purple flowers."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 8
+    },
+    "spacing_in": {
+      "min": 2,
+      "max": 4
+    },
+    "height_in": {
+      "min": 24,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 4,
+      "max": 8
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "WyoWinter was developed by the University of Wyoming through selection from Austrian winter pea stock specifically for improved cold tolerance, giving it excellent winter hardiness and wide adaptation across much of the US. Like Austrian winter pea it has yellow cotyledons and purple flowers, and it serves equally well for forage, wildlife food plots, grain, or cover cropping depending on a grower's needs. Drill in fall, inoculating seed with the appropriate rhizobium for best nitrogen fixation, and expect it to overwinter reliably even in fairly cold climates.",
+    "sources": [
+      "King's AgriSeeds variety documentation",
+      "University of Wyoming"
+    ]
+  },
+  {
+    "slug": "keystone-winter-peas",
+    "common_name": "Keystone Winter Pea (Semi-Leafless White-Flowered Anthocyanin-Free Pea)",
+    "scientific_name": "Pisum sativum 'Keystone'",
+    "category": "cover-crop",
+    "subcategory": "cool-season forage and nitrogen-fixing pea",
+    "days_to_germination": {
+      "min": 7,
+      "max": 14
+    },
+    "germination_soil_temp_f": {
+      "min": 40,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 90,
+      "max": 110
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "first_frost",
+      "weeks_from_anchor": {
+        "min": -8,
+        "max": -2
+      },
+      "note": "Plant in late winter, early spring, or late summer, inoculating seed; a tall, semi-leafless, white-flowering pea lacking the anthocyanin pigment of purple-flowered Austrian winter pea, giving better palatability and digestibility."
+    },
+    "usda_zones": {
+      "min": 4,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 2,
+      "max": 4
+    },
+    "height_in": {
+      "min": 36,
+      "max": 48
+    },
+    "spread_in": {
+      "min": 4,
+      "max": 8
+    },
+    "sun": "full",
+    "water": "low",
+    "directions": "Keystone is a tall, semi-leafless winter pea distinguished by pure white flowers rather than the purple blooms of Austrian winter pea, a visible marker that it lacks the anthocyanin pigment compound present in purple-flowered types, which translates into measurably better palatability and digestibility as forage. It works as either a winter annual or spring-planted pea, suiting haylage, baleage, wildlife food plots, cover crop mixes, and even grain production depending on how it's managed. Plant in late winter, early spring, or late summer, inoculating seed with the appropriate rhizobium, at a rate of about 120 pounds per acre in a pure stand or 40 to 80 pounds per acre in mixtures.",
+    "sources": [
+      "King's AgriSeeds variety documentation"
+    ]
+  },
+  {
+    "slug": "lightning-berseem-clover",
+    "common_name": "Lightning Berseem Clover (Fast Spring-Growth Low-Bloat Legume)",
+    "scientific_name": "Trifolium alexandrinum 'Lightning'",
+    "category": "cover-crop",
+    "subcategory": "legume",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 50,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 45,
+      "max": 75
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "half-hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": -4,
+        "max": 0
+      },
+      "note": "Drill or broadcast into a firm seedbed in early spring, inoculating with Rhizobium; bred for rapid spring growth and fast post-harvest recovery, with alfalfa-like protein-rich, low-bloat forage yielding more than 2 tons of dry matter per acre in trials."
+    },
+    "usda_zones": {
+      "min": 6,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 3,
+      "max": 6
+    },
+    "height_in": {
+      "min": 18,
+      "max": 30
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 10
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Lightning is a berseem clover bred specifically for rapid early-spring growth and fast recovery after cutting or grazing, producing alfalfa-like, protein-rich forage that trials show yielding more than 2 tons of dry matter per acre, with the added benefit of being genuinely low-bloat compared to some other high-protein legume forages. It also carries improved winter hardiness over standard berseem clover varieties, extending its usable range and planting window. Drill or broadcast into a firm seedbed in early spring, inoculating seed with the appropriate Rhizobium species, and use it for grazing, hay, haylage, cover cropping, or pollinator habitat depending on the goal.",
+    "sources": [
+      "King's AgriSeeds variety documentation"
+    ]
+  },
+  {
+    "slug": "barsica-rape",
+    "common_name": "Barsica Forage Rape (Rapid-Maturing High-Protein Multi-Graze Brassica)",
+    "scientific_name": "Brassica napus 'Barsica'",
+    "category": "cover-crop",
+    "subcategory": "brassica",
+    "days_to_germination": {
+      "min": 5,
+      "max": 10
+    },
+    "germination_soil_temp_f": {
+      "min": 45,
+      "max": 75
+    },
+    "days_to_maturity": {
+      "min": 70,
+      "max": 120
+    },
+    "maturity_from": "seed",
+    "sow_method": "direct",
+    "season": "cool",
+    "frost_tolerance": "hardy",
+    "planting": {
+      "anchor": "last_frost",
+      "weeks_from_anchor": {
+        "min": 2,
+        "max": 10
+      },
+      "note": "Plant early spring to late summer for summer, autumn, or winter grazing, sowing about 1/8 inch deep; a rapid-maturing forage rape with higher protein and dry matter than turnips, giving excellent multi-graze forage with high tonnage."
+    },
+    "usda_zones": {
+      "min": 5,
+      "max": 9
+    },
+    "spacing_in": {
+      "min": 3,
+      "max": 5
+    },
+    "height_in": {
+      "min": 24,
+      "max": 36
+    },
+    "spread_in": {
+      "min": 6,
+      "max": 10
+    },
+    "sun": "full",
+    "water": "moderate",
+    "directions": "Barsica is a rapid-maturing forage rape offering higher protein and dry matter content than comparable forage turnips, along with strong regrowth after grazing that supports multiple grazing passes from a single planting and high overall tonnage per acre. Planted well ahead of the first frost it can overwinter for extended grazing into the cold season, reaching full maturity in 70 to 120 days depending on planting date. Plant from early spring through late summer in soil with a pH between 5.3 and 7.5, sowing seed only about an eighth of an inch deep.",
+    "sources": [
+      "King's AgriSeeds variety documentation"
+    ]
+  }
+]
